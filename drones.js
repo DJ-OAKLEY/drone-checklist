@@ -4,13 +4,12 @@
   const form = document.getElementById("droneForm");
   const list = document.getElementById("droneList");
   const emptyMessage = document.getElementById("emptyDrones");
-  const tabButton = document.querySelector('[data-tab="dronesTab"]');
-  const dronesTab = document.getElementById("dronesTab");
+  const flightDroneSelect = document.getElementById("flightDroneSelect");
 
   function chargerDrones() {
     try {
       const drones = JSON.parse(localStorage.getItem(STORAGE_DRONES) || "[]");
-      return Array.isArray(drones) ? drones : [];
+      return Array.isArray(drones) ? drones.filter(drone => drone && drone.brand && drone.model && drone.serial) : [];
     } catch (error) {
       console.error("Impossible de lire le registre des drones.", error);
       return [];
@@ -19,34 +18,15 @@
 
   let drones = chargerDrones();
 
-  // Le formulaire de vol utilise directement le registre « Mes drones ».
-  const brandField = document.getElementById("droneBrand");
-  const flightDroneSelect = document.createElement("select");
-  flightDroneSelect.id = "flightDroneSelect";
-  flightDroneSelect.required = true;
-  flightDroneSelect.setAttribute("aria-describedby", "flightDroneHelp");
-  flightDroneSelect.style.cssText = "width:100%;padding:.6rem;border:1px solid var(--bordure);border-radius:6px;color:var(--texte);background:white;font:inherit;font-size:1rem";
-  const flightDroneGroup = brandField.closest(".form-group");
-  const flightDroneLabel = document.createElement("label");
-  flightDroneLabel.htmlFor = flightDroneSelect.id;
-  flightDroneLabel.textContent = "Drone utilisé *";
-  flightDroneGroup.replaceChildren(flightDroneLabel, flightDroneSelect);
-  document.getElementById("droneModel").closest(".form-group").remove();
-  document.getElementById("droneSerial").closest(".form-group").remove();
-
-  const help = document.createElement("p");
-  help.id = "flightDroneHelp";
-  help.className = "save-info";
-  help.textContent = "Les drones disponibles proviennent de l’onglet « Mes drones ».";
-  flightDroneGroup.appendChild(help);
-
   function actualiserSelectionDrone() {
     const selection = flightDroneSelect.value;
     flightDroneSelect.replaceChildren();
 
     const placeholder = document.createElement("option");
     placeholder.value = "";
-    placeholder.textContent = drones.length ? "Choisir un drone…" : "Aucun drone enregistré — ajoutez-en dans « Mes drones »";
+    placeholder.textContent = drones.length
+      ? "Choisir un drone…"
+      : "Aucun drone enregistré — ajoutez-en dans « Mes drones »";
     placeholder.disabled = true;
     placeholder.selected = !selection || !drones.some(drone => drone.serial === selection);
     flightDroneSelect.appendChild(placeholder);
@@ -138,20 +118,6 @@
       alert("Impossible de mettre à jour le registre local.");
       console.error(error);
     }
-  });
-
-  // Les onglets initiaux ont leurs propres gestionnaires dans script.js.
-  tabButton.addEventListener("click", () => {
-    document.querySelectorAll(".tab-button").forEach(button => button.classList.remove("active"));
-    document.querySelectorAll(".tab-content").forEach(panel => panel.classList.remove("active"));
-    tabButton.classList.add("active");
-    dronesTab.classList.add("active");
-  });
-  document.querySelectorAll('.tab-button:not([data-tab="dronesTab"])').forEach(button => {
-    button.addEventListener("click", () => {
-      tabButton.classList.remove("active");
-      dronesTab.classList.remove("active");
-    });
   });
 
   actualiserSelectionDrone();
