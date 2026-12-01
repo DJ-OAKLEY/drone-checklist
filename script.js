@@ -164,7 +164,8 @@ async function chargerVols() {
       historyBody.innerHTML = '<tr><td colspan="9" class="empty-message">⚠️ Configurez d\'abord votre token Dropbox en haut de cette page.</td></tr>';
       return;
     }
-    flights = await appelDropbox("GET", "/drone/historique-vols.json") || [];
+    const donnees = await appelDropbox("GET", "/drone/historique-vols.json");
+    flights = Array.isArray(donnees) ? donnees : [];
     afficherVols();
   } catch (erreur) {
     console.error(erreur);
@@ -204,16 +205,25 @@ function afficherVols() {
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
+
+  const droneSelect = document.getElementById("flightDroneSelect");
+  const selectedDrone = droneSelect?.selectedOptions[0];
+  if (!droneSelect?.value || !selectedDrone?.dataset.serial) {
+    alert("Veuillez enregistrer puis sélectionner un drone dans l'onglet « Mes drones ».");
+    return;
+  }
+
   const heureDebut = document.getElementById("startTime").value;
   const heureFin = document.getElementById("endTime").value;
   if (heureFin < heureDebut) {
     alert("L'heure de fin doit être postérieure à l'heure de début.");
     return;
   }
+
   const vol = {
-    droneBrand: document.getElementById("droneBrand").value.trim(),
-    droneModel: document.getElementById("droneModel").value.trim(),
-    droneSerial: document.getElementById("droneSerial").value.trim(),
+    droneBrand: selectedDrone.dataset.brand,
+    droneModel: selectedDrone.dataset.model,
+    droneSerial: selectedDrone.dataset.serial,
     lieu: document.getElementById("location").value.trim(),
     date: document.getElementById("date").value,
     heureDebut,
@@ -221,16 +231,25 @@ form.addEventListener("submit", async event => {
     designation: document.getElementById("designation").value.trim(),
     commentaires: document.getElementById("comments").value.trim()
   };
-  flights.push(vol);
+
+  const submitButton = form.querySelector('button[type="submit"]');
+  submitButton.disabled = true;
+  submitButton.textContent = "Enregistrement…";
   try {
+    // Recharger les données avant ajout afin de ne pas écraser l'historique Dropbox.
+    const donnees = await appelDropbox("GET", "/drone/historique-vols.json");
+    flights = Array.isArray(donnees) ? donnees : [];
+    flights.push(vol);
     await appelDropbox("POST", "/drone/historique-vols.json", JSON.stringify(flights, null, 2));
     form.reset();
     afficherSucces("Vol enregistré dans Dropbox ✓");
     afficherVols();
   } catch (erreur) {
     console.error(erreur);
-    flights.pop();
-    alert("Erreur : " + erreur.message);
+    alert("Le vol n'a pas été enregistré : " + erreur.message);
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = "Enregistrer le vol";
   }
 });
 
