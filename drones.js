@@ -122,4 +122,10 @@
 
   actualiserSelectionDrone();
   afficherDrones();
+
+  // Charger le module de formation après les fonctionnalités principales.
+  const formationScript = document.createElement("script");
+  formationScript.src = "formation.js";
+  formationScript.defer = true;
+  document.body.appendChild(formationScript);
 })();
