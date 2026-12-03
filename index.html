@@ -19,237 +19,73 @@
 
     <div class="success-message" id="successMessage" aria-live="polite"></div>
 
-    <nav class="tabs">
-      <button class="tab-button active" data-tab="checklistTab">Checklist</button>
-      <button class="tab-button" data-tab="flightsTab">Historique des vols</button>
-      <button class="tab-button" data-tab="dronesTab">Mes drones</button>
+    <nav class="tabs" aria-label="Navigation principale">
+      <button type="button" class="tab-button active" data-tab="checklistTab">Checklist</button>
+      <button type="button" class="tab-button" data-tab="flightsTab">Historique des vols</button>
+      <button type="button" class="tab-button" data-tab="dronesTab">Mes drones</button>
     </nav>
 
-    <!-- Onglet Checklist -->
+    <!-- Onglet Checklist : structure et couleurs inspirées du support 6_Checklist_Pre-vol.svg -->
     <section id="checklistTab" class="tab-content active">
-      
       <div class="checklist-grid">
-        
-        <!-- PHASE 1 : INSPECTION VISUELLE -->
-        <article class="checklist-card">
-          <div class="card-header">
-            <h2>Inspection visuelle</h2>
-            <div class="card-actions">
-              <button type="button" class="btn-small" data-action="select" data-card="0">Cocher ✓</button>
-              <button type="button" class="btn-small" data-action="deselect" data-card="0">Décocher ✗</button>
-            </div>
-          </div>
-          
-          <div class="checklist-items">
-            <div class="item-group">
-              <div class="item-title">Fuselage</div>
-              <ul class="checklist" data-card="0">
-                <li><input type="checkbox" id="insp-1"><label for="insp-1">Fissures ou jeu.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Hélices</div>
-              <ul class="checklist" data-card="0">
-                <li><input type="checkbox" id="insp-2"><label for="insp-2">Rotation fluide.</label></li>
-                <li><input type="checkbox" id="insp-3"><label for="insp-3">Sans dommage.</label></li>
-                <li><input type="checkbox" id="insp-4"><label for="insp-4">Verrous en place.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Fixations</div>
-              <ul class="checklist" data-card="0">
-                <li><input type="checkbox" id="insp-5"><label for="insp-5">Vis et fixations serrées.</label></li>
-                <li><input type="checkbox" id="insp-6"><label for="insp-6">Câbles en bon état.</label></li>
-              </ul>
-            </div>
-          </div>
+        <article class="checklist-card checklist-phase phase-aircraft">
+          <div class="card-header"><span class="checklist-icon" aria-hidden="true">✦</span><h2>Aéronef</h2><div class="card-actions"><button type="button" class="btn-small" data-action="select" data-card="0">Tout cocher ✓</button><button type="button" class="btn-small" data-action="deselect" data-card="0">Tout décocher ✗</button></div></div>
+          <ul class="checklist" data-card="0">
+            <li><input type="checkbox" id="preflight-aircraft-propellers"><label for="preflight-aircraft-propellers">Hélices et bras en bon état.</label></li>
+            <li><input type="checkbox" id="preflight-aircraft-body"><label for="preflight-aircraft-body">État de la coque vérifié.</label></li>
+            <li><input type="checkbox" id="preflight-aircraft-sensors"><label for="preflight-aircraft-sensors">Capteurs propres.</label></li>
+            <li><input type="checkbox" id="preflight-aircraft-batteries"><label for="preflight-aircraft-batteries">Batteries chargées et correctement installées.</label></li>
+            <li><input type="checkbox" id="preflight-aircraft-firmware"><label for="preflight-aircraft-firmware">Firmware à jour.</label></li>
+          </ul>
         </article>
 
-        <!-- PHASE 2 : CALIBRATION BOUSSOLE -->
-        <article class="checklist-card">
-          <div class="card-header">
-            <h2>Calibration boussole</h2>
-            <div class="card-actions">
-              <button type="button" class="btn-small" data-action="select" data-card="1">Cocher ✓</button>
-              <button type="button" class="btn-small" data-action="deselect" data-card="1">Décocher ✗</button>
-            </div>
-          </div>
-
-          <div class="checklist-items">
-            <div class="item-group">
-              <div class="item-title">Préparation</div>
-              <ul class="checklist" data-card="1">
-                <li><input type="checkbox" id="comp-1"><label for="comp-1">Retirer objets métalliques.</label></li>
-                <li><input type="checkbox" id="comp-2"><label for="comp-2">Allumer la radiocommande.</label></li>
-                <li><input type="checkbox" id="comp-3"><label for="comp-3">Drone dehors, surface non métallique.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Calibration</div>
-              <ul class="checklist" data-card="1">
-                <li><input type="checkbox" id="comp-4"><label for="comp-4">6 satellites minimum.</label></li>
-                <li><input type="checkbox" id="comp-5"><label for="comp-5">Lancer calibration.</label></li>
-                <li><input type="checkbox" id="comp-6"><label for="comp-6">Rotation horaire 5-7 sec.</label></li>
-                <li><input type="checkbox" id="comp-7"><label for="comp-7">Incliner et répéter.</label></li>
-                <li><input type="checkbox" id="comp-8"><label for="comp-8">Calibration terminée.</label></li>
-              </ul>
-            </div>
-          </div>
+        <article class="checklist-card checklist-phase phase-pilot">
+          <div class="card-header"><span class="checklist-icon" aria-hidden="true">●</span><h2>Pilote</h2><div class="card-actions"><button type="button" class="btn-small" data-action="select" data-card="1">Tout cocher ✓</button><button type="button" class="btn-small" data-action="deselect" data-card="1">Tout décocher ✗</button></div></div>
+          <ul class="checklist" data-card="1">
+            <li><input type="checkbox" id="preflight-pilot-health"><label for="preflight-pilot-health">En forme physiquement.</label></li>
+            <li><input type="checkbox" id="preflight-pilot-rest"><label for="preflight-pilot-rest">Reposé et concentré.</label></li>
+            <li><input type="checkbox" id="preflight-pilot-substances"><label for="preflight-pilot-substances">Aucune substance altérant la vigilance.</label></li>
+            <li><input type="checkbox" id="preflight-pilot-clothing"><label for="preflight-pilot-clothing">Tenue adaptée aux conditions.</label></li>
+          </ul>
         </article>
 
-        <!-- PHASE 3 : AVANT DÉCOLLAGE -->
-        <article class="checklist-card">
-          <div class="card-header">
-            <h2>Avant décollage</h2>
-            <div class="card-actions">
-              <button type="button" class="btn-small" data-action="select" data-card="2">Cocher ✓</button>
-              <button type="button" class="btn-small" data-action="deselect" data-card="2">Décocher ✗</button>
-            </div>
-          </div>
-
-          <div class="checklist-items">
-            <div class="item-group">
-              <div class="item-title">Batterie</div>
-              <ul class="checklist" data-card="2">
-                <li><input type="checkbox" id="pre-1"><label for="pre-1">Batteries pleines.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Radiocommande</div>
-              <ul class="checklist" data-card="2">
-                <li><input type="checkbox" id="pre-2"><label for="pre-2">Pas d'interférences.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Drone</div>
-              <ul class="checklist" data-card="2">
-                <li><input type="checkbox" id="pre-3"><label for="pre-3">Boussole calibrée.</label></li>
-                <li><input type="checkbox" id="pre-4"><label for="pre-4">Équipement installé.</label></li>
-                <li><input type="checkbox" id="pre-5"><label for="pre-5">Commandes neutres.</label></li>
-                <li><input type="checkbox" id="pre-6"><label for="pre-6">Identification OK.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Zone de vol</div>
-              <ul class="checklist" data-card="2">
-                <li><input type="checkbox" id="pre-7"><label for="pre-7">Position sécurisée.</label></li>
-                <li><input type="checkbox" id="pre-8"><label for="pre-8">Espace aérien vérifié.</label></li>
-              </ul>
-            </div>
-          </div>
+        <article class="checklist-card checklist-phase phase-environment">
+          <div class="card-header"><span class="checklist-icon" aria-hidden="true">☁</span><h2>Environnement</h2><div class="card-actions"><button type="button" class="btn-small" data-action="select" data-card="2">Tout cocher ✓</button><button type="button" class="btn-small" data-action="deselect" data-card="2">Tout décocher ✗</button></div></div>
+          <ul class="checklist" data-card="2">
+            <li><input type="checkbox" id="preflight-env-weather"><label for="preflight-env-weather">Météo et vent vérifiés.</label></li>
+            <li><input type="checkbox" id="preflight-env-visibility"><label for="preflight-env-visibility">Visibilité et plafond adaptés.</label></li>
+            <li><input type="checkbox" id="preflight-env-terrain"><label for="preflight-env-terrain">Terrain et obstacles repérés.</label></li>
+            <li><input type="checkbox" id="preflight-env-people"><label for="preflight-env-people">Présence de tiers prise en compte.</label></li>
+          </ul>
         </article>
 
-        <!-- PHASE 4 : PENDANT LE VOL -->
-        <article class="checklist-card">
-          <div class="card-header">
-            <h2>Pendant le vol</h2>
-            <div class="card-actions">
-              <button type="button" class="btn-small" data-action="select" data-card="3">Cocher ✓</button>
-              <button type="button" class="btn-small" data-action="deselect" data-card="3">Décocher ✗</button>
-            </div>
-          </div>
-
-          <div class="checklist-items">
-            <div class="item-group">
-              <div class="item-title">Pilotage</div>
-              <ul class="checklist" data-card="3">
-                <li><input type="checkbox" id="fly-1"><label for="fly-1">Doigts sur la radio.</label></li>
-                <li><input type="checkbox" id="fly-2"><label for="fly-2">Drone à vue.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Altitude</div>
-              <ul class="checklist" data-card="3">
-                <li><input type="checkbox" id="fly-3"><label for="fly-3">Altitude optimale.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Sécurité</div>
-              <ul class="checklist" data-card="3">
-                <li><input type="checkbox" id="fly-4"><label for="fly-4">Éviter obstacles.</label></li>
-                <li><input type="checkbox" id="fly-5"><label for="fly-5">Pas de gêne secours.</label></li>
-                <li><input type="checkbox" id="fly-6"><label for="fly-6">Aéronef habité : atterrir.</label></li>
-              </ul>
-            </div>
-          </div>
+        <article class="checklist-card checklist-phase phase-airspace">
+          <div class="card-header"><span class="checklist-icon" aria-hidden="true">⌖</span><h2>Espace aérien</h2><div class="card-actions"><button type="button" class="btn-small" data-action="select" data-card="3">Tout cocher ✓</button><button type="button" class="btn-small" data-action="deselect" data-card="3">Tout décocher ✗</button></div></div>
+          <ul class="checklist" data-card="3">
+            <li><input type="checkbox" id="preflight-airspace-geoportail"><label for="preflight-airspace-geoportail">Géoportail consulté.</label></li>
+            <li><input type="checkbox" id="preflight-airspace-alphatango"><label for="preflight-airspace-alphatango">AlphaTango consulté si nécessaire.</label></li>
+            <li><input type="checkbox" id="preflight-airspace-notam"><label for="preflight-airspace-notam">NOTAM consultés.</label></li>
+            <li><input type="checkbox" id="preflight-airspace-authorizations"><label for="preflight-airspace-authorizations">Accords préalables obtenus si requis.</label></li>
+          </ul>
         </article>
 
-        <!-- PHASE 5 : ATTERRISSAGE -->
-        <article class="checklist-card">
-          <div class="card-header">
-            <h2>Atterrissage</h2>
-            <div class="card-actions">
-              <button type="button" class="btn-small" data-action="select" data-card="4">Cocher ✓</button>
-              <button type="button" class="btn-small" data-action="deselect" data-card="4">Décocher ✗</button>
-            </div>
-          </div>
-
-          <div class="checklist-items">
-            <div class="item-group">
-              <div class="item-title">Zone</div>
-              <ul class="checklist" data-card="4">
-                <li><input type="checkbox" id="land-1"><label for="land-1">Zone inspectée.</label></li>
-                <li><input type="checkbox" id="land-2"><label for="land-2">Distance obstacles.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Procédure</div>
-              <ul class="checklist" data-card="4">
-                <li><input type="checkbox" id="land-3"><label for="land-3">Alimentation coupée.</label></li>
-              </ul>
-            </div>
-          </div>
+        <article class="checklist-card checklist-phase phase-documents">
+          <div class="card-header"><span class="checklist-icon" aria-hidden="true">▤</span><h2>Documents</h2><div class="card-actions"><button type="button" class="btn-small" data-action="select" data-card="4">Tout cocher ✓</button><button type="button" class="btn-small" data-action="deselect" data-card="4">Tout décocher ✗</button></div></div>
+          <ul class="checklist" data-card="4">
+            <li><input type="checkbox" id="preflight-doc-training"><label for="preflight-doc-training">Attestation de formation à jour.</label></li>
+            <li><input type="checkbox" id="preflight-doc-registration"><label for="preflight-doc-registration">Enregistrement exploitant vérifié.</label></li>
+            <li><input type="checkbox" id="preflight-doc-insurance"><label for="preflight-doc-insurance">Assurance responsabilité civile vérifiée.</label></li>
+          </ul>
         </article>
-
-        <!-- PHASE 6 : APRÈS LE VOL -->
-        <article class="checklist-card">
-          <div class="card-header">
-            <h2>Après le vol</h2>
-            <div class="card-actions">
-              <button type="button" class="btn-small" data-action="select" data-card="5">Cocher ✓</button>
-              <button type="button" class="btn-small" data-action="deselect" data-card="5">Décocher ✗</button>
-            </div>
-          </div>
-
-          <div class="checklist-items">
-            <div class="item-group">
-              <div class="item-title">Procédure</div>
-              <ul class="checklist" data-card="5">
-                <li><input type="checkbox" id="post-1"><label for="post-1">Tour contrôle informée.</label></li>
-                <li><input type="checkbox" id="post-2"><label for="post-2">Équipements éteints.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Inspection</div>
-              <ul class="checklist" data-card="5">
-                <li><input type="checkbox" id="post-3"><label for="post-3">Inspection dommages.</label></li>
-              </ul>
-            </div>
-
-            <div class="item-group">
-              <div class="item-title">Batterie</div>
-              <ul class="checklist" data-card="5">
-                <li><input type="checkbox" id="post-4"><label for="post-4">Batteries chargées.</label></li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
       </div>
 
-      <button type="button" class="btn-reset" id="resetChecklist">
-        Réinitialiser toutes les cases
-      </button>
+      <article class="mission-plan">
+        <span class="mission-plan-icon" aria-hidden="true">◇</span>
+        <div><h2>Plan de mission</h2><p>Trajectoire prévue · points de décollage et d'atterrissage · zone de repli en cas d'urgence.</p></div>
+        <label class="mission-plan-check"><input type="checkbox" id="preflight-mission-plan"><span>Mission préparée</span></label>
+      </article>
+
+      <button type="button" class="btn-reset" id="resetChecklist">Réinitialiser toutes les cases</button>
     </section>
 
     <!-- Onglet Historique -->
@@ -260,9 +96,7 @@
           <div class="form-group full">
             <label for="dropboxToken">Token Dropbox *</label>
             <input type="password" id="dropboxToken" placeholder="Collez votre token Dropbox ici" required>
-            <p class="save-info">
-              ℹ️ Votre token est stocké localement et jamais envoyé à un serveur
-            </p>
+            <p class="save-info">ℹ️ Votre token est stocké localement et jamais envoyé à un serveur</p>
           </div>
         </div>
         <div class="actions">
@@ -275,42 +109,15 @@
         <h2>Enregistrer un vol</h2>
         <form id="flightForm">
           <div class="form-grid">
-            <div class="form-group full">
-              <label for="flightDroneSelect">Drone utilisé *</label>
-              <select id="flightDroneSelect" required>
-                <option value="">Aucun drone enregistré</option>
-              </select>
-              <p class="save-info">Sélectionnez un drone enregistré dans « Mes drones ».</p>
-            </div>
-            <div class="form-group">
-              <label for="location">Lieu *</label>
-              <input type="text" id="location" required>
-            </div>
-            <div class="form-group">
-              <label for="date">Date *</label>
-              <input type="date" id="date" required>
-            </div>
-            <div class="form-group">
-              <label for="startTime">Début *</label>
-              <input type="time" id="startTime" required>
-            </div>
-            <div class="form-group">
-              <label for="endTime">Fin *</label>
-              <input type="time" id="endTime" required>
-            </div>
-            <div class="form-group full">
-              <label for="designation">Désignation *</label>
-              <input type="text" id="designation" placeholder="Ex. Inspection toiture..." required>
-            </div>
-            <div class="form-group full">
-              <label for="comments">Commentaires</label>
-              <textarea id="comments" placeholder="Conditions météo, observations..."></textarea>
-            </div>
+            <div class="form-group full"><label for="flightDroneSelect">Drone utilisé *</label><select id="flightDroneSelect" required><option value="">Aucun drone enregistré</option></select><p class="save-info">Sélectionnez un drone enregistré dans « Mes drones ».</p></div>
+            <div class="form-group"><label for="location">Lieu *</label><input type="text" id="location" required></div>
+            <div class="form-group"><label for="date">Date *</label><input type="date" id="date" required></div>
+            <div class="form-group"><label for="startTime">Début *</label><input type="time" id="startTime" required></div>
+            <div class="form-group"><label for="endTime">Fin *</label><input type="time" id="endTime" required></div>
+            <div class="form-group full"><label for="designation">Désignation *</label><input type="text" id="designation" placeholder="Ex. Inspection toiture..." required></div>
+            <div class="form-group full"><label for="comments">Commentaires</label><textarea id="comments" placeholder="Conditions météo, observations..."></textarea></div>
           </div>
-          <div class="actions">
-            <button type="submit">Enregistrer le vol</button>
-            <button type="reset" class="secondary">Réinitialiser</button>
-          </div>
+          <div class="actions"><button type="submit">Enregistrer le vol</button><button type="reset" class="secondary">Réinitialiser</button></div>
           <p class="save-info">✓ Les données sont sauvegardées dans Dropbox</p>
         </form>
       </article>
@@ -318,28 +125,8 @@
       <article class="card">
         <h2>Historique de vol</h2>
         <div id="loadingMessage" class="loading">Chargement...</div>
-        <div class="table-wrapper" id="tableContainer" style="display: none;">
-          <table>
-            <thead>
-              <tr>
-                <th>Drone</th>
-                <th>N° Série</th>
-                <th>Lieu</th>
-                <th>Date</th>
-                <th>Début</th>
-                <th>Fin</th>
-                <th>Désignation</th>
-                <th>Commentaires</th>
-                <th>Action</th>
-              </tr>
-            </thead>
-            <tbody id="flightHistory"></tbody>
-          </table>
-        </div>
-        <div class="actions">
-          <button type="button" class="danger" id="clearHistory">Effacer tout l'historique</button>
-          <button type="button" class="secondary" id="exportData">📥 Télécharger les données</button>
-        </div>
+        <div class="table-wrapper" id="tableContainer" style="display: none;"><table><thead><tr><th>Drone</th><th>N° Série</th><th>Lieu</th><th>Date</th><th>Début</th><th>Fin</th><th>Désignation</th><th>Commentaires</th><th>Action</th></tr></thead><tbody id="flightHistory"></tbody></table></div>
+        <div class="actions"><button type="button" class="danger" id="clearHistory">Effacer tout l'historique</button><button type="button" class="secondary" id="exportData">📥 Télécharger les données</button></div>
       </article>
     </section>
 
@@ -349,47 +136,18 @@
         <h2>Ajouter un drone</h2>
         <form id="droneForm">
           <div class="form-grid">
-            <div class="form-group">
-              <label for="droneRegistryBrand">Marque *</label>
-              <input type="text" id="droneRegistryBrand" placeholder="Ex. DJI" required>
-            </div>
-            <div class="form-group">
-              <label for="droneRegistryModel">Modèle *</label>
-              <input type="text" id="droneRegistryModel" placeholder="Ex. Air 3S" required>
-            </div>
-            <div class="form-group">
-              <label for="droneRegistrySerial">N° de série *</label>
-              <input type="text" id="droneRegistrySerial" required>
-            </div>
-            <div class="form-group full">
-              <label for="droneRegistryNotes">Notes</label>
-              <textarea id="droneRegistryNotes" placeholder="Informations complémentaires..."></textarea>
-            </div>
+            <div class="form-group"><label for="droneRegistryBrand">Marque *</label><input type="text" id="droneRegistryBrand" placeholder="Ex. DJI" required></div>
+            <div class="form-group"><label for="droneRegistryModel">Modèle *</label><input type="text" id="droneRegistryModel" placeholder="Ex. Air 3S" required></div>
+            <div class="form-group"><label for="droneRegistrySerial">N° de série *</label><input type="text" id="droneRegistrySerial" required></div>
+            <div class="form-group full"><label for="droneRegistryNotes">Notes</label><textarea id="droneRegistryNotes" placeholder="Informations complémentaires..."></textarea></div>
           </div>
-          <div class="actions">
-            <button type="submit">Ajouter le drone</button>
-            <button type="reset" class="secondary">Réinitialiser</button>
-          </div>
+          <div class="actions"><button type="submit">Ajouter le drone</button><button type="reset" class="secondary">Réinitialiser</button></div>
         </form>
       </article>
-
       <article class="card">
         <h2>Mes drones</h2>
         <p id="emptyDrones" class="empty-message">Aucun drone enregistré.</p>
-        <div class="table-wrapper">
-          <table>
-            <thead>
-              <tr>
-                <th>Marque</th>
-                <th>Modèle</th>
-                <th>N° de série</th>
-                <th>Notes</th>
-                <th>Action</th>
-              </tr>
-            </thead>
-            <tbody id="droneList"></tbody>
-          </table>
-        </div>
+        <div class="table-wrapper"><table><thead><tr><th>Marque</th><th>Modèle</th><th>N° de série</th><th>Notes</th><th>Action</th></tr></thead><tbody id="droneList"></tbody></table></div>
       </article>
     </section>
   </main>
@@ -398,5 +156,6 @@
 
   <script src="script.js"></script>
   <script src="drones.js"></script>
+  <script src="formation.js"></script>
 </body>
 </html>
