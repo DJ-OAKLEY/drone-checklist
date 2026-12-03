@@ -20,12 +20,13 @@
     <div class="success-message" id="successMessage" aria-live="polite"></div>
 
     <nav class="tabs" aria-label="Navigation principale">
-      <button type="button" class="tab-button active" data-tab="checklistTab">Checklist</button>
-      <button type="button" class="tab-button" data-tab="flightsTab">Historique des vols</button>
-      <button type="button" class="tab-button" data-tab="dronesTab">Mes drones</button>
+      <button type="button" class="tab-button active" data-tab="checklistTab" aria-selected="true">Checklist</button>
+      <button type="button" class="tab-button" data-tab="flightsTab" aria-selected="false">Historique des vols</button>
+      <button type="button" class="tab-button" data-tab="dronesTab" aria-selected="false">Mes drones</button>
+      <button type="button" class="tab-button" data-tab="trainingTab" aria-selected="false">Formation A1-A3</button>
     </nav>
 
-    <!-- Onglet Checklist : structure et couleurs inspirées du support 6_Checklist_Pre-vol.svg -->
+    <!-- Onglet Checklist -->
     <section id="checklistTab" class="tab-content active">
       <div class="checklist-grid">
         <article class="checklist-card checklist-phase phase-aircraft">
@@ -92,19 +93,9 @@
     <section id="flightsTab" class="tab-content">
       <article class="card">
         <h2>Configuration Dropbox</h2>
-        <div class="form-grid">
-          <div class="form-group full">
-            <label for="dropboxToken">Token Dropbox *</label>
-            <input type="password" id="dropboxToken" placeholder="Collez votre token Dropbox ici" required>
-            <p class="save-info">ℹ️ Votre token est stocké localement et jamais envoyé à un serveur</p>
-          </div>
-        </div>
-        <div class="actions">
-          <button type="button" id="saveToken">Enregistrer le token</button>
-          <button type="button" class="secondary" id="clearToken">Effacer le token</button>
-        </div>
+        <div class="form-grid"><div class="form-group full"><label for="dropboxToken">Token Dropbox *</label><input type="password" id="dropboxToken" placeholder="Collez votre token Dropbox ici" required><p class="save-info">ℹ️ Votre token est stocké localement et jamais envoyé à un serveur</p></div></div>
+        <div class="actions"><button type="button" id="saveToken">Enregistrer le token</button><button type="button" class="secondary" id="clearToken">Effacer le token</button></div>
       </article>
-
       <article class="card">
         <h2>Enregistrer un vol</h2>
         <form id="flightForm">
@@ -121,7 +112,6 @@
           <p class="save-info">✓ Les données sont sauvegardées dans Dropbox</p>
         </form>
       </article>
-
       <article class="card">
         <h2>Historique de vol</h2>
         <div id="loadingMessage" class="loading">Chargement...</div>
@@ -135,21 +125,15 @@
       <article class="card">
         <h2>Ajouter un drone</h2>
         <form id="droneForm">
-          <div class="form-grid">
-            <div class="form-group"><label for="droneRegistryBrand">Marque *</label><input type="text" id="droneRegistryBrand" placeholder="Ex. DJI" required></div>
-            <div class="form-group"><label for="droneRegistryModel">Modèle *</label><input type="text" id="droneRegistryModel" placeholder="Ex. Air 3S" required></div>
-            <div class="form-group"><label for="droneRegistrySerial">N° de série *</label><input type="text" id="droneRegistrySerial" required></div>
-            <div class="form-group full"><label for="droneRegistryNotes">Notes</label><textarea id="droneRegistryNotes" placeholder="Informations complémentaires..."></textarea></div>
-          </div>
+          <div class="form-grid"><div class="form-group"><label for="droneRegistryBrand">Marque *</label><input type="text" id="droneRegistryBrand" placeholder="Ex. DJI" required></div><div class="form-group"><label for="droneRegistryModel">Modèle *</label><input type="text" id="droneRegistryModel" placeholder="Ex. Air 3S" required></div><div class="form-group"><label for="droneRegistrySerial">N° de série *</label><input type="text" id="droneRegistrySerial" required></div><div class="form-group full"><label for="droneRegistryNotes">Notes</label><textarea id="droneRegistryNotes" placeholder="Informations complémentaires..."></textarea></div></div>
           <div class="actions"><button type="submit">Ajouter le drone</button><button type="reset" class="secondary">Réinitialiser</button></div>
         </form>
       </article>
-      <article class="card">
-        <h2>Mes drones</h2>
-        <p id="emptyDrones" class="empty-message">Aucun drone enregistré.</p>
-        <div class="table-wrapper"><table><thead><tr><th>Marque</th><th>Modèle</th><th>N° de série</th><th>Notes</th><th>Action</th></tr></thead><tbody id="droneList"></tbody></table></div>
-      </article>
+      <article class="card"><h2>Mes drones</h2><p id="emptyDrones" class="empty-message">Aucun drone enregistré.</p><div class="table-wrapper"><table><thead><tr><th>Marque</th><th>Modèle</th><th>N° de série</th><th>Notes</th><th>Action</th></tr></thead><tbody id="droneList"></tbody></table></div></article>
     </section>
+
+    <!-- Onglet Formation : créé uniquement dans index.html -->
+    <section id="trainingTab" class="tab-content" aria-labelledby="trainingTitle"></section>
   </main>
 
   <footer>Checklist générique à adapter avant utilisation.</footer>
