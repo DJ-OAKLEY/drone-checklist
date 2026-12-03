@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="rs-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="rs-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#rs-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les risques au sol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">PROTÉGER LES PERSONNES ET LES BIENS · CATÉGORIE A2</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 12</text>
+
+  <!-- intro -->
+  <g transform="translate(64 148)">
+    <rect width="1072" height="100" rx="20" fill="#fff" filter="url(#rs-sh)"/>
+    <rect width="10" height="100" rx="5" fill="#1E5BD6"/>
+    <circle cx="74" cy="50" r="30" fill="#DCE9FF"/>
+    <g transform="translate(74 50)" fill="none" stroke="#1E5BD6" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -20 L17 -13 V3 C17 14 0 20 0 20 C0 20 -17 14 -17 3 V-13 z"/><path d="M-7 0 l5 5 l9 -10"/></g>
+    <text x="126" y="46" font-size="16.5" font-weight="800" fill="#0E2A47">Identifier, comprendre et maîtriser les risques au sol du télépilotage.</text>
+    <text x="126" y="74" font-size="14" font-weight="600" fill="#37496A">Objectif : prévenir les accidents et garantir la sécurité des personnes et des biens.</text>
+  </g>
+
+  <!-- risk types -->
+  <text x="64" y="296" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">À QUOI RESSEMBLE UN RISQUE AU SOL</text>
+  <g transform="translate(64 312)">
+    <rect width="256" height="116" rx="18" fill="#fff" filter="url(#rs-sh)"/>
+    <circle cx="44" cy="42" r="22" fill="#FDE7EC"/>
+    <g transform="translate(44 42)" fill="none" stroke="#E11D48" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-7" r="5"/><path d="M-12 12 a12 12 0 0 1 24 0 z"/></g>
+    <text x="78" y="38" font-size="14.5" font-weight="800" fill="#0E2A47">Personnes</text>
+    <text x="20" y="80" font-size="11.5" font-weight="600" fill="#5B6B82">Collision → blessures</text>
+    <text x="20" y="98" font-size="11.5" font-weight="600" fill="#5B6B82">graves possibles</text>
+  </g>
+  <g transform="translate(336 312)">
+    <rect width="256" height="116" rx="18" fill="#fff" filter="url(#rs-sh)"/>
+    <circle cx="44" cy="42" r="22" fill="#FDE7EC"/>
+    <g transform="translate(44 42)" fill="none" stroke="#E11D48" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 6 h28 l-4 -10 h-20 z"/><circle cx="-8" cy="8" r="3"/><circle cx="8" cy="8" r="3"/></g>
+    <text x="78" y="38" font-size="14.5" font-weight="800" fill="#0E2A47">Véhicules</text>
+    <text x="20" y="80" font-size="11.5" font-weight="600" fill="#5B6B82">Dommages matériels</text>
+    <text x="20" y="98" font-size="11.5" font-weight="600" fill="#5B6B82">&amp; perturbations</text>
+  </g>
+  <g transform="translate(608 312)">
+    <rect width="256" height="116" rx="18" fill="#fff" filter="url(#rs-sh)"/>
+    <circle cx="44" cy="42" r="22" fill="#FDE7EC"/>
+    <g transform="translate(44 42)" fill="none" stroke="#E11D48" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-10" width="22" height="20" rx="2"/><line x1="-4" y1="-10" x2="-4" y2="10"/><line x1="4" y1="-10" x2="4" y2="10"/></g>
+    <text x="78" y="38" font-size="14.5" font-weight="800" fill="#0E2A47">Bâtiments</text>
+    <text x="20" y="80" font-size="11.5" font-weight="600" fill="#5B6B82">Obstacles &amp; biens</text>
+    <text x="20" y="98" font-size="11.5" font-weight="600" fill="#5B6B82">à protéger</text>
+  </g>
+  <g transform="translate(880 312)">
+    <rect width="256" height="116" rx="18" fill="#fff" filter="url(#rs-sh)"/>
+    <circle cx="44" cy="42" r="22" fill="#FDE7EC"/>
+    <g transform="translate(44 42)" fill="none" stroke="#E11D48" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="0" r="7"/><circle cx="8" cy="2" r="9"/></g>
+    <text x="78" y="38" font-size="14.5" font-weight="800" fill="#0E2A47">Zones peuplées</text>
+    <text x="20" y="80" font-size="11.5" font-weight="600" fill="#5B6B82">Précision &amp; vigilance</text>
+    <text x="20" y="98" font-size="11.5" font-weight="600" fill="#5B6B82">accrues</text>
+  </g>
+
+  <!-- causes -->
+  <text x="64" y="476" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">POURQUOI UN INCIDENT SURVIENT</text>
+  <g transform="translate(64 492)">
+    <rect width="1072" height="92" rx="20" fill="#fff" filter="url(#rs-sh)"/>
+    <g font-size="14" font-weight="800" fill="#0E2A47" text-anchor="middle">
+      <g transform="translate(40 46)"><rect width="300" height="40" rx="12" fill="#FEF3DA"/><text x="150" y="26" fill="#B5780C">Erreurs de pilotage</text></g>
+      <g transform="translate(386 46)"><rect width="300" height="40" rx="12" fill="#FEF3DA"/><text x="150" y="26" fill="#B5780C">Défaillances techniques</text></g>
+      <g transform="translate(732 46)"><rect width="300" height="40" rx="12" fill="#FEF3DA"/><text x="150" y="26" fill="#B5780C">Mauvaise estimation des distances</text></g>
+    </g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="608" width="1072" height="78" rx="16" fill="#0E2A47"/>
+  <g transform="translate(110 648)" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="16"/><path d="M0 -8 v8 l6 4"/></g>
+  <text x="148" y="642" font-size="16" font-weight="800" fill="#fff">Une culture de sécurité durable</text>
+  <text x="148" y="668" font-size="14" font-weight="600" fill="#CFE0FF">Réglementation, équipements, formation et procédures se combinent pour atténuer les risques.</text>
+
+  <text x="64" y="732" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 12 — Risques au sol (A2)</text>
+</svg>
