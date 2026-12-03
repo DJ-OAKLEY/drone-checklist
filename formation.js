@@ -14,7 +14,7 @@
     { number: 7, title: "INTEGRITE ET PROTECTION DES DONNEES", folder: "MODULE_7_INTEGRITE_ET_PROTECTION_DES_DONNEES", files: ["1_Le_RGPD_et_ses_principes.svg", "2_Les_donnees_personnelles.svg", "3_Capturer_et_partager_des_images.svg", "4_Synthese.svg"] },
     { number: 8, title: "ASSURANCES", folder: "MODULE_8_ASSURANCES", files: ["1_Assurance_principe_et_obligation.svg", "2_Deux_assurances_a_connaitre.svg", "3_Quand_l-assurance_ne_joue_pas.svg", "4_Selon_votre_usage_du_drone.svg", "5_Synthese.svg"] },
     { number: 9, title: "SECURITE", folder: "MODULE_9_SECURITE", files: ["1_La_surete_en_aviation.svg", "2_La_DSAC_et_le_cadre_europeen.svg", "3_Une_responsabilite_collective.svg", "4_Synthese.svg"] },
-    { number: 10, title: "CONNAISSANCE METEOROLOGIQUE", folder: "MODULE_10_CONNAISSANCE_METEOROLOGIQUE", files: ["1_Le_vent.svg", "2_La_temperature.svg", "3_Pression_et_densite_de_l-air.svg", "4_La_visibilte.svg", "5_Effets_regionaux_et_relief.svg", "5_1_Effets_regionaux_et_relief_Brise_marine.png", "5_2_Effets_regionaux_et_relief_Brise_terrestre.png", "5_3_Effets_regionaux_et_relief_Brise_descendante.png", "5_4_Effets_regionaux_et_relief_Brise_montante_vallee.png", "6_Decoder_METAR_SPECI_et_TAF.svg", "6_1_Decoder_METAR_SPECI_et_TAF_exemple_METAR.svg", "6_2_Decoder_METAR_SPECI_et_TAF_exemple_TAF.png", "7_Les_nuages.svg", "7_1_Les_nuages_legende_meteo_france.png", "7_2_Les_nuages_legende_vent_noeud.png", "7_3_Les_nuages_front_chaud.png", "7_4_Les_nuages_front_froid.png", "7_5_Les_nuages_marais_barometrique.png", "7_6_Les_nuages_Dorsale.png", "7_7_Les_nuages_Thalweg.png", "7_8_Les_nuages_formes.png", "7_8_Les_nuages_legende.png", "8_Cartes_meteo_et_synthese.svg"] },
+    { number: 10, title: "CONNAISSANCE METEOROLOGIQUE", folder: "MODULE_10_CONNAISSANCE_METEOROLOGIQUE", files: ["1_Le_vent.svg", "2_La_temperature.svg", "3_Pression_et_densite_de_l-air.svg", "4_La_visibilte.svg", "5_Effets_regionaux_et_relief.svg", "5_1_Effets_regionaux_et_relief_Brise_marine.png", "5_2_Effets_regionaux_et_relief_Brise_terrestre.png", "5_3_Effets_regionaux_et_relief_Brise_descendante.png", "5_4_Effets_regionaux_et_relief_Brise_montante_vallee.png", "6_Decoder_METAR_SPECI_et_TAF.svg", "6_1_Decoder_METAR_SPECI_et_TAF_exemple_METAR.png", "6_2_Decoder_METAR_SPECI_et_TAF_exemple_TAF.png", "7_Les_nuages.svg", "7_1_Les_nuages_legende_meteo_france.png", "7_2_Les_nuages_legende_vent_noeud.png", "7_3_Les_nuages_front_chaud.png", "7_4_Les_nuages_front_froid.png", "7_5_Les_nuages_marais_barometrique.png", "7_6_Les_nuages_Dorsale.png", "7_7_Les_nuages_Thalweg.png", "7_8_Les_nuages_formes.png", "7_8_Les_nuages_legende.png", "8_Cartes_meteo_et_synthese.svg"] },
     { number: 11, title: "PERFORMANCE DRONE EN VOL", folder: "MODULE_11_PERFORMANCE_DRONE_EN_VOL", files: ["1_Le_cerveau_du_drone.svg", "2_Comment_fonctionnent_les_moteurs.svg", "3_La_nacelle_de_stabilisation.svg", "4_Les_drones_a_rotor.svg", "5_Voilure_fixe_et_hybrides.svg", "6_Charge_utile_et_centre_de_gravite.svg", "7_Les_batteries_du_drone.svg", "8_Configurations_serie_et_parallele.svg", "9_Synthese.svg"] },
     { number: 12, title: "ATTENUATION DES RISQUES AU SOL", folder: "MODULE_12_ATTENUATION_DES_RISQUES_AU_SOL", files: ["2_Reglementation_OPEN_A2.svg", "5_Reduire_les_risques_en_vol.svg", "6_Evaluer_la_distance.svg", "7_Les_modes_de_vol.svg", "8_Synthese.svg"] }
   ];
@@ -38,9 +38,12 @@
         .replace(/^\d+(?:_\d+)?_/, "")
         .replaceAll("_", " ")
         .replaceAll("-", " ");
-      const src = `${module.folder}/${encodeURIComponent(file)}`;
+      const svgFile = file.toLowerCase().endsWith(".svg") ? file : file;
+      const pngFile = file.replace(/\.[^.]+$/, ".png");
+      const src = `${module.folder}/${encodeURIComponent(svgFile)}`;
+      const pngSrc = `${module.folder}/${encodeURIComponent(pngFile)}`;
       return `<figure class="training-illustration">
-        <img src="${src}" alt="Module ${module.number} — ${title}" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" title="Cliquer pour agrandir">
+        <img src="${src}" data-png-src="${pngSrc}" alt="Module ${module.number} — ${title}" loading="lazy" tabindex="0" role="button" aria-haspopup="dialog" title="Cliquer pour agrandir">
         <figcaption>${title}</figcaption>
       </figure>`;
     }).join("");
@@ -67,19 +70,39 @@
       <p class="training-image-dialog-caption"></p>
       <button type="button" class="training-image-dialog-close" aria-label="Fermer l'image agrandie">Fermer ✕</button>
     </div>
+    <div class="training-image-dialog-loader" aria-live="polite">Chargement…</div>
     <img class="training-image-dialog-img" alt="">`;
   document.body.appendChild(imageDialog);
 
   const enlargedImage = imageDialog.querySelector(".training-image-dialog-img");
+  const imageLoader = imageDialog.querySelector(".training-image-dialog-loader");
   const imageCaption = imageDialog.querySelector(".training-image-dialog-caption");
   const closeButton = imageDialog.querySelector(".training-image-dialog-close");
   let imageOpener = null;
 
+  function afficherDansLaFenetre(source, image) {
+    enlargedImage.hidden = false;
+    imageLoader.hidden = true;
+    enlargedImage.src = source;
+    enlargedImage.alt = image.alt;
+  }
+
   function agrandirImage(image) {
     imageOpener = image;
-    enlargedImage.src = image.src;
-    enlargedImage.alt = image.alt;
     imageCaption.textContent = image.closest("figure")?.querySelector("figcaption")?.textContent || image.alt;
+    enlargedImage.hidden = true;
+    imageLoader.hidden = false;
+
+    const pngSource = image.dataset.pngSrc;
+    if (!pngSource) {
+      afficherDansLaFenetre(image.src, image);
+    } else {
+      const png = new Image();
+      png.onload = () => afficherDansLaFenetre(pngSource, image);
+      png.onerror = () => afficherDansLaFenetre(image.src, image);
+      png.src = pngSource;
+    }
+
     imageDialog.showModal();
     closeButton.focus();
   }
@@ -102,6 +125,7 @@
     if (event.target === imageDialog) imageDialog.close();
   });
   imageDialog.addEventListener("close", () => {
+    enlargedImage.removeAttribute("src");
     if (imageOpener) imageOpener.focus();
     imageOpener = null;
   });
@@ -126,7 +150,9 @@
     .training-image-dialog-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .5rem; }
     .training-image-dialog-caption { margin: 0; color: #1e3a8a; font-weight: 700; }
     .training-image-dialog-close { flex: 0 0 auto; padding: .45rem .8rem; }
+    .training-image-dialog-loader { min-width: 240px; padding: 2rem; color: #64748b; text-align: center; }
     .training-image-dialog-img { display: block; max-width: 92vw; max-height: calc(96vh - 5rem); max-height: calc(96dvh - 5rem); width: auto; height: auto; object-fit: contain; }
+    .training-image-dialog-img[hidden] { display: none; }
     @media (max-width: 600px) { .training-module summary { font-size: 1rem; } .training-count { margin-left: 0; } dialog.training-image-dialog { padding: .5rem; } .training-image-dialog-bar { align-items: flex-start; } }
   `;
   document.head.appendChild(style);
