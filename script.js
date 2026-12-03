@@ -137,7 +137,10 @@ async function appelDropbox(methode, chemin, contenu = null) {
       },
       body: contenu
     });
-    if (!response.ok) throw new Error(`Erreur Dropbox: ${response.status}`);
+    if (!response.ok) {
+      if (response.status === 401) throw new Error("Token Dropbox invalide ou expiré. Vérifiez ou remplacez le token.");
+      throw new Error(`Erreur Dropbox: ${response.status}`);
+    }
     return response.json();
   }
 
@@ -149,9 +152,22 @@ async function appelDropbox(methode, chemin, contenu = null) {
         "Dropbox-API-Arg": JSON.stringify({ path: chemin })
       }
     });
-    if (response.status === 409) return null;
+
+    // Dropbox répond 409 path/not_found lorsque le fichier d'historique n'existe pas encore.
+    // C'est le cas normal d'un compte sans vol enregistré : le tableau affichera son état vide.
+    if (response.status === 409) {
+      const details = await response.text();
+      if (details.includes("path/not_found")) return null;
+      throw new Error("Dropbox a refusé l'accès au fichier d'historique. Vérifiez son chemin et les autorisations du token.");
+    }
+    if (response.status === 401) {
+      throw new Error("Token Dropbox invalide ou expiré. Vérifiez ou remplacez le token.");
+    }
     if (!response.ok) throw new Error(`Erreur Dropbox: ${response.status}`);
-    return JSON.parse(await response.text());
+
+    const texte = await response.text();
+    if (!texte.trim()) return null;
+    return JSON.parse(texte);
   }
 }
 
@@ -169,7 +185,7 @@ async function chargerVols() {
     afficherVols();
   } catch (erreur) {
     console.error(erreur);
-    historyBody.innerHTML = `<tr><td colspan="9" class="empty-message">❌ Erreur : ${securiserTexte(erreur.message)}</td></tr>`;
+    historyBody.innerHTML = `<tr><td colspan="9" class="empty-message">❌ ${securiserTexte(erreur.message)}</td></tr>`;
   } finally {
     loadingMessage.style.display = "none";
     tableContainer.style.display = "block";
@@ -236,7 +252,6 @@ form.addEventListener("submit", async event => {
   submitButton.disabled = true;
   submitButton.textContent = "Enregistrement…";
   try {
-    // Recharger les données avant ajout afin de ne pas écraser l'historique Dropbox.
     const donnees = await appelDropbox("GET", "/drone/historique-vols.json");
     flights = Array.isArray(donnees) ? donnees : [];
     flights.push(vol);
