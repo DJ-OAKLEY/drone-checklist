@@ -120,12 +120,25 @@
     }
   });
 
+  /* Contrôle commun des onglets, y compris Formation ajoutée dynamiquement.
+     Ce gestionnaire délégué garantit qu'un seul onglet et son contenu restent actifs. */
+  document.addEventListener("click", event => {
+    const button = event.target.closest(".tabs .tab-button[data-tab]");
+    if (!button) return;
+
+    const target = document.getElementById(button.dataset.tab);
+    if (!target || !target.classList.contains("tab-content")) return;
+
+    document.querySelectorAll(".tabs .tab-button").forEach(tab => {
+      const selected = tab === button;
+      tab.classList.toggle("active", selected);
+      tab.setAttribute("aria-selected", String(selected));
+    });
+    document.querySelectorAll(".tab-content").forEach(content => {
+      content.classList.toggle("active", content === target);
+    });
+  });
+
   actualiserSelectionDrone();
   afficherDrones();
-
-  // Charger le module de formation après les fonctionnalités principales.
-  const formationScript = document.createElement("script");
-  formationScript.src = "formation.js";
-  formationScript.defer = true;
-  document.body.appendChild(formationScript);
 })();
