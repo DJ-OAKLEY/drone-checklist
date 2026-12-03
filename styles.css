@@ -79,9 +79,7 @@ main {
   transition: all 0.2s ease;
 }
 
-.tab-button:hover {
-  background: #cbd5e1;
-}
+.tab-button:hover { background: #cbd5e1; }
 
 .tab-button.active {
   color: white;
@@ -93,9 +91,7 @@ main {
   animation: fadeIn 0.3s ease;
 }
 
-.tab-content.active {
-  display: block;
-}
+.tab-content.active { display: block; }
 
 @keyframes fadeIn {
   from { opacity: 0; }
@@ -119,9 +115,7 @@ main {
   transition: box-shadow 0.2s ease;
 }
 
-.checklist-card:hover {
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
-}
+.checklist-card:hover { box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1); }
 
 .card-header {
   padding: 1rem;
@@ -139,10 +133,7 @@ main {
   font-weight: 700;
 }
 
-.card-actions {
-  display: flex;
-  gap: 0.4rem;
-}
+.card-actions { display: flex; gap: 0.4rem; }
 
 .btn-small {
   padding: 0.35rem 0.65rem;
@@ -157,23 +148,12 @@ main {
   transition: background 0.2s ease;
 }
 
-.btn-small:hover {
-  background: rgba(255, 255, 255, 0.3);
-}
+.btn-small:hover { background: rgba(255, 255, 255, 0.3); }
 
 /* ITEMS GROUPÉS */
-.checklist-items {
-  padding: 0;
-  margin: 0;
-}
-
-.item-group {
-  border-bottom: 1px solid #f0f0f0;
-}
-
-.item-group:last-child {
-  border-bottom: none;
-}
+.checklist-items { padding: 0; margin: 0; }
+.item-group { border-bottom: 1px solid #f0f0f0; }
+.item-group:last-child { border-bottom: none; }
 
 .item-title {
   padding: 0.7rem 1rem;
@@ -202,13 +182,8 @@ main {
   transition: background 0.2s ease;
 }
 
-.checklist li:last-child {
-  border-bottom: none;
-}
-
-.checklist li:hover {
-  background: #f9fafb;
-}
+.checklist li:last-child { border-bottom: none; }
+.checklist li:hover { background: #f9fafb; }
 
 .checklist input[type="checkbox"] {
   width: 1.1rem;
@@ -244,9 +219,7 @@ main {
   width: 100%;
 }
 
-.btn-reset:hover {
-  background: #cbd5e1;
-}
+.btn-reset:hover { background: #cbd5e1; }
 
 /* CARTES FORMULAIRE */
 .card {
@@ -273,23 +246,13 @@ main {
   margin-bottom: 1rem;
 }
 
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-}
-
-.form-group.full {
-  grid-column: 1 / -1;
-}
-
-.form-group label {
-  font-weight: bold;
-  font-size: 0.9rem;
-}
+.form-group { display: flex; flex-direction: column; gap: 0.3rem; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label { font-weight: bold; font-size: 0.9rem; }
 
 input,
-textarea {
+textarea,
+select {
   width: 100%;
   padding: 0.6rem;
   border: 1px solid var(--bordure);
@@ -302,15 +265,13 @@ textarea {
 }
 
 input:focus,
-textarea:focus {
+textarea:focus,
+select:focus {
   outline: 2px solid rgba(37, 99, 235, 0.25);
   border-color: var(--bleu);
 }
 
-textarea {
-  min-height: 80px;
-  resize: vertical;
-}
+textarea { min-height: 80px; resize: vertical; }
 
 .actions {
   display: flex;
@@ -332,30 +293,13 @@ button {
   transition: background-color 0.2s ease;
 }
 
-button:hover {
-  background: #1d4ed8;
-}
-
-button:active {
-  transform: scale(0.98);
-}
-
-button.secondary {
-  color: var(--texte);
-  background: #e2e8f0;
-}
-
-button.secondary:hover {
-  background: #cbd5e1;
-}
-
-button.danger {
-  background: var(--danger);
-}
-
-button.danger:hover {
-  background: #b91c1c;
-}
+button:hover { background: #1d4ed8; }
+button:active { transform: scale(0.98); }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+button.secondary { color: var(--texte); background: #e2e8f0; }
+button.secondary:hover { background: #cbd5e1; }
+button.danger { background: var(--danger); }
+button.danger:hover { background: #b91c1c; }
 
 .table-wrapper {
   overflow-x: auto;
@@ -385,22 +329,9 @@ th {
   font-weight: 700;
 }
 
-tr:nth-child(even) {
-  background: #f8fafc;
-}
-
-.empty-message {
-  padding: 1rem;
-  color: var(--gris);
-  text-align: center;
-  font-style: italic;
-}
-
-.save-info {
-  margin-top: 0.8rem;
-  color: var(--vert);
-  font-size: 0.85rem;
-}
+tr:nth-child(even) { background: #f8fafc; }
+.empty-message { padding: 1rem; color: var(--gris); text-align: center; font-style: italic; }
+.save-info { margin-top: 0.8rem; color: var(--vert); font-size: 0.85rem; }
 
 .success-message {
   display: none;
@@ -413,26 +344,14 @@ tr:nth-child(even) {
   animation: slideDown 0.3s ease;
 }
 
-.success-message.show {
-  display: block;
-}
+.success-message.show { display: block; }
 
 @keyframes slideDown {
-  from {
-    opacity: 0;
-    transform: translateY(-10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-.loading {
-  padding: 1rem;
-  color: var(--gris);
-  text-align: center;
-}
+.loading { padding: 1rem; color: var(--gris); text-align: center; }
 
 footer {
   padding: 1rem;
@@ -442,260 +361,44 @@ footer {
   border-top: 1px solid var(--bordure);
 }
 
-/* RESPONSIVE TABLET */
-@media (max-width: 1024px) {
-  .checklist-grid {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1rem;
-  }
-
-  .card-header {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .card-actions {
-    width: 100%;
-  }
-
-  .card-actions button {
-    flex: 1;
-  }
+/* Checklist : codes couleur distincts, repris du visuel pré-vol. */
+.checklist-phase { --phase-color: var(--bleu); --phase-soft: #e6eefc; }
+.checklist-phase .card-header { background: var(--phase-color); }
+.checklist-phase .checklist-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 2.75rem;
+  margin-right: 0.2rem;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(255,255,255,.2);
+  font-size: 1.35rem;
 }
-
-/* RESPONSIVE MOBILE */
-@media (max-width: 768px) {
-  main {
-    width: 96%;
-    margin: 0.8rem auto 1.5rem;
-  }
-
-  header {
-    padding: 1rem 0.8rem;
-  }
-
-  header h1 {
-    font-size: 1.3rem;
-    margin-bottom: 0.2rem;
-  }
-
-  header p {
-    font-size: 0.8rem;
-  }
-
-  .checklist-grid {
-    grid-template-columns: 1fr;
-    gap: 0.8rem;
-  }
-
-  .card-header {
-    padding: 0.8rem;
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .card-header h2 {
-    font-size: 1rem;
-    margin: 0;
-  }
-
-  .card-actions {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.4rem;
-  }
-
-  .btn-small {
-    padding: 0.4rem 0.5rem;
-    font-size: 0.7rem;
-  }
-
-  .item-title {
-    padding: 0.6rem 0.8rem;
-    font-size: 0.85rem;
-  }
-
-  .checklist li {
-    padding: 0.5rem 0.8rem;
-  }
-
-  .checklist label {
-    font-size: 0.9rem;
-  }
-
-  .card {
-    padding: 0.8rem;
-    margin-bottom: 0.8rem;
-  }
-
-  .card h2 {
-    font-size: 1rem;
-    padding-bottom: 0.5rem;
-  }
-
-  .tabs {
-    gap: 0.2rem;
-  }
-
-  .tab-button {
-    flex: 1 1 calc(50% - 0.15rem);
-    padding: 0.6rem 0.5rem;
-    font-size: 0.8rem;
-  }
-
-  .form-grid {
-    grid-template-columns: 1fr;
-    gap: 0.6rem;
-  }
-
-  input,
-  textarea {
-    padding: 0.5rem;
-    font-size: 16px; /* Évite le zoom sur iOS */
-  }
-
-  button {
-    padding: 0.5rem 0.8rem;
-    font-size: 0.9rem;
-  }
-
-  .actions {
-    gap: 0.5rem;
-  }
-
-  .actions button {
-    flex: 1 1 calc(50% - 0.25rem);
-  }
-
-  .btn-reset {
-    padding: 0.6rem 1rem;
-    font-size: 0.9rem;
-  }
-
-  table {
-    min-width: 100%;
-    font-size: 0.8rem;
-  }
-
-  th,
-  td {
-    padding: 0.4rem;
-  }
-
-  .table-wrapper {
-    margin: -0.8rem -0.8rem 0;
-    padding: 0.8rem;
-  }
-
-  footer {
-    font-size: 0.75rem;
-    padding: 0.8rem;
-  }
+.checklist-phase.phase-aircraft { --phase-color: #1e5bd6; --phase-soft: #e6eefc; }
+.checklist-phase.phase-pilot { --phase-color: #0597ae; --phase-soft: #def6fa; }
+.checklist-phase.phase-environment { --phase-color: #16843e; --phase-soft: #dff3e5; }
+.checklist-phase.phase-airspace { --phase-color: #553bb8; --phase-soft: #eae5fa; }
+.checklist-phase.phase-documents { --phase-color: #c9820a; --phase-soft: #fdf0d9; }
+.checklist-phase .checklist input[type="checkbox"] { accent-color: var(--phase-color); }
+.checklist-phase .checklist li:focus-within { background: var(--phase-soft); }
+.mission-plan {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem 1.5rem;
+  margin: 0 0 1.5rem;
+  border-radius: 12px;
+  color: white;
+  background: #0e2a47;
 }
+.mission-plan-icon { color: #06b6d4; font-size: 1.8rem; }
+.mission-plan h2 { margin: 0 0 .25rem; font-size: 1.1rem; }
+.mission-plan p { margin: 0; color: #cfe0ff; }
+.mission-plan-check { display: flex; align-items: center; gap: .5rem; margin-left: auto; white-space: nowrap; }
+.mission-plan-check input { width: 1.1rem; height: 1.1rem; accent-color: #06b6d4; }
 
-/* RESPONSIVE PETIT MOBILE */
-@media (max-width: 480px) {
-  main {
-    width: 98%;
-  }
-
-  header {
-    padding: 0.8rem 0.6rem;
-  }
-
-  header h1 {
-    font-size: 1.1rem;
-  }
-
-  header p {
-    font-size: 0.75rem;
-  }
-
-  .checklist-grid {
-    grid-template-columns: 1fr;
-    gap: 0.6rem;
-  }
-
-  .card-header {
-    padding: 0.6rem;
-  }
-
-  .card-header h2 {
-    font-size: 0.95rem;
-  }
-
-  .card-actions {
-    width: 100%;
-  }
-
-  .btn-small {
-    padding: 0.3rem 0.4rem;
-    font-size: 0.65rem;
-  }
-
-  .item-title {
-    padding: 0.5rem 0.6rem;
-    font-size: 0.8rem;
-  }
-
-  .checklist li {
-    padding: 0.4rem 0.6rem;
-    gap: 0.5rem;
-  }
-
-  .checklist input[type="checkbox"] {
-    width: 1rem;
-    height: 1rem;
-  }
-
-  .checklist label {
-    font-size: 0.85rem;
-  }
-
-  .card {
-    padding: 0.6rem;
-  }
-
-  .notice {
-    padding: 0.6rem;
-    font-size: 0.8rem;
-  }
-
-  .actions button {
-    flex: 1 1 100%;
-  }
-}
-
-/* IMPRESSION */
-@media print {
-  body {
-    background: white;
-  }
-
-  header {
-    background: var(--bleu-fonce);
-    color: white;
-  }
-
-  .tabs,
-  .card-actions,
-  .actions,
-  footer,
-  .notice {
-    display: none;
-  }
-
-  .checklist-card {
-    page-break-inside: avoid;
-    box-shadow: none;
-    border: 1px solid #ccc;
-  }
-
-  table {
-    page-break-inside: avoid;
-  }
-}
 /* STYLE NUMÉRO DE SÉRIE */
 code {
   background: #f0f0f0;
@@ -706,54 +409,69 @@ code {
   color: #1a1a1a;
 }
 
-/* RESPONSIVE TABLEAU AVEC NUMÉRO DE SÉRIE */
-@media (max-width: 1200px) {
-  table {
-    font-size: 0.85rem;
-  }
-
-  th,
-  td {
-    padding: 0.5rem;
-  }
-
-  code {
-    font-size: 0.75rem;
-  }
-}
-
-@media (max-width: 900px) {
-  table {
-    font-size: 0.8rem;
-  }
-
-  th,
-  td {
-    padding: 0.4rem;
-  }
-
-  code {
-    font-size: 0.7rem;
-  }
-
-  .table-wrapper {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .checklist-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+  .card-header { flex-direction: column; align-items: flex-start; }
+  .card-actions { width: 100%; }
+  .card-actions button { flex: 1; }
 }
 
 @media (max-width: 768px) {
-  table {
-    font-size: 0.75rem;
-  }
+  main { width: 96%; margin: 0.8rem auto 1.5rem; }
+  header { padding: 1rem 0.8rem; }
+  header h1 { font-size: 1.3rem; margin-bottom: 0.2rem; }
+  header p { font-size: 0.8rem; }
+  .checklist-grid { grid-template-columns: 1fr; gap: 0.8rem; }
+  .card-header { padding: 0.8rem; flex-direction: column; align-items: flex-start; }
+  .card-header h2 { font-size: 1rem; margin: 0; }
+  .card-actions { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+  .btn-small { padding: 0.4rem 0.5rem; font-size: 0.7rem; }
+  .item-title { padding: 0.6rem 0.8rem; font-size: 0.85rem; }
+  .checklist li { padding: 0.5rem 0.8rem; }
+  .checklist label { font-size: 0.9rem; }
+  .card { padding: 0.8rem; margin-bottom: 0.8rem; }
+  .card h2 { font-size: 1rem; padding-bottom: 0.5rem; }
+  .tabs { gap: 0.2rem; }
+  .tab-button { flex: 1 1 calc(50% - 0.15rem); padding: 0.6rem 0.5rem; font-size: 0.8rem; }
+  .form-grid { grid-template-columns: 1fr; gap: 0.6rem; }
+  input, textarea, select { padding: 0.5rem; font-size: 16px; }
+  button { padding: 0.5rem 0.8rem; font-size: 0.9rem; }
+  .actions { gap: 0.5rem; }
+  .actions button { flex: 1 1 calc(50% - 0.25rem); }
+  .btn-reset { padding: 0.6rem 1rem; font-size: 0.9rem; }
+  table { min-width: 100%; font-size: 0.8rem; }
+  th, td { padding: 0.4rem; }
+  .table-wrapper { margin: -0.8rem -0.8rem 0; padding: 0.8rem; }
+  footer { font-size: 0.75rem; padding: 0.8rem; }
+  .mission-plan { align-items: flex-start; flex-wrap: wrap; padding: 1rem; }
+  .mission-plan-check { margin-left: 0; }
+}
 
-  th,
-  td {
-    padding: 0.35rem;
-  }
+@media (max-width: 480px) {
+  main { width: 98%; }
+  header { padding: 0.8rem 0.6rem; }
+  header h1 { font-size: 1.1rem; }
+  header p { font-size: 0.75rem; }
+  .checklist-grid { grid-template-columns: 1fr; gap: 0.6rem; }
+  .card-header { padding: 0.6rem; }
+  .card-header h2 { font-size: 0.95rem; }
+  .card-actions { width: 100%; }
+  .btn-small { padding: 0.3rem 0.4rem; font-size: 0.65rem; }
+  .item-title { padding: 0.5rem 0.6rem; font-size: 0.8rem; }
+  .checklist li { padding: 0.4rem 0.6rem; gap: 0.5rem; }
+  .checklist input[type="checkbox"] { width: 1rem; height: 1rem; }
+  .checklist label { font-size: 0.85rem; }
+  .card { padding: 0.6rem; }
+  .notice { padding: 0.6rem; font-size: 0.8rem; }
+  .actions button { flex: 1 1 100%; }
+}
 
-  code {
-    font-size: 0.65rem;
-    padding: 0.15rem 0.3rem;
-  }
+/* IMPRESSION */
+@media print {
+  body { background: white; }
+  header { background: var(--bleu-fonce); color: white; }
+  .tabs, .card-actions, .actions, footer, .notice { display: none; }
+  .checklist-card { page-break-inside: avoid; box-shadow: none; border: 1px solid #ccc; }
+  table { page-break-inside: avoid; }
 }
