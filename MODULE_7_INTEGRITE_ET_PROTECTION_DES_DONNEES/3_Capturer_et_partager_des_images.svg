@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="cp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="cp-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#cp-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Capturer &amp; partager des images</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">QUATRE RÉFLEXES POUR RESTER CONFORME</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 7</text>
+
+  <!-- 4 cards -->
+  <g transform="translate(64 150)">
+    <rect width="524" height="220" rx="20" fill="#fff" filter="url(#cp-sh)"/>
+    <rect width="10" height="220" rx="5" fill="#1E5BD6"/>
+    <circle cx="64" cy="64" r="30" fill="#DCE9FF"/>
+    <g transform="translate(64 64)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="0" y1="-16" x2="0" y2="14"/><path d="M-7 -8 L0 -16 L7 -8"/><line x1="-14" y1="14" x2="14" y2="14"/></g>
+    <text x="112" y="56" font-size="20" font-weight="800" fill="#0E2A47">Voler haut</text>
+    <text x="112" y="84" font-size="13.5" font-weight="700" fill="#15409A">pour l'anonymat</text>
+    <text x="40" y="138" font-size="14" font-weight="600" fill="#37496A">À basse altitude, les personnes au sol</text>
+    <text x="40" y="160" font-size="14" font-weight="600" fill="#37496A">deviennent identifiables.</text>
+    <text x="40" y="190" font-size="14" font-weight="800" fill="#0E2A47">Privilégier la haute altitude.</text>
+  </g>
+
+  <g transform="translate(612 150)">
+    <rect width="524" height="220" rx="20" fill="#fff" filter="url(#cp-sh)"/>
+    <rect width="10" height="220" rx="5" fill="#06B6D4"/>
+    <circle cx="64" cy="64" r="30" fill="#DEF6FA"/>
+    <g transform="translate(64 64)" fill="#0597AE"><circle cx="-9" cy="-7" r="5.5"/><path d="M-19 9 a10 10 0 0 1 20 0 z"/><circle cx="9" cy="-4" r="5"/><path d="M0 11 a9 9 0 0 1 18 0 z"/></g>
+    <text x="112" y="56" font-size="20" font-weight="800" fill="#0E2A47">Éviter les foules</text>
+    <text x="112" y="84" font-size="13.5" font-weight="700" fill="#0597AE">zones densément peuplées</text>
+    <text x="40" y="138" font-size="14" font-weight="600" fill="#37496A">Là où les individus sont facilement</text>
+    <text x="40" y="160" font-size="14" font-weight="600" fill="#37496A">identifiables.</text>
+    <text x="40" y="190" font-size="14" font-weight="800" fill="#0E2A47">Voler aux heures creuses.</text>
+  </g>
+
+  <g transform="translate(64 390)">
+    <rect width="524" height="220" rx="20" fill="#fff" filter="url(#cp-sh)"/>
+    <rect width="10" height="220" rx="5" fill="#16A34A"/>
+    <circle cx="64" cy="64" r="30" fill="#DFF3E5"/>
+    <g transform="translate(64 64)" fill="none" stroke="#13863B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 0 l6 6 l12 -14"/></g>
+    <text x="112" y="56" font-size="20" font-weight="800" fill="#0E2A47">Autorisation</text>
+    <text x="112" y="84" font-size="13.5" font-weight="700" fill="#0F7A37">avant de publier</text>
+    <text x="40" y="138" font-size="14" font-weight="600" fill="#37496A">Accord des personnes visibles avant</text>
+    <text x="40" y="160" font-size="14" font-weight="600" fill="#37496A">toute diffusion.</text>
+    <text x="40" y="190" font-size="14" font-weight="800" fill="#0E2A47">Respecter les espaces privés.</text>
+  </g>
+
+  <g transform="translate(612 390)">
+    <rect width="524" height="220" rx="20" fill="#fff" filter="url(#cp-sh)"/>
+    <rect width="10" height="220" rx="5" fill="#6549D0"/>
+    <circle cx="64" cy="64" r="30" fill="#EAE5FA"/>
+    <g transform="translate(64 64)" fill="none" stroke="#553BB8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 16 C-12 0 -12 -16 0 -16 C12 -16 12 0 0 16 z"/><circle cx="0" cy="-6" r="4.5"/></g>
+    <text x="112" y="56" font-size="20" font-weight="800" fill="#0E2A47">Données de localisation</text>
+    <text x="112" y="84" font-size="13.5" font-weight="700" fill="#4A35A0">elles aussi protégées</text>
+    <text x="40" y="138" font-size="14" font-weight="600" fill="#37496A">Les coordonnées géographiques liées aux</text>
+    <text x="40" y="160" font-size="14" font-weight="600" fill="#37496A">images sont des données personnelles.</text>
+    <text x="40" y="190" font-size="14" font-weight="800" fill="#0E2A47">Les protéger comme le reste.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="630" width="1072" height="56" rx="16" fill="#0E2A47"/>
+  <text x="600" y="665" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">En lieu public, la photo est généralement permise — mais publier exige l'accord des personnes.</text>
+
+  <text x="64" y="734" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 7 — Intégrité &amp; protection des données</text>
+</svg>

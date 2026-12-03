@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ap5-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ap5-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ap5-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Atterrissage &amp; après le vol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">CLÔTURER LA MISSION EN SÉCURITÉ</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 5</text>
+
+  <!-- LEFT : atterrissage -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="470" rx="20" fill="#fff" filter="url(#ap5-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#06B6D4"/>
+    <g transform="translate(40 35)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 14 h28 M0 14 V-12 M-8 -4 L0 -12 L8 -4"/></g>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">Atterrissage</text>
+
+    <text x="32" y="110" font-size="14.5" font-weight="800" fill="#0E2A47">Deux options</text>
+    <g transform="translate(32 124)">
+      <rect width="216" height="58" rx="12" fill="#E2F6F9"/>
+      <text x="108" y="32" font-size="14.5" font-weight="800" fill="#0597AE" text-anchor="middle">Automatique (RTH)</text>
+      <text x="108" y="50" font-size="11.5" font-weight="600" fill="#37496A" text-anchor="middle">retour au point de départ</text>
+    </g>
+    <g transform="translate(264 124)">
+      <rect width="216" height="58" rx="12" fill="#EAF1FF"/>
+      <text x="108" y="32" font-size="14.5" font-weight="800" fill="#15409A" text-anchor="middle">Manuel</text>
+      <text x="108" y="50" font-size="11.5" font-weight="600" fill="#37496A" text-anchor="middle">reprise du contrôle</text>
+    </g>
+
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(32 222)"><circle cx="9" cy="-5" r="11" fill="#E2F6F9"/><path d="M5 -5 l3 3 l5 -6" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Inspecter la zone : obstacles ?</text></g>
+      <g transform="translate(32 266)"><circle cx="9" cy="-5" r="11" fill="#E2F6F9"/><path d="M5 -5 l3 3 l5 -6" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">À distance des obstacles &amp; personnes</text></g>
+      <g transform="translate(32 310)"><circle cx="9" cy="-5" r="11" fill="#E2F6F9"/><path d="M5 -5 l3 3 l5 -6" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Voilure fixe : zone plus spacieuse</text></g>
+      <g transform="translate(32 354)"><circle cx="9" cy="-5" r="11" fill="#E2F6F9"/><path d="M5 -5 l3 3 l5 -6" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Couper l'alimentation du drone</text></g>
+    </g>
+    <rect x="32" y="392" width="448" height="54" rx="12" fill="#EAF1FF"/>
+    <text x="52" y="424" font-size="13.5" font-weight="700" fill="#15409A">Si besoin : informer la tour de contrôle de la fin du vol.</text>
+  </g>
+
+  <!-- RIGHT : après le vol -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="470" rx="20" fill="#fff" filter="url(#ap5-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#16A34A"/>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">Après le vol</text>
+    <g transform="translate(40 35)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="-3" cy="-3" r="11"/><line x1="5" y1="5" x2="14" y2="14"/></g>
+
+    <text x="32" y="106" font-size="14.5" font-weight="800" fill="#0E2A47">Inspection visuelle</text>
+    <g font-size="13.5" font-weight="700" fill="#37496A">
+      <g transform="translate(32 134)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Dommages / usure structure &amp; câbles</text></g>
+      <g transform="translate(32 162)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Vis, supports &amp; joints bien fixés</text></g>
+      <g transform="translate(32 190)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Hélices : pas de craquement (paliers)</text></g>
+      <g transform="translate(32 218)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Hélices abîmées → remplacer</text></g>
+    </g>
+
+    <rect x="32" y="246" width="448" height="2" fill="#EEF1F5"/>
+    <text x="32" y="288" font-size="14.5" font-weight="800" fill="#0E2A47">Entretien des batteries</text>
+    <g font-size="13.5" font-weight="700" fill="#37496A">
+      <g transform="translate(32 316)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Retirer &amp; recharger dès que possible</text></g>
+      <g transform="translate(32 344)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Stocker au frais, à l'abri, sur surface ininflammable</text></g>
+    </g>
+    <rect x="32" y="368" width="448" height="78" rx="12" fill="#FDE7EC"/>
+    <text x="52" y="396" font-size="13.5" font-weight="800" fill="#B0294A">Ne pas laisser une batterie déchargée</text>
+    <text x="52" y="420" font-size="13" font-weight="600" fill="#37496A">Sous 10 % de charge : dommages permanents</text>
+    <text x="52" y="438" font-size="13" font-weight="600" fill="#37496A">et batterie potentiellement dangereuse.</text>
+  </g>
+
+  <text x="64" y="666" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 5 — Procédures opérationnelles</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="z-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <linearGradient id="z-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C6BE6"/><stop offset="1" stop-color="#15409A"/>
+    </linearGradient>
+    <filter id="z-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#z-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les types de zones à connaître</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">SAVOIR OÙ LE VOL EST PERMIS, CONDITIONNÉ OU INTERDIT</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 2</text>
+
+  <text x="64" y="148" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">ZONES HÉRITÉES DE L'AVIATION CLASSIQUE</text>
+
+  <!-- P -->
+  <g transform="translate(64 164)">
+    <rect width="250" height="232" rx="18" fill="#fff" filter="url(#z-sh)"/>
+    <rect x="96" y="26" width="58" height="58" rx="14" fill="#E11D48"/>
+    <text x="125" y="66" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">P</text>
+    <text x="125" y="124" font-size="18" font-weight="800" fill="#0E2A47" text-anchor="middle">Prohibée</text>
+    <text x="125" y="156" font-size="13" font-weight="700" fill="#B0294A" text-anchor="middle">Vol strictement interdit</text>
+    <text x="125" y="182" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">Nucléaire · Seveso</text>
+    <text x="125" y="202" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">sites militaires</text>
+    <text x="125" y="222" font-size="12.5" font-weight="800" fill="#0E2A47" text-anchor="middle">même &lt; 250 g</text>
+  </g>
+
+  <!-- R -->
+  <g transform="translate(338 164)">
+    <rect width="250" height="232" rx="18" fill="#fff" filter="url(#z-sh)"/>
+    <rect x="96" y="26" width="58" height="58" rx="14" fill="#F59E0B"/>
+    <text x="125" y="66" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">R</text>
+    <text x="125" y="124" font-size="18" font-weight="800" fill="#0E2A47" text-anchor="middle">Réglementée</text>
+    <text x="125" y="156" font-size="13" font-weight="700" fill="#B5780C" text-anchor="middle">Vol sous conditions</text>
+    <text x="125" y="182" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">horaires · plafond</text>
+    <text x="125" y="202" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">contact préalable</text>
+    <text x="125" y="222" font-size="12.5" font-weight="800" fill="#0E2A47" text-anchor="middle">publié à l'AIP</text>
+  </g>
+
+  <!-- D -->
+  <g transform="translate(612 164)">
+    <rect width="250" height="232" rx="18" fill="#fff" filter="url(#z-sh)"/>
+    <rect x="96" y="26" width="58" height="58" rx="14" fill="#F97316"/>
+    <text x="125" y="66" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">D</text>
+    <text x="125" y="124" font-size="18" font-weight="800" fill="#0E2A47" text-anchor="middle">Dangereuse</text>
+    <text x="125" y="156" font-size="13" font-weight="700" fill="#C2410C" text-anchor="middle">Activité à risque</text>
+    <text x="125" y="182" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">tirs · parachutages</text>
+    <text x="125" y="202" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">voltige aérienne</text>
+    <text x="125" y="222" font-size="12.5" font-weight="800" fill="#0E2A47" text-anchor="middle">à éviter si active</text>
+  </g>
+
+  <!-- ZIPVA -->
+  <g transform="translate(886 164)">
+    <rect width="250" height="232" rx="18" fill="#fff" filter="url(#z-sh)"/>
+    <rect x="96" y="26" width="58" height="58" rx="14" fill="#6549D0"/>
+    <g transform="translate(125 55)" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-15" y="-8" width="30" height="20" rx="3"/><circle cx="0" cy="2" r="6"/><rect x="-11" y="-12" width="9" height="5" rx="1.5" fill="#fff" stroke="none"/>
+      <line x1="-17" y1="-12" x2="17" y2="16" stroke-width="3"/>
+    </g>
+    <text x="125" y="124" font-size="18" font-weight="800" fill="#0E2A47" text-anchor="middle">ZIPVA</text>
+    <text x="125" y="156" font-size="13" font-weight="700" fill="#4A35A0" text-anchor="middle">Prise de vue interdite</text>
+    <text x="125" y="182" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">survol parfois permis</text>
+    <text x="125" y="202" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">captation prohibée</text>
+    <text x="125" y="222" font-size="12.5" font-weight="800" fill="#0E2A47" text-anchor="middle">violet sur Géoportail</text>
+  </g>
+
+  <!-- UAS highlighted -->
+  <g transform="translate(64 430)">
+    <rect width="1072" height="232" rx="20" fill="#fff" filter="url(#z-sh)"/>
+    <rect width="1072" height="232" rx="20" fill="none" stroke="#1E5BD6" stroke-width="2.5"/>
+    <rect x="40" y="40" width="150" height="150" rx="20" fill="url(#z-blue)"/>
+    <text x="115" y="118" font-size="34" font-weight="800" fill="#fff" text-anchor="middle">UAS</text>
+    <text x="115" y="150" font-size="13" font-weight="700" fill="#CFE0FF" text-anchor="middle">zones géo.</text>
+
+    <rect x="828" y="44" width="200" height="34" rx="17" fill="#DCE9FF"/>
+    <text x="928" y="67" font-size="13" font-weight="800" fill="#15409A" text-anchor="middle">RÉFÉRENCE OFFICIELLE</text>
+
+    <text x="224" y="92" font-size="24" font-weight="800" fill="#0E2A47">Zones géographiques UAS</text>
+    <text x="224" y="122" font-size="15.5" font-weight="600" fill="#37496A">Définies par le règlement <tspan font-weight="800" fill="#15409A">(UE) 2019/947</tspan> — elles fixent, pour les drones, où</text>
+    <text x="224" y="146" font-size="15.5" font-weight="600" fill="#37496A">l'on peut décoller en catégorie Ouverte.</text>
+
+    <g font-size="14" font-weight="700" fill="#0E2A47">
+      <g transform="translate(224 176)"><circle cx="6" cy="-4" r="5" fill="#E11D48"/><text x="20" y="0">Interdire le vol</text></g>
+      <g transform="translate(420 176)"><circle cx="6" cy="-4" r="5" fill="#F59E0B"/><text x="20" y="0">Autoriser sous conditions</text></g>
+      <g transform="translate(700 176)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="20" y="0">Exiger des équipements</text></g>
+    </g>
+    <text x="224" y="210" font-size="13.5" font-weight="700" fill="#5E84C4">Consultables sur le Géoportail — couche dédiée aux restrictions UAS.</text>
+  </g>
+
+  <text x="64" y="708" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 2 — Limitations de l'espace aérien</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="cg-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="cg-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#cg-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Charge utile &amp; centre de gravité</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">CE QU'ON EMBARQUE CHANGE LE COMPORTEMENT DU DRONE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 11</text>
+
+  <!-- charge utile definition -->
+  <g transform="translate(64 148)">
+    <rect width="1072" height="100" rx="20" fill="#fff" filter="url(#cg-sh)"/>
+    <rect width="10" height="100" rx="5" fill="#1E5BD6"/>
+    <circle cx="74" cy="50" r="30" fill="#DCE9FF"/>
+    <g transform="translate(74 50)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-14" y="-10" width="28" height="22" rx="3"/><path d="M-14 -4 L0 4 L14 -4"/></g>
+    <text x="126" y="46" font-size="16.5" font-weight="800" fill="#0E2A47">Charge utile = tout ce qui n'est pas intégré au drone dès sa conception.</text>
+    <text x="126" y="74" font-size="14" font-weight="600" fill="#37496A">Caméras, stabilisateurs, protections d'hélices en font aussi partie — pas seulement le fret transporté.</text>
+  </g>
+
+  <!-- poids max + effets -->
+  <g transform="translate(64 270)">
+    <rect width="524" height="170" rx="20" fill="#fff" filter="url(#cg-sh)"/>
+    <text x="32" y="44" font-size="16" font-weight="800" fill="#0E2A47">Poids maximal au décollage</text>
+    <text x="32" y="76" font-size="13.5" font-weight="600" fill="#37496A">Drone + charge utile : ne jamais dépasser</text>
+    <text x="32" y="96" font-size="13.5" font-weight="800" fill="#15409A">la valeur indiquée par le fabricant.</text>
+    <text x="32" y="128" font-size="13" font-weight="600" fill="#5B6B82">Tenir compte aussi de la classe et de la</text>
+    <text x="32" y="148" font-size="13" font-weight="600" fill="#5B6B82">catégorie d'exploitation.</text>
+  </g>
+  <g transform="translate(612 270)">
+    <rect width="524" height="170" rx="20" fill="#fff" filter="url(#cg-sh)"/>
+    <text x="32" y="44" font-size="16" font-weight="800" fill="#0E2A47">Effets de la charge</text>
+    <g font-size="13.5" font-weight="700" fill="#37496A">
+      <g transform="translate(32 76)"><circle cx="6" cy="-4" r="5" fill="#F59E0B"/><text x="22" y="0">Augmente le poids total</text></g>
+      <g transform="translate(32 108)"><circle cx="6" cy="-4" r="5" fill="#F59E0B"/><text x="22" y="0">Augmente la résistance aérodynamique</text></g>
+      <g transform="translate(32 140)"><circle cx="6" cy="-4" r="5" fill="#E11D48"/><text x="22" y="0" fill="#B0294A">Voilure fixe : capacité plus limitée</text></g>
+    </g>
+  </g>
+
+  <!-- centre de gravité -->
+  <text x="64" y="486" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">LE CENTRE DE GRAVITÉ (CG)</text>
+  <g transform="translate(64 502)">
+    <rect width="1072" height="120" rx="20" fill="#FBF1F3" filter="url(#cg-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#E11D48"/>
+    <!-- balance icon -->
+    <g transform="translate(86 60)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="0" y1="-28" x2="0" y2="20"/><line x1="-34" y1="-20" x2="34" y2="-20"/><path d="M-34 -20 l-10 22 h20 z"/><path d="M34 -20 l-10 22 h20 z"/><line x1="-16" y1="20" x2="16" y2="20"/></g>
+    <text x="150" y="44" font-size="14.5" font-weight="800" fill="#0E2A47">Attacher la charge utile :</text>
+    <g font-size="13.5" font-weight="700" fill="#37496A">
+      <g transform="translate(150 70)"><circle cx="6" cy="-4" r="5" fill="#E11D48"/><text x="22" y="0">le plus près possible du CG</text></g>
+      <g transform="translate(470 70)"><circle cx="6" cy="-4" r="5" fill="#E11D48"/><text x="22" y="0">bien sécurisée</text></g>
+      <g transform="translate(720 70)"><circle cx="6" cy="-4" r="5" fill="#E11D48"/><text x="22" y="0">au plus près du châssis</text></g>
+    </g>
+    <text x="150" y="100" font-size="13" font-weight="800" fill="#B0294A">Une charge mal fixée déplace le CG en vol → risque de perte de contrôle.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="638" width="1072" height="56" rx="16" fill="#0E2A47"/>
+  <text x="600" y="673" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">Vérifier le CG à chaque ajout de charge — et veiller à ne pas gêner ni surchauffer les batteries.</text>
+
+  <text x="64" y="734" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 11 — Fonctionnement du drone</text>
+</svg>

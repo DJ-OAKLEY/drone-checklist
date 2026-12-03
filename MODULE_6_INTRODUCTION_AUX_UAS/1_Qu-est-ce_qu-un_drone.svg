@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="d6-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <linearGradient id="d6-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C6BE6"/><stop offset="1" stop-color="#15409A"/>
+    </linearGradient>
+    <filter id="d6-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#d6-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Qu'est-ce qu'un drone ?</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">UN APPAREIL VOLANT SANS ÉQUIPAGE À BORD</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 6</text>
+
+  <!-- definitions -->
+  <g transform="translate(64 150)">
+    <rect width="524" height="150" rx="18" fill="#fff" filter="url(#d6-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#1E5BD6"/>
+    <text x="36" y="56" font-size="34" font-weight="800" fill="#15409A">UAV</text>
+    <text x="36" y="86" font-size="14.5" font-weight="700" fill="#0E2A47">Unmanned Aerial Vehicle</text>
+    <text x="36" y="116" font-size="13.5" font-weight="600" fill="#5B6B82">Le véhicule aérien lui-même,</text>
+    <text x="36" y="136" font-size="13.5" font-weight="600" fill="#5B6B82">sans pilote à bord.</text>
+  </g>
+  <g transform="translate(612 150)">
+    <rect width="524" height="150" rx="18" fill="#fff" filter="url(#d6-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#06B6D4"/>
+    <text x="36" y="56" font-size="34" font-weight="800" fill="#0597AE">UAS</text>
+    <text x="36" y="86" font-size="14.5" font-weight="700" fill="#0E2A47">Unmanned Aircraft System</text>
+    <text x="36" y="116" font-size="13.5" font-weight="600" fill="#5B6B82">Le système complet : drone +</text>
+    <text x="36" y="136" font-size="13.5" font-weight="600" fill="#5B6B82">télécommande + liaison.</text>
+  </g>
+
+  <!-- control modes -->
+  <g transform="translate(64 326)">
+    <rect width="524" height="120" rx="18" fill="#EAF1FF"/>
+    <g transform="translate(56 60)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="6"/><path d="M0 -16 v5 M0 11 v5 M-16 0 h5 M11 0 h5 M-11 -11 l3 3 M8 8 l3 3"/></g>
+    <text x="100" y="50" font-size="17" font-weight="800" fill="#15409A">Vol autonome</text>
+    <text x="100" y="78" font-size="13.5" font-weight="600" fill="#37496A">piloté par les systèmes</text>
+    <text x="100" y="96" font-size="13.5" font-weight="600" fill="#37496A">embarqués.</text>
+  </g>
+  <g transform="translate(612 326)">
+    <rect width="524" height="120" rx="18" fill="#E2F6F9"/>
+    <g transform="translate(56 60)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-18" y="-12" width="36" height="24" rx="6"/><circle cx="-9" cy="0" r="3" fill="#0597AE"/><circle cx="9" cy="0" r="3" fill="#0597AE"/><line x1="-9" y1="-12" x2="-9" y2="-18"/><line x1="9" y1="-12" x2="9" y2="-18"/></g>
+    <text x="100" y="50" font-size="17" font-weight="800" fill="#0597AE">Vol manuel</text>
+    <text x="100" y="78" font-size="13.5" font-weight="600" fill="#37496A">piloté à distance par</text>
+    <text x="100" y="96" font-size="13.5" font-weight="600" fill="#37496A">un opérateur.</text>
+  </g>
+
+  <!-- diversity strip -->
+  <text x="64" y="496" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">UNE GRANDE DIVERSITÉ</text>
+  <g transform="translate(64 512)">
+    <rect width="346" height="110" rx="18" fill="#fff" filter="url(#d6-sh)"/>
+    <g transform="translate(58 55)" fill="none" stroke="#16A34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -8 h28 M0 -8 v-5 M-16 -8 L-19 5 h38 L14 -8"/></g>
+    <text x="104" y="48" font-size="16" font-weight="800" fill="#0E2A47">Poids &amp; taille</text>
+    <text x="104" y="74" font-size="13" font-weight="600" fill="#5B6B82">de quelques grammes</text>
+    <text x="104" y="92" font-size="13" font-weight="600" fill="#5B6B82">à plusieurs tonnes.</text>
+  </g>
+  <g transform="translate(427 512)">
+    <rect width="346" height="110" rx="18" fill="#fff" filter="url(#d6-sh)"/>
+    <g transform="translate(58 55)" fill="none" stroke="#6549D0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-4" r="10"/><line x1="7" y1="3" x2="14" y2="10"/></g>
+    <text x="104" y="48" font-size="16" font-weight="800" fill="#0E2A47">Usages perso</text>
+    <text x="104" y="74" font-size="13" font-weight="600" fill="#5B6B82">photo &amp; vidéo</text>
+    <text x="104" y="92" font-size="13" font-weight="600" fill="#5B6B82">aériennes.</text>
+  </g>
+  <g transform="translate(790 512)">
+    <rect width="346" height="110" rx="18" fill="#fff" filter="url(#d6-sh)"/>
+    <g transform="translate(58 55)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-12" y="-12" width="24" height="24" rx="4"/><path d="M-6 4 l4 -6 l4 4 l4 -8"/></g>
+    <text x="104" y="48" font-size="16" font-weight="800" fill="#0E2A47">Usages pro</text>
+    <text x="104" y="74" font-size="13" font-weight="600" fill="#5B6B82">inspection, cartographie,</text>
+    <text x="104" y="92" font-size="13" font-weight="600" fill="#5B6B82">surveillance.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="648" width="1072" height="62" rx="16" fill="#0E2A47"/>
+  <text x="600" y="685" font-size="16" font-weight="700" fill="#EAF1FF" text-anchor="middle">Bien plus qu'un jouet : un appareil complexe, capable de manœuvres sophistiquées.</text>
+
+  <text x="64" y="760" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 6 — Introduction aux UAS</text>
+</svg>

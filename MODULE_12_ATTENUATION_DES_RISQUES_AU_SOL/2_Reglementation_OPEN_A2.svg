@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="a2-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="a2-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#a2-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Réglementation OPEN A2</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">CERTIFICATION, ÉQUIPEMENTS &amp; DISTANCES DE SÉCURITÉ</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 12</text>
+
+  <!-- exigences -->
+  <g transform="translate(64 144)">
+    <rect width="524" height="200" rx="20" fill="#fff" filter="url(#a2-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Ce qu'impose la catégorie A2</text>
+    <g font-size="13.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(32 78)"><circle cx="9" cy="-5" r="11" fill="#DCE9FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Label de classe <tspan font-weight="800" fill="#15409A">C0 à C2</tspan> (C2 ≤ 4 kg)</text></g>
+      <g transform="translate(32 116)"><circle cx="9" cy="-5" r="11" fill="#DCE9FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Identification à distance</text></g>
+      <g transform="translate(32 154)"><circle cx="9" cy="-5" r="11" fill="#DCE9FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Système de géovigilance</text></g>
+    </g>
+  </g>
+
+  <!-- distances -->
+  <g transform="translate(612 144)">
+    <rect width="524" height="200" rx="20" fill="#fff" filter="url(#a2-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Distances de sécurité (EASA)</text>
+    <g transform="translate(32 70)">
+      <rect width="222" height="106" rx="14" fill="#EAF1FF"/>
+      <text x="111" y="34" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">Mode normal</text>
+      <text x="111" y="78" font-size="34" font-weight="800" fill="#1E5BD6" text-anchor="middle">30 m</text>
+    </g>
+    <g transform="translate(270 70)">
+      <rect width="222" height="106" rx="14" fill="#DFF3E5"/>
+      <text x="111" y="34" font-size="14" font-weight="800" fill="#0F7A37" text-anchor="middle">Mode basse vitesse</text>
+      <text x="111" y="78" font-size="34" font-weight="800" fill="#16A34A" text-anchor="middle">5 m</text>
+    </g>
+  </g>
+
+  <!-- règle 1:1 -->
+  <g transform="translate(64 372)">
+    <rect width="524" height="186" rx="20" fill="#fff" filter="url(#a2-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">La règle du 1:1</text>
+    <!-- diagram -->
+    <g transform="translate(40 86)">
+      <line x1="0" y1="56" x2="300" y2="56" stroke="#8FA8C6" stroke-width="3"/>
+      <line x1="40" y1="56" x2="190" y2="2" stroke="#1E5BD6" stroke-width="3" stroke-dasharray="6 5"/>
+      <line x1="40" y1="56" x2="190" y2="56" stroke="#16A34A" stroke-width="4"/>
+      <line x1="190" y1="2" x2="190" y2="56" stroke="#E11D48" stroke-width="4"/>
+      <g transform="translate(190 2)" fill="#1E5BD6"><circle cx="0" cy="-6" r="6"/><line x1="-4" y1="0" x2="4" y2="0" stroke="#1E5BD6" stroke-width="6"/></g>
+      <text x="100" y="50" font-size="11.5" font-weight="800" fill="#0F7A37" text-anchor="middle">distance</text>
+      <text x="208" y="34" font-size="11.5" font-weight="800" fill="#B0294A">hauteur</text>
+    </g>
+    <text x="32" y="174" font-size="12.5" font-weight="600" fill="#5B6B82">Distance horizontale au moins égale à la hauteur de vol.</text>
+  </g>
+
+  <!-- mode basse vitesse -->
+  <g transform="translate(612 372)">
+    <rect width="524" height="186" rx="20" fill="#0E2A47" filter="url(#a2-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#fff">Le mode basse vitesse</text>
+    <text x="32" y="92" font-size="48" font-weight="800" fill="#7FE3F0">3 m/s</text>
+    <text x="32" y="124" font-size="14" font-weight="600" fill="#CFE0FF">Vitesse maximale plafonnée pour une approche</text>
+    <text x="32" y="146" font-size="14" font-weight="600" fill="#CFE0FF">fine et contrôlée près des personnes.</text>
+    <text x="32" y="170" font-size="13" font-weight="800" fill="#7FE3F0">Moins de vitesse = moins de dégâts en cas de choc.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="582" width="1072" height="56" rx="16" fill="#fff" filter="url(#a2-sh)"/>
+  <rect x="64" y="582" width="10" height="56" rx="5" fill="#1E5BD6"/>
+  <text x="600" y="616" font-size="15" font-weight="700" fill="#0E2A47" text-anchor="middle">Comprendre ces règles n'est pas qu'une obligation légale : c'est la base de la sécurité de tous.</text>
+
+  <text x="64" y="690" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 12 — Risques au sol (A2)</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="rg-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="rg-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#rg-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Le RGPD &amp; ses principes</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">PROTÉGER L'INTÉGRITÉ DES DONNÉES DEPUIS LES AIRS</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 7</text>
+
+  <!-- intro banner -->
+  <g transform="translate(64 144)">
+    <rect width="1072" height="116" rx="20" fill="#fff" filter="url(#rg-sh)"/>
+    <rect width="10" height="116" rx="5" fill="#1E5BD6"/>
+    <circle cx="78" cy="58" r="34" fill="#DCE9FF"/>
+    <g transform="translate(78 58)" fill="none" stroke="#1E5BD6" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -22 L18 -14 V2 C18 14 0 22 0 22 C0 22 -18 14 -18 2 V-14 z"/><path d="M-7 0 l5 5 l9 -10"/></g>
+    <text x="134" y="50" font-size="22" font-weight="800" fill="#0E2A47">Règlement Général sur la Protection des Données</text>
+    <text x="134" y="82" font-size="14.5" font-weight="600" fill="#37496A">Loi européenne protégeant chaque individu contre les violations de données.</text>
+    <text x="134" y="104" font-size="13.5" font-weight="700" fill="#15409A">Un drone collecte beaucoup de données depuis le ciel : le RGPD s'applique pleinement.</text>
+  </g>
+
+  <!-- 6 principles -->
+  <text x="64" y="308" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">LES PRINCIPES À RESPECTER</text>
+
+  <g transform="translate(64 324)">
+    <rect width="346" height="124" rx="18" fill="#fff" filter="url(#rg-sh)"/>
+    <circle cx="52" cy="46" r="24" fill="#DCE9FF"/>
+    <g transform="translate(52 46)" fill="none" stroke="#1E5BD6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="12"/><line x1="0" y1="0" x2="0" y2="-8"/><line x1="0" y1="0" x2="6" y2="4"/></g>
+    <text x="90" y="40" font-size="16" font-weight="800" fill="#0E2A47">Finalité légitime</text>
+    <text x="90" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Collecte pour un but précis</text>
+    <text x="90" y="83" font-size="12.5" font-weight="600" fill="#5B6B82">et déclaré.</text>
+  </g>
+  <g transform="translate(427 324)">
+    <rect width="346" height="124" rx="18" fill="#fff" filter="url(#rg-sh)"/>
+    <circle cx="52" cy="46" r="24" fill="#DEF6FA"/>
+    <g transform="translate(52 46)" fill="none" stroke="#0597AE" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 8 L-10 -6 a10 10 0 0 1 20 0 L10 8"/><line x1="-13" y1="8" x2="13" y2="8"/></g>
+    <text x="90" y="40" font-size="16" font-weight="800" fill="#0E2A47">Minimisation</text>
+    <text x="90" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Strictement ce qui est</text>
+    <text x="90" y="83" font-size="12.5" font-weight="600" fill="#5B6B82">nécessaire.</text>
+  </g>
+  <g transform="translate(790 324)">
+    <rect width="346" height="124" rx="18" fill="#fff" filter="url(#rg-sh)"/>
+    <circle cx="52" cy="46" r="24" fill="#DFF3E5"/>
+    <g transform="translate(52 46)" fill="none" stroke="#13863B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 0 l6 6 l12 -12"/></g>
+    <text x="90" y="40" font-size="16" font-weight="800" fill="#0E2A47">Exactitude</text>
+    <text x="90" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Données justes et tenues</text>
+    <text x="90" y="83" font-size="12.5" font-weight="600" fill="#5B6B82">à jour.</text>
+  </g>
+  <g transform="translate(64 464)">
+    <rect width="346" height="124" rx="18" fill="#fff" filter="url(#rg-sh)"/>
+    <circle cx="52" cy="46" r="24" fill="#FEF3DA"/>
+    <g transform="translate(52 46)" fill="none" stroke="#D98908" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-12" width="18" height="22" rx="2"/><line x1="-4" y1="-3" x2="4" y2="-3"/><line x1="-4" y1="3" x2="4" y2="3"/><path d="M11 -10 l5 5 l-9 9 l-5 0 l0 -5 z" fill="#FEF3DA"/></g>
+    <text x="90" y="40" font-size="16" font-weight="800" fill="#0E2A47">Conservation limitée</text>
+    <text x="90" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Supprimer dès que ce</text>
+    <text x="90" y="83" font-size="12.5" font-weight="600" fill="#5B6B82">n'est plus nécessaire.</text>
+  </g>
+  <g transform="translate(427 464)">
+    <rect width="346" height="124" rx="18" fill="#fff" filter="url(#rg-sh)"/>
+    <circle cx="52" cy="46" r="24" fill="#EAE5FA"/>
+    <g transform="translate(52 46)" fill="none" stroke="#553BB8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-2" width="22" height="14" rx="3"/><path d="M-7 -2 V-8 a7 7 0 0 1 14 0 V-2"/></g>
+    <text x="90" y="40" font-size="16" font-weight="800" fill="#0E2A47">Sécurité</text>
+    <text x="90" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Protéger de tout accès</text>
+    <text x="90" y="83" font-size="12.5" font-weight="600" fill="#5B6B82">non autorisé.</text>
+  </g>
+  <g transform="translate(790 464)">
+    <rect width="346" height="124" rx="18" fill="#fff" filter="url(#rg-sh)"/>
+    <circle cx="52" cy="46" r="24" fill="#FDE7EC"/>
+    <g transform="translate(52 46)" fill="none" stroke="#E11D48" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 -8 h16 l4 4 v16 h-20 z"/><path d="M-6 -2 l3 3 l7 -7"/></g>
+    <text x="90" y="40" font-size="16" font-weight="800" fill="#0E2A47">Responsabilité</text>
+    <text x="90" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Démontrer sa conformité</text>
+    <text x="90" y="83" font-size="12.5" font-weight="600" fill="#5B6B82">(entreprises, autorités…).</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="604" width="1072" height="80" rx="16" fill="#0E2A47"/>
+  <g transform="translate(110 644)" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="16"/><path d="M0 -8 v8 l6 4"/></g>
+  <text x="148" y="638" font-size="16" font-weight="800" fill="#fff">Spécifique à la législation française</text>
+  <text x="148" y="664" font-size="14" font-weight="600" fill="#CFE0FF">Les règles sur la vie privée varient d'un État membre à l'autre : se renseigner avant de voler ailleurs.</text>
+
+  <text x="64" y="732" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 7 — Intégrité &amp; protection des données</text>
+</svg>

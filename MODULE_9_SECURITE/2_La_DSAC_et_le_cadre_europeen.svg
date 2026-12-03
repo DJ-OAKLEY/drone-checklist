@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ds-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ds-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ds-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">La DSAC &amp; le cadre européen</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">QUI FIXE ET APPLIQUE LES RÈGLES DE SÛRETÉ ?</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 9</text>
+
+  <!-- DSAC -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="252" rx="20" fill="#fff" filter="url(#ds-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V72 H0 Z" fill="#1E5BD6"/>
+    <g transform="translate(40 36)" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -16 L14 -10 V2 C14 12 0 18 0 18 C0 18 -14 12 -14 2 V-10 z"/></g>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">DSAC</text>
+    <text x="32" y="108" font-size="14.5" font-weight="700" fill="#15409A">Direction de la Sécurité de l'Aviation Civile</text>
+    <text x="32" y="142" font-size="14" font-weight="600" fill="#37496A">Autorité française chargée de veiller à la</text>
+    <text x="32" y="162" font-size="14" font-weight="600" fill="#37496A">sécurité de l'aviation.</text>
+    <g font-size="13.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(32 196)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="20" y="0">Établit des normes strictes…</text></g>
+      <g transform="translate(32 224)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="20" y="0">…y compris pour les opérations de drones</text></g>
+    </g>
+  </g>
+
+  <!-- UE -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="252" rx="20" fill="#fff" filter="url(#ds-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V72 H0 Z" fill="#06B6D4"/>
+    <g transform="translate(40 36)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="0" cy="0" r="15"/><g stroke="#fff"><circle cx="0" cy="-11" r="1.4" fill="#fff"/><circle cx="7" cy="-8" r="1.4" fill="#fff"/><circle cx="11" cy="0" r="1.4" fill="#fff"/><circle cx="7" cy="8" r="1.4" fill="#fff"/><circle cx="0" cy="11" r="1.4" fill="#fff"/><circle cx="-7" cy="8" r="1.4" fill="#fff"/><circle cx="-11" cy="0" r="1.4" fill="#fff"/><circle cx="-7" cy="-8" r="1.4" fill="#fff"/></g></g>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">Union européenne</text>
+    <text x="32" y="108" font-size="14.5" font-weight="700" fill="#0597AE">Harmonise la sûreté entre États membres</text>
+    <text x="32" y="142" font-size="14" font-weight="600" fill="#37496A">Des lignes directrices claires et uniformes</text>
+    <text x="32" y="162" font-size="14" font-weight="600" fill="#37496A">pour toute l'aviation civile.</text>
+    <g font-size="14" font-weight="800" fill="#0597AE">
+      <g transform="translate(32 192)"><rect x="0" y="-16" width="160" height="28" rx="14" fill="#E2F6F9"/><text x="80" y="3" text-anchor="middle">Règl. (CE) 300/2008</text></g>
+      <g transform="translate(204 192)"><rect x="0" y="-16" width="170" height="28" rx="14" fill="#E2F6F9"/><text x="85" y="3" text-anchor="middle">Règl. (UE) 2015/1998</text></g>
+    </g>
+  </g>
+
+  <!-- chain -->
+  <g transform="translate(64 432)">
+    <rect width="1072" height="100" rx="20" fill="#EAF1FF"/>
+    <text x="36" y="40" font-size="15" font-weight="800" fill="#15409A">Une chaîne réglementaire cohérente</text>
+    <g font-size="14.5" font-weight="800" fill="#0E2A47" text-anchor="middle">
+      <g transform="translate(60 66)"><rect x="0" y="0" width="180" height="34" rx="10" fill="#fff"/><text x="90" y="23">Règles internationales</text></g>
+      <text x="256" y="89" font-size="18" fill="#7E9AD0">→</text>
+      <g transform="translate(280 66)"><rect x="0" y="0" width="120" height="34" rx="10" fill="#fff"/><text x="60" y="23">Directives UE</text></g>
+      <text x="414" y="89" font-size="18" fill="#7E9AD0">→</text>
+      <g transform="translate(438 66)"><rect x="0" y="0" width="120" height="34" rx="10" fill="#fff"/><text x="60" y="23">DSAC (France)</text></g>
+      <text x="572" y="89" font-size="18" fill="#7E9AD0">→</text>
+      <g transform="translate(596 66)"><rect x="0" y="0" width="150" height="34" rx="10" fill="#fff"/><text x="75" y="23">Application locale</text></g>
+    </g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="556" width="1072" height="104" rx="16" fill="#0E2A47"/>
+  <g transform="translate(116 608)" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -18 L18 14 H-18 z"/><line x1="0" y1="-6" x2="0" y2="4"/><circle cx="0" cy="9" r="1.6" fill="#FBBF24" stroke="none"/></g>
+  <text x="158" y="600" font-size="17" font-weight="800" fill="#fff">Les exigences varient d'un pays à l'autre</text>
+  <text x="158" y="630" font-size="14.5" font-weight="600" fill="#CFE0FF">Chaque État souverain réglemente la sûreté sur son territoire.</text>
+  <text x="158" y="654" font-size="14" font-weight="800" fill="#7FE3F0">Se renseigner sur les règles locales avant de voler à l'étranger.</text>
+
+  <text x="64" y="712" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 9 — Sûreté de l'aviation</text>
+</svg>

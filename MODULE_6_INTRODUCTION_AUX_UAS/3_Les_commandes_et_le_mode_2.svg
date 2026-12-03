@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="cm-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="cm-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#cm-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les commandes &amp; le Mode 2</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">LA CONFIGURATION LA PLUS RÉPANDUE EN OCCIDENT</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 6</text>
+
+  <!-- radio illustration -->
+  <g transform="translate(64 150)">
+    <rect width="1072" height="280" rx="20" fill="#fff" filter="url(#cm-sh)"/>
+
+    <!-- controller body -->
+    <rect x="386" y="40" width="300" height="180" rx="22" fill="#EAF0F8" stroke="#C7D6EC" stroke-width="2"/>
+    <rect x="430" y="74" width="212" height="64" rx="8" fill="#0E2A47"/>
+    <text x="536" y="113" font-size="13" font-weight="700" fill="#7FE3F0" text-anchor="middle">écran de retour</text>
+
+    <!-- left stick -->
+    <circle cx="452" cy="176" r="30" fill="#DCE9FF" stroke="#1E5BD6" stroke-width="3"/>
+    <circle cx="452" cy="176" r="9" fill="#1E5BD6"/>
+    <line x1="452" y1="152" x2="452" y2="200" stroke="#1E5BD6" stroke-width="2.4"/>
+    <line x1="428" y1="176" x2="476" y2="176" stroke="#1E5BD6" stroke-width="2.4"/>
+    <!-- right stick -->
+    <circle cx="620" cy="176" r="30" fill="#DEF6FA" stroke="#0597AE" stroke-width="3"/>
+    <circle cx="620" cy="176" r="9" fill="#0597AE"/>
+    <line x1="620" y1="152" x2="620" y2="200" stroke="#0597AE" stroke-width="2.4"/>
+    <line x1="596" y1="176" x2="644" y2="176" stroke="#0597AE" stroke-width="2.4"/>
+
+    <!-- left stick callout -->
+    <g transform="translate(60 64)">
+      <rect width="300" height="156" rx="14" fill="#EAF1FF"/>
+      <circle cx="34" cy="34" r="14" fill="#1E5BD6"/><text x="34" y="39" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">G</text>
+      <text x="60" y="40" font-size="16" font-weight="800" fill="#15409A">Joystick gauche</text>
+      <g transform="translate(24 70)" font-size="14" font-weight="700" fill="#0E2A47">
+        <text x="0" y="0">↕ Gaz — monter / descendre</text>
+        <text x="0" y="34">↔ Lacet — pivoter G / D</text>
+      </g>
+      <text x="24" y="142" font-size="11.5" font-weight="700" fill="#5E84C4">altitude &amp; orientation</text>
+    </g>
+
+    <!-- right stick callout -->
+    <g transform="translate(712 64)">
+      <rect width="300" height="156" rx="14" fill="#E2F6F9"/>
+      <circle cx="34" cy="34" r="14" fill="#0597AE"/><text x="34" y="39" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">D</text>
+      <text x="60" y="40" font-size="16" font-weight="800" fill="#0597AE">Joystick droit</text>
+      <g transform="translate(24 70)" font-size="14" font-weight="700" fill="#0E2A47">
+        <text x="0" y="0">↔ Roulis — incliner G / D</text>
+        <text x="0" y="34">↕ Tangage — avancer / reculer</text>
+      </g>
+      <text x="24" y="142" font-size="11.5" font-weight="700" fill="#5E84C4">navigation fine</text>
+    </g>
+  </g>
+
+  <!-- 4 base commands -->
+  <text x="64" y="476" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">LES 4 COMMANDES DE BASE</text>
+  <g transform="translate(64 492)" font-size="15" font-weight="800" fill="#0E2A47" text-anchor="middle">
+    <g><rect x="0" y="0" width="250" height="92" rx="16" fill="#fff" filter="url(#cm-sh)"/><text x="125" y="44">Gaz</text><text x="125" y="70" font-size="12" font-weight="600" fill="#5B6B82">altitude</text></g>
+    <g><rect x="274" y="0" width="250" height="92" rx="16" fill="#fff" filter="url(#cm-sh)"/><text x="399" y="44">Lacet</text><text x="399" y="70" font-size="12" font-weight="600" fill="#5B6B82">pivot</text></g>
+    <g><rect x="548" y="0" width="250" height="92" rx="16" fill="#fff" filter="url(#cm-sh)"/><text x="673" y="44">Roulis</text><text x="673" y="70" font-size="12" font-weight="600" fill="#5B6B82">inclinaison latérale</text></g>
+    <g><rect x="822" y="0" width="250" height="92" rx="16" fill="#fff" filter="url(#cm-sh)"/><text x="947" y="44">Tangage</text><text x="947" y="70" font-size="12" font-weight="600" fill="#5B6B82">avant / arrière</text></g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="612" width="1072" height="74" rx="16" fill="#0E2A47"/>
+  <text x="96" y="648" font-size="16" font-weight="800" fill="#fff">Pourquoi le Mode 2 ?</text>
+  <text x="96" y="674" font-size="14" font-weight="600" fill="#CFE0FF">Une séparation claire : gauche = maintenir en l'air, droite = naviguer. Intuitif pour débuter comme pour progresser.</text>
+
+  <text x="64" y="736" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 6 — Introduction aux UAS</text>
+</svg>

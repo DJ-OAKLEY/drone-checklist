@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ve-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ve-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ve-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Le vent</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">LE FACTEUR MÉTÉO N°1 POUR UN VOL DE DRONE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- rose des vents -->
+  <g transform="translate(64 144)">
+    <rect width="346" height="320" rx="20" fill="#fff" filter="url(#ve-sh)"/>
+    <text x="173" y="44" font-size="17" font-weight="800" fill="#0E2A47" text-anchor="middle">La rose des vents</text>
+    <g transform="translate(173 178)">
+      <circle cx="0" cy="0" r="98" fill="#EAF1FF"/>
+      <circle cx="0" cy="0" r="98" fill="none" stroke="#C7D6EC" stroke-width="2"/>
+      <circle cx="0" cy="0" r="62" fill="none" stroke="#C7D6EC" stroke-width="1.5"/>
+      <g stroke="#1E5BD6" stroke-width="3" stroke-linecap="round">
+        <path d="M0 -94 L0 94"/><path d="M-94 0 L94 0"/>
+        <path d="M-66 -66 L66 66" opacity="0.4"/><path d="M66 -66 L-66 66" opacity="0.4"/>
+      </g>
+      <path d="M0 -94 L-10 -68 L0 -78 L10 -68 z" fill="#E11D48"/>
+      <g font-size="15" font-weight="800" fill="#0E2A47" text-anchor="middle">
+        <text x="0" y="-104">N</text><text x="0" y="120">S</text><text x="112" y="6">E</text><text x="-112" y="6">O</text>
+      </g>
+    </g>
+    <text x="173" y="306" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">D'où souffle le vent ?</text>
+  </g>
+
+  <!-- units -->
+  <g transform="translate(427 144)">
+    <rect width="346" height="320" rx="20" fill="#fff" filter="url(#ve-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Unités de vitesse</text>
+    <g font-size="15" font-weight="800" fill="#15409A" text-anchor="middle">
+      <g transform="translate(32 70)"><rect width="282" height="44" rx="12" fill="#EAF1FF"/><text x="141" y="29">nœuds (kt)</text></g>
+      <g transform="translate(32 124)"><rect width="282" height="44" rx="12" fill="#EAF1FF"/><text x="141" y="29">km/h</text></g>
+      <g transform="translate(32 178)"><rect width="282" height="44" rx="12" fill="#EAF1FF"/><text x="141" y="29">m/s</text></g>
+      <g transform="translate(32 232)"><rect width="282" height="44" rx="12" fill="#DEF6FA"/><text x="141" y="29" fill="#0597AE">échelle de Beaufort</text></g>
+    </g>
+    <text x="173" y="300" font-size="12.5" font-weight="700" fill="#5B6B82" text-anchor="middle">Savoir convertir entre ces unités</text>
+  </g>
+
+  <!-- variation -->
+  <g transform="translate(790 144)">
+    <rect width="346" height="320" rx="20" fill="#fff" filter="url(#ve-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Friction &amp; altitude</text>
+    <!-- profile -->
+    <line x1="56" y1="270" x2="56" y2="80" stroke="#C7D6EC" stroke-width="2"/>
+    <line x1="56" y1="270" x2="300" y2="270" stroke="#8FA8C6" stroke-width="3"/>
+    <path d="M70 270 q20 -40 60 -80 q40 -40 130 -110" fill="none" stroke="#06B6D4" stroke-width="3.5"/>
+    <g stroke="#0597AE" stroke-width="2.5" stroke-linecap="round">
+      <line x1="80" y1="250" x2="100" y2="250"/><line x1="100" y1="210" x2="135" y2="210"/><line x1="150" y1="160" x2="200" y2="160"/><line x1="200" y1="110" x2="265" y2="110"/>
+    </g>
+    <text x="178" y="296" font-size="12" font-weight="700" fill="#5B6B82" text-anchor="middle">Le vent forcit &amp; tourne en montant</text>
+    <text x="64" y="88" font-size="11" font-weight="700" fill="#0597AE">+ fort</text>
+  </g>
+
+  <!-- turbulences -->
+  <text x="64" y="510" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">LES TURBULENCES — UN DANGER MAJEUR</text>
+  <g transform="translate(64 526)" font-size="13.5" font-weight="700" fill="#0E2A47">
+    <g><rect x="0" y="0" width="256" height="56" rx="14" fill="#FBF1F3"/><text x="20" y="26">Friction &amp; obstacles</text><text x="20" y="46" font-size="11.5" font-weight="600" fill="#5B6B82">bâtiments, arbres, relief</text></g>
+    <g transform="translate(272 0)"><rect x="0" y="0" width="256" height="56" rx="14" fill="#FBF1F3"/><text x="20" y="26">Convection</text><text x="20" y="46" font-size="11.5" font-weight="600" fill="#5B6B82">réchauffement des surfaces</text></g>
+    <g transform="translate(544 0)"><rect x="0" y="0" width="256" height="56" rx="14" fill="#FBF1F3"/><text x="20" y="26">Orographie</text><text x="20" y="46" font-size="11.5" font-weight="600" fill="#5B6B82">reliefs &amp; montagnes</text></g>
+    <g transform="translate(816 0)"><rect x="0" y="0" width="256" height="56" rx="14" fill="#FBF1F3"/><text x="20" y="26">Sous les Cumulonimbus</text><text x="20" y="46" font-size="11.5" font-weight="600" fill="#5B6B82">zone à éviter</text></g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="600" width="1072" height="64" rx="16" fill="#0E2A47"/>
+  <text x="600" y="630" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">Rafales et turbulences déstabilisent le drone : savoir les anticiper, c'est gérer le risque.</text>
+  <text x="600" y="652" font-size="13" font-weight="600" fill="#9FC0FF" text-anchor="middle">Les turbulences près du sol (arbres, bâtiments) sont fréquentes en phase de décollage et d'atterrissage.</text>
+
+  <text x="64" y="710" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

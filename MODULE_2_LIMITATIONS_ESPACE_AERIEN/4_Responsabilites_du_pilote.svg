@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="rp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="rp-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#rp-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les responsabilités du pilote</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">CE QUI SE JOUE AVANT MÊME LE DÉCOLLAGE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 2</text>
+
+  <!-- CARD 1 -->
+  <g transform="translate(64 150)">
+    <rect width="336" height="402" rx="20" fill="#fff" filter="url(#rp-sh)"/>
+    <rect width="10" height="402" rx="5" fill="#1E5BD6"/>
+    <circle cx="64" cy="62" r="28" fill="#1E5BD6"/>
+    <text x="64" y="73" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+    <text x="110" y="56" font-size="19" font-weight="800" fill="#0E2A47">Recherche &amp;</text>
+    <text x="110" y="80" font-size="19" font-weight="800" fill="#0E2A47">planification</text>
+    <g font-size="14.5" font-weight="600" fill="#37496A">
+      <g transform="translate(32 128)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="22" y="0">Cartes aéronautiques à jour</text></g>
+      <g transform="translate(32 166)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="22" y="0">Zones géographiques UAS</text></g>
+      <g transform="translate(54 188)"><text x="0" y="0" font-size="13.5" fill="#5B6B82">publiées par la DGAC</text></g>
+      <g transform="translate(32 226)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="22" y="0">Sur tout le périmètre du vol</text></g>
+    </g>
+    <rect x="32" y="288" width="272" height="84" rx="12" fill="#EAF1FF"/>
+    <text x="52" y="320" font-size="13.5" font-weight="800" fill="#15409A">À éviter</text>
+    <text x="52" y="344" font-size="13" font-weight="600" fill="#37496A">une carte téléchargée six mois</text>
+    <text x="52" y="362" font-size="13" font-weight="600" fill="#37496A">plus tôt n'est pas une planification.</text>
+  </g>
+
+  <!-- CARD 2 -->
+  <g transform="translate(432 150)">
+    <rect width="336" height="402" rx="20" fill="#fff" filter="url(#rp-sh)"/>
+    <rect width="10" height="402" rx="5" fill="#06B6D4"/>
+    <circle cx="64" cy="62" r="28" fill="#06B6D4"/>
+    <text x="64" y="73" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+    <text x="110" y="56" font-size="19" font-weight="800" fill="#0E2A47">Connaissance</text>
+    <text x="110" y="80" font-size="19" font-weight="800" fill="#0E2A47">des règles</text>
+    <g font-size="14.5" font-weight="600" fill="#37496A">
+      <g transform="translate(32 128)"><circle cx="6" cy="-4" r="5" fill="#06B6D4"/><text x="22" y="0">Local · national · européen</text></g>
+      <g transform="translate(32 166)"><circle cx="6" cy="-4" r="5" fill="#06B6D4"/><text x="22" y="0">120 m max · distances aux tiers</text></g>
+      <g transform="translate(32 204)"><circle cx="6" cy="-4" r="5" fill="#06B6D4"/><text x="22" y="0">Équipements requis :</text></g>
+      <g transform="translate(54 226)"><text x="0" y="0" font-size="13.5" fill="#5B6B82">ID à distance, géovigilance,</text></g>
+      <g transform="translate(54 244)"><text x="0" y="0" font-size="13.5" fill="#5B6B82">signalement électronique</text></g>
+    </g>
+    <rect x="32" y="288" width="272" height="84" rx="12" fill="#E2F6F9"/>
+    <text x="52" y="320" font-size="13.5" font-weight="800" fill="#0597AE">Attention</text>
+    <text x="52" y="344" font-size="13" font-weight="600" fill="#37496A">ces règles évoluent — vérifiez</text>
+    <text x="52" y="362" font-size="13" font-weight="600" fill="#37496A">régulièrement vos connaissances.</text>
+  </g>
+
+  <!-- CARD 3 -->
+  <g transform="translate(800 150)">
+    <rect width="336" height="402" rx="20" fill="#fff" filter="url(#rp-sh)"/>
+    <rect width="10" height="402" rx="5" fill="#6549D0"/>
+    <circle cx="64" cy="62" r="28" fill="#6549D0"/>
+    <text x="64" y="73" font-size="30" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+    <text x="110" y="56" font-size="19" font-weight="800" fill="#0E2A47">Préparation</text>
+    <text x="110" y="80" font-size="19" font-weight="800" fill="#0E2A47">de l'itinéraire</text>
+    <g font-size="14.5" font-weight="600" fill="#37496A">
+      <g transform="translate(32 128)"><circle cx="6" cy="-4" r="5" fill="#6549D0"/><text x="22" y="0">Trajectoire principale</text></g>
+      <g transform="translate(32 166)"><circle cx="6" cy="-4" r="5" fill="#6549D0"/><text x="22" y="0">Décollage / atterrissage</text></g>
+      <g transform="translate(32 204)"><circle cx="6" cy="-4" r="5" fill="#6549D0"/><text x="22" y="0">Hauteur max · zones de repli</text></g>
+      <g transform="translate(32 242)"><circle cx="6" cy="-4" r="5" fill="#6549D0"/><text x="22" y="0">Plans alternatifs prévus</text></g>
+    </g>
+    <rect x="32" y="288" width="272" height="84" rx="12" fill="#EFEBFB"/>
+    <text x="52" y="320" font-size="13.5" font-weight="800" fill="#4A35A0">Anticiper</text>
+    <text x="52" y="344" font-size="13" font-weight="600" fill="#37496A">météo qui se dégrade, restriction</text>
+    <text x="52" y="362" font-size="13" font-weight="600" fill="#37496A">du jour, intrusion d'un tiers.</text>
+  </g>
+
+  <!-- règle d'or -->
+  <rect x="64" y="582" width="1072" height="124" rx="18" fill="#0E2A47" filter="url(#rp-sh)"/>
+  <g transform="translate(120 644)" fill="none" stroke="#FBBF24" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="-4" cy="-4" r="11"/><line x1="4" y1="4" x2="20" y2="20"/><line x1="13" y1="13" x2="8" y2="18"/><line x1="20" y1="20" x2="15" y2="25"/>
+  </g>
+  <text x="176" y="628" font-size="14" font-weight="800" fill="#FBBF24" letter-spacing="1.5">LA RÈGLE D'OR</text>
+  <text x="176" y="660" font-size="20" font-weight="800" fill="#fff">La responsabilité du vol incombe toujours au pilote —</text>
+  <text x="176" y="688" font-size="16" font-weight="600" fill="#CFE0FF">y compris lorsqu'un drone refuse de décoller à cause de sa géovigilance.</text>
+
+  <text x="64" y="766" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 2 — Limitations de l'espace aérien</text>
+</svg>

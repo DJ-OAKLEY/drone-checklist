@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="vl-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE2FF"/><stop offset="0.62" stop-color="#EAF2FF"/><stop offset="1" stop-color="#F5F9FF"/>
+    </linearGradient>
+    <linearGradient id="vl-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9E8D6"/><stop offset="1" stop-color="#C3DCC0"/>
+    </linearGradient>
+    <linearGradient id="vl-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C6BE6"/><stop offset="1" stop-color="#15409A"/>
+    </linearGradient>
+    <filter id="vl-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#vl-sky)"/>
+
+  <text x="64" y="78" font-size="34" font-weight="800" fill="#0E2A47">VLOS &amp; hauteur maximale</text>
+  <text x="64" y="108" font-size="19" font-weight="600" fill="#1E5BD6" letter-spacing="1.5">CATÉGORIE OUVERTE · VOL À VUE DIRECTE</text>
+
+  <!-- Ground -->
+  <rect x="0" y="700" width="1200" height="120" fill="url(#vl-ground)"/>
+  <line x1="0" y1="700" x2="1200" y2="700" stroke="#86A982" stroke-width="3"/>
+
+  <!-- Separation band -->
+  <rect x="150" y="160" width="990" height="108" fill="#E11D48" opacity="0.06"/>
+  <text x="645" y="216" font-size="15" font-weight="700" fill="#B0294A" text-anchor="middle" opacity="0.8">zone de séparation avec l'aviation habitée</text>
+
+  <!-- 150 m line + left label -->
+  <line x1="150" y1="160" x2="1140" y2="160" stroke="#E11D48" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <rect x="168" y="132" width="350" height="22" rx="6" fill="#FCE3E9"/>
+  <text x="180" y="148" font-size="16" font-weight="800" fill="#C11C43">150 m — plancher de l'aviation habitée</text>
+
+  <!-- 120 m line + left label -->
+  <line x1="150" y1="268" x2="1140" y2="268" stroke="#1E5BD6" stroke-width="3" stroke-dasharray="12 6"/>
+  <rect x="168" y="276" width="360" height="22" rx="6" fill="#E3ECFC"/>
+  <text x="180" y="292" font-size="16" font-weight="800" fill="#1E5BD6">120 m — hauteur max · catégorie Ouverte</text>
+
+  <!-- Height axis -->
+  <line x1="150" y1="160" x2="150" y2="700" stroke="#9DB4D6" stroke-width="2"/>
+  <text x="138" y="705" font-size="14" font-weight="700" fill="#5B6B82" text-anchor="end">0 m</text>
+
+  <!-- Manned aircraft -->
+  <g transform="translate(900 108)" filter="url(#vl-shadow)">
+    <path d="M-40 0 L40 0 L60 8 L40 14 L-40 14 L-58 8 z" fill="#fff" stroke="#0E2A47" stroke-width="2.5"/>
+    <path d="M-8 -2 L18 -34 L26 -34 L6 -2 z" fill="#DCE9FF" stroke="#0E2A47" stroke-width="2"/>
+    <circle cx="-44" cy="7" r="4" fill="#1E5BD6"/>
+  </g>
+  <text x="900" y="140" font-size="14" font-weight="800" fill="#0E2A47" text-anchor="middle">priorité absolue</text>
+
+  <!-- Pilot -->
+  <g transform="translate(150 0)">
+    <ellipse cx="40" cy="697" rx="42" ry="9" fill="#000" opacity="0.08"/>
+    <circle cx="40" cy="560" r="18" fill="#F1C9A5" stroke="#0E2A47" stroke-width="2.5"/>
+    <path d="M22 692 L24 600 Q40 582 56 600 L58 692" fill="#1E5BD6"/>
+    <path d="M30 692 L34 640 L46 640 L50 692" fill="#15409A"/>
+    <rect x="14" y="606" width="34" height="20" rx="5" fill="#0E2A47"/>
+    <line x1="22" y1="606" x2="20" y2="595" stroke="#0E2A47" stroke-width="3" stroke-linecap="round"/>
+    <line x1="40" y1="606" x2="42" y2="595" stroke="#0E2A47" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- VLOS sight line -->
+  <line x1="196" y1="556" x2="516" y2="404" stroke="#06B6D4" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round"/>
+  <text x="300" y="494" font-size="15" font-weight="800" fill="#0589A6" transform="rotate(-25 300 494)">vue directe — à l'œil nu</text>
+
+  <!-- Drone in flight (~90 m) -->
+  <g transform="translate(548 388)" filter="url(#vl-shadow)">
+    <line x1="-40" y1="-22" x2="40" y2="22" stroke="#0E2A47" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="40" y1="-22" x2="-40" y2="22" stroke="#0E2A47" stroke-width="5.5" stroke-linecap="round"/>
+    <ellipse cx="-40" cy="-22" rx="22" ry="6" fill="#1E5BD6" opacity="0.5"/>
+    <ellipse cx="40" cy="-22" rx="22" ry="6" fill="#1E5BD6" opacity="0.5"/>
+    <ellipse cx="-40" cy="22" rx="22" ry="6" fill="#1E5BD6" opacity="0.5"/>
+    <ellipse cx="40" cy="22" rx="22" ry="6" fill="#1E5BD6" opacity="0.5"/>
+    <rect x="-22" y="-15" width="44" height="30" rx="9" fill="url(#vl-blue)"/>
+    <rect x="-10" y="16" width="20" height="9" rx="3" fill="#0E2A47"/>
+  </g>
+
+  <!-- No-binoculars badge -->
+  <g transform="translate(470 318)">
+    <circle r="26" fill="#fff" stroke="#E11D48" stroke-width="3.5"/>
+    <g stroke="#0E2A47" stroke-width="2.5" fill="#DCE9FF">
+      <circle cx="-7" cy="2" r="8"/><circle cx="7" cy="2" r="8"/><rect x="-3" y="-2" width="6" height="5"/>
+    </g>
+    <line x1="-20" y1="20" x2="20" y2="-20" stroke="#E11D48" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="470" y="364" font-size="13" font-weight="700" fill="#B0294A" text-anchor="middle">jumelles exclues</text>
+
+  <!-- Wind turbine + exception (obstacle ~110 m, drone +15 m = 125 m) -->
+  <g transform="translate(1000 0)">
+    <path d="M-7 700 L-3 304 L3 304 L7 700 z" fill="#E7EEF6" stroke="#94A7C2" stroke-width="2"/>
+    <circle cx="0" cy="302" r="9" fill="#fff" stroke="#94A7C2" stroke-width="2.5"/>
+    <g stroke="#94A7C2" stroke-width="6" stroke-linecap="round">
+      <line x1="0" y1="302" x2="0" y2="250"/><line x1="0" y1="302" x2="46" y2="328"/><line x1="0" y1="302" x2="-46" y2="328"/>
+    </g>
+    <!-- 50 m radius bubble (schématique) -->
+    <circle cx="0" cy="302" r="92" fill="#1E5BD6" opacity="0.06"/>
+    <circle cx="0" cy="302" r="92" fill="none" stroke="#1E5BD6" stroke-width="2" stroke-dasharray="6 6"/>
+    <!-- exception drone -->
+    <g transform="translate(0 232)">
+      <line x1="-24" y1="-13" x2="24" y2="13" stroke="#0E2A47" stroke-width="4" stroke-linecap="round"/>
+      <line x1="24" y1="-13" x2="-24" y2="13" stroke="#0E2A47" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="-24" cy="-13" r="10" fill="#DCE9FF" stroke="#1E5BD6" stroke-width="2.5"/>
+      <circle cx="24" cy="-13" r="10" fill="#DCE9FF" stroke="#1E5BD6" stroke-width="2.5"/>
+      <circle cx="-24" cy="13" r="10" fill="#DCE9FF" stroke="#1E5BD6" stroke-width="2.5"/>
+      <circle cx="24" cy="13" r="10" fill="#DCE9FF" stroke="#1E5BD6" stroke-width="2.5"/>
+      <rect x="-12" y="-9" width="24" height="18" rx="6" fill="url(#vl-blue)"/>
+    </g>
+    <!-- +15 m bracket -->
+    <line x1="70" y1="302" x2="70" y2="232" stroke="#16A34A" stroke-width="2.5"/>
+    <line x1="64" y1="302" x2="76" y2="302" stroke="#16A34A" stroke-width="2.5"/>
+    <line x1="64" y1="232" x2="76" y2="232" stroke="#16A34A" stroke-width="2.5"/>
+    <text x="84" y="272" font-size="15" font-weight="800" fill="#16843E">+15 m</text>
+  </g>
+  <text x="1000" y="730" font-size="15" font-weight="800" fill="#0E2A47" text-anchor="middle">Exception : obstacle &gt; 105 m</text>
+  <text x="1000" y="752" font-size="13" font-weight="600" fill="#5B6B82" text-anchor="middle">+15 m au-dessus · dans un rayon de 50 m</text>
+  <text x="1000" y="770" font-size="13" font-weight="600" fill="#5B6B82" text-anchor="middle">à la demande du responsable de l'obstacle</text>
+
+  <text x="64" y="790" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 1 — Sécurité aérienne</text>
+</svg>

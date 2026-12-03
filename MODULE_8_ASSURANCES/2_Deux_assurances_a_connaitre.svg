@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="rc-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="rc-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#rc-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Deux assurances à connaître</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">RESPONSABILITÉ CIVILE · ASSURANCE NON-VIE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 8</text>
+
+  <!-- RC -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="492" rx="20" fill="#fff" filter="url(#rc-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V72 H0 Z" fill="#1E5BD6"/>
+    <g transform="translate(40 36)" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -16 L14 -10 V2 C14 12 0 18 0 18 C0 18 -14 12 -14 2 V-10 z"/><path d="M-6 0 l4 4 l8 -9"/></g>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">Responsabilité civile</text>
+
+    <rect x="40" y="92" width="432" height="36" rx="18" fill="#EAF1FF"/>
+    <text x="256" y="116" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">« assurance au tiers » · obligatoire &gt; 20 kg</text>
+
+    <text x="40" y="172" font-size="15" font-weight="800" fill="#0F7A37">Couvre les dommages causés à AUTRUI</text>
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 202)"><circle cx="10" cy="-5" r="13" fill="#DFF3E5"/><path d="M5 -5 l3 4 l6 -7" stroke="#16A34A" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Biens d'autrui endommagés</text></g>
+      <g transform="translate(40 246)"><circle cx="10" cy="-5" r="13" fill="#DFF3E5"/><path d="M5 -5 l3 4 l6 -7" stroke="#16A34A" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Blessures causées à un tiers</text></g>
+      <g transform="translate(40 290)"><circle cx="10" cy="-5" r="13" fill="#DFF3E5"/><path d="M5 -5 l3 4 l6 -7" stroke="#16A34A" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Réparation / remplacement</text></g>
+    </g>
+
+    <text x="40" y="350" font-size="15" font-weight="800" fill="#B0294A">Ne couvre PAS</text>
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 380)"><circle cx="10" cy="-5" r="13" fill="#FDE7EC"/><path d="M5 -10 v9 M5 4 v0.5" stroke="#E11D48" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Les dommages à votre propre drone</text></g>
+    </g>
+    <rect x="40" y="416" width="432" height="54" rx="12" fill="#FBF1F3"/>
+    <text x="60" y="441" font-size="13" font-weight="700" fill="#37496A">Sans elle, les frais d'un accident peuvent être</text>
+    <text x="60" y="461" font-size="13" font-weight="700" fill="#37496A">très lourds à assumer seul.</text>
+  </g>
+
+  <!-- non-vie -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="492" rx="20" fill="#fff" filter="url(#rc-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V72 H0 Z" fill="#06B6D4"/>
+    <g transform="translate(40 36)" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><line x1="-14" y1="-6" x2="14" y2="6"/><line x1="14" y1="-6" x2="-14" y2="6"/><circle cx="-14" cy="-6" r="5"/><circle cx="14" cy="-6" r="5"/><circle cx="-14" cy="6" r="5"/><circle cx="14" cy="6" r="5"/></g>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">Assurance non-vie</text>
+
+    <rect x="40" y="92" width="432" height="36" rx="18" fill="#E2F6F9"/>
+    <text x="256" y="116" font-size="13.5" font-weight="800" fill="#0597AE" text-anchor="middle">« assurance des biens » · facultative</text>
+
+    <text x="40" y="172" font-size="15" font-weight="800" fill="#0597AE">Couvre VOS propres biens</text>
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 202)"><circle cx="10" cy="-5" r="13" fill="#E2F6F9"/><path d="M5 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Drone accidenté (crash)</text></g>
+      <g transform="translate(40 246)"><circle cx="10" cy="-5" r="13" fill="#E2F6F9"/><path d="M5 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Incendie</text></g>
+      <g transform="translate(40 290)"><circle cx="10" cy="-5" r="13" fill="#E2F6F9"/><path d="M5 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Vol du drone</text></g>
+    </g>
+
+    <text x="40" y="350" font-size="15" font-weight="800" fill="#B5780C">À noter</text>
+    <g font-size="14" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 380)"><circle cx="10" cy="-5" r="13" fill="#FEF3DA"/><text x="10" y="-1" font-size="13" font-weight="800" fill="#B5780C" text-anchor="middle">!</text><text x="36" y="0">La franchise reste à votre charge</text></g>
+    </g>
+    <rect x="40" y="416" width="432" height="54" rx="12" fill="#FCF3DF"/>
+    <text x="60" y="441" font-size="13" font-weight="700" fill="#37496A">Souvent incluse dans l'assurance habitation —</text>
+    <text x="60" y="461" font-size="13" font-weight="800" fill="#B5780C">mais avec des limites pour les drones : à vérifier.</text>
+  </g>
+
+  <text x="64" y="688" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 8 — Assurances</text>
+</svg>

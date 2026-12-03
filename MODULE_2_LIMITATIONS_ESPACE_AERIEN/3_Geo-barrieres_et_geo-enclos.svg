@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="gc-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="gc-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+    <marker id="gc-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#gc-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Géo-barrières &amp; géo-enclos</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">DEUX FILTRES GÉOGRAPHIQUES À NE PAS CONFONDRE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 2</text>
+
+  <!-- LEFT : géo-barrière -->
+  <g transform="translate(64 148)">
+    <rect width="512" height="466" rx="20" fill="#fff" filter="url(#gc-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V66 H0 Z" fill="#F59E0B"/>
+    <text x="32" y="42" font-size="22" font-weight="800" fill="#fff">Géo-barrière</text>
+    <text x="488" y="42" font-size="15" font-weight="700" fill="#FFF1D6" text-anchor="end">geo-fence</text>
+
+    <!-- scene -->
+    <rect x="32" y="90" width="448" height="200" rx="14" fill="#FCF4E3"/>
+    <!-- protected zone -->
+    <circle cx="340" cy="190" r="74" fill="#FCE4B6" stroke="#D98908" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <g transform="translate(340 182)" fill="none" stroke="#B5780C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-14 22 L-9 -10 L9 -10 L14 22 z"/><line x1="0" y1="-10" x2="0" y2="-24"/><circle cx="0" cy="-26" r="2.6" fill="#B5780C"/>
+    </g>
+    <text x="340" y="232" font-size="12.5" font-weight="800" fill="#9A6B07" text-anchor="middle">zone protégée</text>
+    <!-- drone outside + u-turn -->
+    <g transform="translate(120 150)">
+      <line x1="-16" y1="-6" x2="16" y2="6" stroke="#15409A" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="16" y1="-6" x2="-16" y2="6" stroke="#15409A" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="-16" cy="-6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/><circle cx="16" cy="-6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/>
+      <circle cx="-16" cy="6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/><circle cx="16" cy="6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/>
+      <rect x="-8" y="-5" width="16" height="10" rx="3" fill="#15409A"/>
+    </g>
+    <path d="M150 158 Q210 168 232 150 Q250 136 232 124" fill="none" stroke="#E11D48" stroke-width="3.4" stroke-linecap="round" marker-end="url(#gc-r)"/>
+    <text x="150" y="262" font-size="13" font-weight="800" fill="#B0294A">demi-tour forcé</text>
+
+    <!-- text -->
+    <text x="32" y="332" font-size="16" font-weight="800" fill="#0E2A47">Empêche le drone d'<tspan fill="#B5780C">entrer</tspan> dans une zone.</text>
+    <text x="32" y="360" font-size="14" font-weight="600" fill="#37496A">Selon le réglage : alerte, ralentissement, ou</text>
+    <text x="32" y="380" font-size="14" font-weight="600" fill="#37496A">modification forcée de la trajectoire.</text>
+    <text x="32" y="424" font-size="13" font-weight="800" fill="#9A6B07" letter-spacing="0.5">TYPIQUEMENT</text>
+    <text x="32" y="448" font-size="13.5" font-weight="700" fill="#5B6B82">Aéroports · bases militaires · foules &amp; événements</text>
+  </g>
+
+  <!-- RIGHT : géo-enclos -->
+  <g transform="translate(624 148)">
+    <rect width="512" height="466" rx="20" fill="#fff" filter="url(#gc-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V66 H0 Z" fill="#16A34A"/>
+    <text x="32" y="42" font-size="22" font-weight="800" fill="#fff">Géo-enclos</text>
+    <text x="488" y="42" font-size="15" font-weight="700" fill="#D8F3E1" text-anchor="end">geo-cage</text>
+
+    <!-- scene -->
+    <rect x="32" y="90" width="448" height="200" rx="14" fill="#EAF8EF"/>
+    <!-- allowed volume -->
+    <rect x="110" y="120" width="292" height="142" rx="10" fill="#D4F0DE" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <text x="256" y="250" font-size="12.5" font-weight="800" fill="#0F7A37" text-anchor="middle">volume autorisé</text>
+    <!-- drone inside + bounce -->
+    <g transform="translate(180 162)">
+      <line x1="-16" y1="-6" x2="16" y2="6" stroke="#15409A" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="16" y1="-6" x2="-16" y2="6" stroke="#15409A" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="-16" cy="-6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/><circle cx="16" cy="-6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/>
+      <circle cx="-16" cy="6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/><circle cx="16" cy="6" r="6" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.8"/>
+      <rect x="-8" y="-5" width="16" height="10" rx="3" fill="#15409A"/>
+    </g>
+    <path d="M206 166 Q372 174 384 200 Q392 222 360 224" fill="none" stroke="#E11D48" stroke-width="3.4" stroke-linecap="round" marker-end="url(#gc-r)"/>
+    <text x="256" y="146" font-size="13" font-weight="800" fill="#0F7A37" text-anchor="middle">maintenu dedans</text>
+
+    <!-- text -->
+    <text x="32" y="332" font-size="16" font-weight="800" fill="#0E2A47">Empêche le drone de <tspan fill="#0F7A37">sortir</tspan> du volume.</text>
+    <text x="32" y="360" font-size="14" font-weight="600" fill="#37496A">Le drone opère librement à l'intérieur, mais le</text>
+    <text x="32" y="380" font-size="14" font-weight="600" fill="#37496A">système le retient s'il tente d'en sortir.</text>
+    <text x="32" y="424" font-size="13" font-weight="800" fill="#0F7A37" letter-spacing="0.5">TYPIQUEMENT</text>
+    <text x="32" y="448" font-size="13.5" font-weight="700" fill="#5B6B82">Zones d'essai · vols pédagogiques · site borné</text>
+  </g>
+
+  <!-- reminder -->
+  <rect x="64" y="636" width="1072" height="80" rx="16" fill="#0E2A47"/>
+  <g transform="translate(108 676)" fill="none" stroke="#06B6D4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="16"/><path d="M-7 0 l5 5 l9 -10"/></g>
+  <text x="148" y="671" font-size="16.5" font-weight="800" fill="#fff">Une couche de sécurité supplémentaire — jamais un substitut.</text>
+  <text x="148" y="697" font-size="14.5" font-weight="600" fill="#CFE0FF">En connaître le fonctionnement, garder les bases à jour, et rester responsable du vol.</text>
+
+  <text x="64" y="772" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 2 — Limitations de l'espace aérien</text>
+</svg>

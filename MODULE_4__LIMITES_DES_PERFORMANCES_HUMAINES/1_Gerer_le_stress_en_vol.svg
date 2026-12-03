@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="st-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="st-sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#st-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Gérer le stress en vol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">NI TROP, NI TROP PEU — RESTER MAÎTRE DE SON DRONE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 4</text>
+
+  <!-- two faces of stress -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">LES DEUX VISAGES DU STRESS</text>
+  <g transform="translate(64 162)">
+    <rect width="524" height="96" rx="18" fill="#E7F4EC"/>
+    <g transform="translate(48 48)" fill="none" stroke="#16A34A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 4 L-4 4 L0 -10 L6 8 L10 0 L16 0"/></g>
+    <text x="88" y="42" font-size="18" font-weight="800" fill="#0F7A37">Un peu de stress</text>
+    <text x="88" y="70" font-size="13.5" font-weight="600" fill="#37496A">Énergie, concentration, réactivité accrues.</text>
+  </g>
+  <g transform="translate(612 162)">
+    <rect width="524" height="96" rx="18" fill="#FDE7EC"/>
+    <g transform="translate(48 48)" fill="none" stroke="#E11D48" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 -10 q8 6 0 12 q-8 6 0 12 M16 -10 q-8 6 0 12 q8 6 0 12"/></g>
+    <text x="88" y="42" font-size="18" font-weight="800" fill="#B0294A">Trop de stress</text>
+    <text x="88" y="70" font-size="13.5" font-weight="600" fill="#37496A">Lenteur, paralysie, panique, oublis.</text>
+  </g>
+
+  <!-- 5 tips -->
+  <text x="64" y="300" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">RÉDUIRE LE STRESS — 5 RÉFLEXES</text>
+
+  <g transform="translate(64 316)">
+    <rect width="196" height="214" rx="18" fill="#fff" filter="url(#st-sh)"/>
+    <circle cx="98" cy="58" r="28" fill="#DCE9FF"/>
+    <g transform="translate(98 58)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round"><circle cx="0" cy="0" r="16"/><path d="M0 0 L0 -11 M0 0 L9 5"/></g>
+    <text x="98" y="118" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Ralentir</text>
+    <text x="98" y="146" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">voler plus lentement</text>
+  </g>
+  <g transform="translate(283 316)">
+    <rect width="196" height="214" rx="18" fill="#fff" filter="url(#st-sh)"/>
+    <circle cx="98" cy="58" r="28" fill="#DEF6FA"/>
+    <g transform="translate(98 58)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linejoin="round"><path d="M0 -17 L15 -11 V3 C15 13 0 18 0 18 C0 18 -15 13 -15 3 V-11 z"/></g>
+    <text x="98" y="118" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Vol défensif</text>
+    <text x="98" y="146" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">anticiper les obstacles</text>
+  </g>
+  <g transform="translate(502 316)">
+    <rect width="196" height="214" rx="18" fill="#fff" filter="url(#st-sh)"/>
+    <circle cx="98" cy="58" r="28" fill="#DFF3E5"/>
+    <g transform="translate(98 58)" fill="none" stroke="#13863B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 16 V-2 M0 -2 C-10 -2 -12 -16 0 -16 C12 -16 10 -2 0 -2"/></g>
+    <text x="98" y="118" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Zones calmes</text>
+    <text x="98" y="146" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">peu fréquentées</text>
+  </g>
+  <g transform="translate(721 316)">
+    <rect width="196" height="214" rx="18" fill="#fff" filter="url(#st-sh)"/>
+    <circle cx="98" cy="58" r="28" fill="#EAE5FA"/>
+    <g transform="translate(98 58)" fill="none" stroke="#553BB8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-16" width="26" height="32" rx="4"/><rect x="-6" y="-20" width="12" height="7" rx="2"/><path d="M-7 -2 l3 3 l7 -8"/></g>
+    <text x="98" y="118" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Bien préparer</text>
+    <text x="98" y="146" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">le vol à l'avance</text>
+  </g>
+  <g transform="translate(940 316)">
+    <rect width="196" height="214" rx="18" fill="#fff" filter="url(#st-sh)"/>
+    <circle cx="98" cy="58" r="28" fill="#FEF3DA"/>
+    <g transform="translate(98 58)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3 A15 15 0 1 1 -7 -12 A12 12 0 0 0 9 3 z"/></g>
+    <text x="98" y="118" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Bien dormir</text>
+    <text x="98" y="146" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">repos avant le vol</text>
+  </g>
+
+  <!-- anticipation banner -->
+  <rect x="64" y="556" width="1072" height="98" rx="18" fill="#0E2A47" filter="url(#st-sh)"/>
+  <g transform="translate(116 605)" fill="none" stroke="#06B6D4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="18"/><path d="M0 -10 v10 l8 6"/></g>
+  <text x="158" y="598" font-size="20" font-weight="800" fill="#fff">Anticiper = sérénité</text>
+  <text x="158" y="628" font-size="15" font-weight="600" fill="#CFE0FF">Connaître son environnement, la météo et son drone. Être <tspan font-weight="800" fill="#7FE3F0">reposé et alerte</tspan> avant de décoller.</text>
+
+  <text x="64" y="710" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 4 — Limites des performances humaines</text>
+</svg>

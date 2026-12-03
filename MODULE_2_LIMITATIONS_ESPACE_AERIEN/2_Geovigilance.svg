@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="gv-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="gv-sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+    <marker id="gv-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7E9AD0"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#gv-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">La géovigilance</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">GEO-AWARENESS · VOTRE ALLIÉE NUMÉRIQUE EMBARQUÉE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 2</text>
+
+  <text x="64" y="148" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">COMMENT ÇA FONCTIONNE</text>
+
+  <!-- STEP 1 -->
+  <g transform="translate(64 168)">
+    <rect width="300" height="200" rx="18" fill="#fff" filter="url(#gv-sh)"/>
+    <circle cx="150" cy="56" r="30" fill="#DCE9FF"/>
+    <g transform="translate(150 54)">
+      <line x1="-22" y1="-8" x2="22" y2="8" stroke="#1E5BD6" stroke-width="3.4" stroke-linecap="round"/>
+      <line x1="22" y1="-8" x2="-22" y2="8" stroke="#1E5BD6" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="-22" cy="-8" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/><circle cx="22" cy="-8" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/>
+      <circle cx="-22" cy="8" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/><circle cx="22" cy="8" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/>
+      <rect x="-9" y="-6" width="18" height="12" rx="3" fill="#15409A"/>
+    </g>
+    <text x="150" y="116" font-size="18" font-weight="800" fill="#0E2A47" text-anchor="middle">Position &amp; altitude</text>
+    <text x="150" y="146" font-size="13.5" font-weight="600" fill="#5B6B82" text-anchor="middle">Le drone connaît sa</text>
+    <text x="150" y="166" font-size="13.5" font-weight="600" fill="#5B6B82" text-anchor="middle">géolocalisation en temps réel</text>
+  </g>
+  <line x1="378" y1="268" x2="436" y2="268" stroke="#7E9AD0" stroke-width="3.4" marker-end="url(#gv-ar)"/>
+
+  <!-- STEP 2 -->
+  <g transform="translate(450 168)">
+    <rect width="300" height="200" rx="18" fill="#fff" filter="url(#gv-sh)"/>
+    <circle cx="150" cy="56" r="30" fill="#DEF6FA"/>
+    <g transform="translate(150 56)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round">
+      <ellipse cx="0" cy="-14" rx="18" ry="6"/><path d="M-18 -14 V12 a18 6 0 0 0 36 0 V-14"/><path d="M-18 -1 a18 6 0 0 0 36 0"/>
+    </g>
+    <text x="150" y="116" font-size="18" font-weight="800" fill="#0E2A47" text-anchor="middle">Base de données</text>
+    <text x="150" y="146" font-size="13.5" font-weight="600" fill="#5B6B82" text-anchor="middle">Position croisée avec les</text>
+    <text x="150" y="166" font-size="13.5" font-weight="600" fill="#5B6B82" text-anchor="middle">zones interdites / restreintes</text>
+  </g>
+  <line x1="764" y1="268" x2="822" y2="268" stroke="#7E9AD0" stroke-width="3.4" marker-end="url(#gv-ar)"/>
+
+  <!-- STEP 3 -->
+  <g transform="translate(836 168)">
+    <rect width="300" height="200" rx="18" fill="#fff" filter="url(#gv-sh)"/>
+    <circle cx="150" cy="56" r="30" fill="#FEF3DA"/>
+    <g transform="translate(150 56)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-12 4 C-12 -8 -7 -15 0 -15 C7 -15 12 -8 12 4 z"/><line x1="-15" y1="4" x2="15" y2="4"/><path d="M-4 9 a4 4 0 0 0 8 0"/>
+      <line x1="-19" y1="-14" x2="-23" y2="-18" stroke-width="2.4"/><line x1="19" y1="-14" x2="23" y2="-18" stroke-width="2.4"/>
+    </g>
+    <text x="150" y="116" font-size="18" font-weight="800" fill="#0E2A47" text-anchor="middle">Alerte au pilote</text>
+    <text x="150" y="146" font-size="13.5" font-weight="600" fill="#5B6B82" text-anchor="middle">Approche / intrusion signalée ;</text>
+    <text x="150" y="166" font-size="13.5" font-weight="600" fill="#5B6B82" text-anchor="middle">parfois arrêt ou refus de décoller</text>
+  </g>
+
+  <!-- classes strip -->
+  <rect x="64" y="400" width="1072" height="110" rx="18" fill="#EAF1FF"/>
+  <g transform="translate(108 455)" fill="none" stroke="#1E5BD6" stroke-width="3.2" stroke-linecap="round"><circle cx="0" cy="0" r="17"/><path d="M0 -9 v8 l6 5"/></g>
+  <text x="148" y="446" font-size="19" font-weight="800" fill="#15409A">Obligatoire depuis le 1ᵉʳ janvier 2021</text>
+  <text x="148" y="476" font-size="15" font-weight="600" fill="#37496A">sur les drones de la catégorie Ouverte des classes :</text>
+  <g font-size="18" font-weight="800" fill="#fff" text-anchor="middle">
+    <rect x="820" y="432" width="86" height="46" rx="14" fill="#1E5BD6"/><text x="863" y="463">C1</text>
+    <rect x="918" y="432" width="86" height="46" rx="14" fill="#1E5BD6"/><text x="961" y="463">C2</text>
+    <rect x="1016" y="432" width="86" height="46" rx="14" fill="#1E5BD6"/><text x="1059" y="463">C3</text>
+  </g>
+
+  <!-- caveat banner -->
+  <rect x="64" y="544" width="1072" height="158" rx="18" fill="#0E2A47" filter="url(#gv-sh)"/>
+  <g transform="translate(120 612)" fill="none" stroke="#FBBF24" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 -26 L26 20 H-26 z"/><line x1="0" y1="-10" x2="0" y2="4"/><circle cx="0" cy="12" r="1.6" fill="#FBBF24" stroke="none"/>
+  </g>
+  <text x="176" y="596" font-size="22" font-weight="800" fill="#fff">Une aide précieuse — mais pas un blanc-seing</text>
+  <text x="176" y="630" font-size="15.5" font-weight="600" fill="#CFE0FF">La base embarquée peut être obsolète, incomplète, ou ignorer une restriction temporaire</text>
+  <text x="176" y="654" font-size="15.5" font-weight="600" fill="#CFE0FF">publiée la veille au soir.</text>
+  <text x="176" y="684" font-size="16" font-weight="800" fill="#FBBF24">Le pilote à distance reste, sans exception, le seul responsable du vol.</text>
+
+  <text x="64" y="760" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 2 — Limitations de l'espace aérien</text>
+</svg>

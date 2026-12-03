@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="pr-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="pr-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#pr-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Pression &amp; densité de l'air</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">CE QUI FAIT — OU DÉFAIT — LA PORTANCE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- haute / basse pression -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="186" rx="20" fill="#fff" filter="url(#pr-sh)"/>
+    <g transform="translate(40 50)"><circle cx="20" cy="20" r="30" fill="#DFF3E5"/><text x="20" y="30" font-size="28" font-weight="800" fill="#13863B" text-anchor="middle">H</text></g>
+    <text x="116" y="60" font-size="17" font-weight="800" fill="#0E2A47">Haute pression</text>
+    <text x="116" y="84" font-size="13" font-weight="600" fill="#5B6B82">Anticyclone : temps calme</text>
+    <text x="116" y="102" font-size="13" font-weight="600" fill="#5B6B82">et stable.</text>
+    <line x1="40" y1="124" x2="472" y2="124" stroke="#EEF1F5" stroke-width="2"/>
+    <g transform="translate(40 134)"><circle cx="20" cy="16" r="22" fill="#FDE7EC"/><text x="20" y="24" font-size="24" font-weight="800" fill="#E11D48" text-anchor="middle">L</text></g>
+    <text x="116" y="148" font-size="17" font-weight="800" fill="#0E2A47">Basse pression</text>
+    <text x="116" y="170" font-size="13" font-weight="600" fill="#5B6B82">Dépression : instabilité, vents forts, précipitations.</text>
+  </g>
+
+  <!-- altitude -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="186" rx="20" fill="#fff" filter="url(#pr-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Pression &amp; altitude</text>
+    <text x="32" y="82" font-size="14" font-weight="600" fill="#37496A">Plus on monte, plus la pression</text>
+    <text x="32" y="102" font-size="14" font-weight="600" fill="#37496A">— et la densité — diminuent.</text>
+    <rect x="32" y="120" width="448" height="44" rx="12" fill="#EAF1FF"/>
+    <text x="256" y="148" font-size="14.5" font-weight="800" fill="#15409A" text-anchor="middle">Divisée par 2 tous les ≈ 5 500 m</text>
+    <text x="430" y="44" font-size="13" font-weight="700" fill="#5E84C4" text-anchor="end">hPa · inHg</text>
+  </g>
+
+  <!-- relation P/T/densité -->
+  <g transform="translate(64 350)">
+    <rect width="1072" height="180" rx="20" fill="#fff" filter="url(#pr-sh)"/>
+    <text x="32" y="44" font-size="18" font-weight="800" fill="#0E2A47">Pression · Température · Densité</text>
+    <g transform="translate(40 80)">
+      <rect width="488" height="76" rx="14" fill="#FEF3DA"/>
+      <g transform="translate(40 38)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round"><path d="M0 -14 v20 a5 5 0 1 1 -5 0 v-20 a2.5 2.5 0 0 1 5 0z"/></g>
+      <text x="80" y="32" font-size="14" font-weight="800" fill="#B5780C">Température ↑ (pression fixe)</text>
+      <text x="80" y="56" font-size="13" font-weight="700" fill="#37496A">→ densité ↓ (molécules dispersées)</text>
+    </g>
+    <g transform="translate(544 80)">
+      <rect width="488" height="76" rx="14" fill="#EAF1FF"/>
+      <g transform="translate(40 38)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -10 h28 M-10 0 h20 M-6 10 h12"/></g>
+      <text x="80" y="32" font-size="14" font-weight="800" fill="#15409A">Pression ↑ (température fixe)</text>
+      <text x="80" y="56" font-size="13" font-weight="700" fill="#37496A">→ densité ↑ (molécules serrées)</text>
+    </g>
+  </g>
+
+  <!-- impact portance -->
+  <g transform="translate(64 550)">
+    <rect width="1072" height="116" rx="20" fill="#0E2A47" filter="url(#pr-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#fff">Impact sur la portance du rotor</text>
+    <text x="32" y="72" font-size="13.5" font-weight="600" fill="#CFE0FF">Moins de densité = moins de molécules à « brasser » → portance plus difficile.</text>
+    <g font-size="13" font-weight="800" fill="#0E2A47" text-anchor="middle">
+      <g transform="translate(32 86)"><rect width="320" height="22" rx="11" fill="#7FE3F0"/><text x="160" y="16">+ de puissance en altitude</text></g>
+      <g transform="translate(372 86)"><rect width="300" height="22" rx="11" fill="#7FE3F0"/><text x="150" y="16">drone moins réactif</text></g>
+      <g transform="translate(692 86)"><rect width="348" height="22" rx="11" fill="#7FE3F0"/><text x="174" y="16">conception adaptée (haute altitude)</text></g>
+    </g>
+  </g>
+
+  <text x="64" y="712" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

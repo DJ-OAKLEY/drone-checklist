@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="en-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="en-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#en-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Enregistrement</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">DÉCLARER L'OPÉRATEUR ET SON DRONE AVANT DE VOLER</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 3</text>
+
+  <!-- LEFT : quand -->
+  <g transform="translate(64 150)">
+    <rect width="512" height="456" rx="20" fill="#fff" filter="url(#en-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#1E5BD6"/>
+    <text x="32" y="44" font-size="21" font-weight="800" fill="#fff">Quand s'enregistrer ?</text>
+
+    <text x="32" y="108" font-size="15" font-weight="600" fill="#37496A">L'opérateur doit s'enregistrer dès que le drone :</text>
+
+    <g transform="translate(40 132)">
+      <rect width="432" height="64" rx="14" fill="#EAF1FF"/>
+      <g transform="translate(40 32)" fill="none" stroke="#1E5BD6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 -7 h22 M0 -7 v-5 M-14 -7 L-17 5 h32 L12 -7 M-9 10 h18"/></g>
+      <text x="80" y="38" font-size="17" font-weight="800" fill="#0E2A47">pèse plus de 250 g</text>
+    </g>
+    <text x="256" y="222" font-size="14" font-weight="800" fill="#5B6B82" text-anchor="middle">OU</text>
+    <g transform="translate(40 232)">
+      <rect width="432" height="64" rx="14" fill="#EAF1FF"/>
+      <g transform="translate(40 32)" fill="none" stroke="#1E5BD6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-15" y="-9" width="30" height="20" rx="3"/><circle cx="0" cy="1" r="6"/><rect x="-11" y="-13" width="9" height="5" rx="1.5" fill="#1E5BD6" stroke="none"/></g>
+      <text x="80" y="38" font-size="16.5" font-weight="800" fill="#0E2A47">porte un capteur de données</text>
+    </g>
+
+    <rect x="40" y="312" width="432" height="50" rx="12" fill="#0E2A47"/>
+    <text x="60" y="343" font-size="16" font-weight="800" fill="#fff">Portail officiel (France) : <tspan fill="#7FE3F0">AlphaTango</tspan></text>
+
+    <rect x="40" y="378" width="432" height="54" rx="12" fill="#FEF3DA"/>
+    <text x="60" y="404" font-size="13.5" font-weight="800" fill="#B5780C">Drone &gt; 250 g</text>
+    <text x="60" y="424" font-size="13" font-weight="600" fill="#37496A">pilote ≥ 16 ans · drone &amp; opérateur identifiables.</text>
+  </g>
+
+  <!-- RIGHT : infos requises -->
+  <g transform="translate(624 150)">
+    <rect width="512" height="456" rx="20" fill="#fff" filter="url(#en-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#06B6D4"/>
+    <text x="32" y="44" font-size="21" font-weight="800" fill="#fff">Informations requises</text>
+
+    <g font-size="15" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 116)"><circle cx="6" cy="-5" r="5" fill="#06B6D4"/><text x="24" y="0">Nom complet + date de naissance</text></g>
+      <g transform="translate(64 138)"><text x="0" y="0" font-size="13" font-weight="600" fill="#5B6B82">ou n° d'identification (personne morale)</text></g>
+      <g transform="translate(40 184)"><circle cx="6" cy="-5" r="5" fill="#06B6D4"/><text x="24" y="0">Adresse de l'opérateur</text></g>
+      <g transform="translate(40 232)"><circle cx="6" cy="-5" r="5" fill="#06B6D4"/><text x="24" y="0">E-mail + numéro de téléphone</text></g>
+      <g transform="translate(40 280)"><circle cx="6" cy="-5" r="5" fill="#06B6D4"/><text x="24" y="0">Personne morale : attestation</text></g>
+      <g transform="translate(64 302)"><text x="0" y="0" font-size="13" font-weight="600" fill="#5B6B82">des qualifications des pilotes à distance</text></g>
+      <g transform="translate(40 348)"><circle cx="6" cy="-5" r="5" fill="#06B6D4"/><text x="24" y="0">N° d'assurance</text></g>
+      <g transform="translate(64 370)"><text x="0" y="0" font-size="13" font-weight="600" fill="#5B6B82">si l'opérateur y est tenu</text></g>
+    </g>
+    <rect x="40" y="402" width="432" height="2" fill="#EAF0F8"/>
+    <text x="40" y="430" font-size="13" font-weight="700" fill="#5E84C4">Coordonnées de l'opérateur intégrées au drone.</text>
+  </g>
+
+  <!-- banner assurance -->
+  <rect x="64" y="630" width="1072" height="80" rx="16" fill="#0E2A47"/>
+  <g transform="translate(110 670)" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -18 L16 -11 V3 C16 13 0 18 0 18 C0 18 -16 13 -16 3 V-11 z"/><path d="M-6 0 l4 4 l8 -9"/></g>
+  <text x="150" y="666" font-size="17" font-weight="800" fill="#fff">Assurance obligatoire</text>
+  <text x="150" y="692" font-size="14.5" font-weight="600" fill="#CFE0FF">si le drone pèse plus de 20 kg <tspan font-weight="800" fill="#FBBF24">ou</tspan> s'il est utilisé à des fins commerciales.</text>
+
+  <text x="64" y="760" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 3 — Cadre réglementaire de l'aviation</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="vf-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="vf-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#vf-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Voilure fixe &amp; hybrides</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">VOLER COMME UN AVION — OU LES DEUX À LA FOIS</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 11</text>
+
+  <!-- voilure fixe -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="332" rx="20" fill="#fff" filter="url(#vf-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V72 H0 Z" fill="#16A34A"/>
+    <text x="40" y="46" font-size="21" font-weight="800" fill="#fff">Voilure fixe</text>
+    <!-- diagram plane -->
+    <g transform="translate(256 134)" fill="none" stroke="#13863B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="0" cy="0" rx="20" ry="42" fill="#DFF3E5"/>
+      <path d="M-18 -6 L-110 14 L-18 18 z" fill="#DFF3E5"/>
+      <path d="M18 -6 L110 14 L18 18 z" fill="#DFF3E5"/>
+      <path d="M-10 -40 L-34 -54 L-6 -44 z" fill="#DFF3E5"/>
+      <path d="M10 -40 L34 -54 L6 -44 z" fill="#DFF3E5"/>
+    </g>
+    <text x="40" y="216" font-size="13.5" font-weight="800" fill="#0E2A47">La portance vient des ailes</text>
+    <g font-size="13" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 246)"><circle cx="6" cy="-4" r="5" fill="#16A34A"/><text x="22" y="0">Énergie surtout pour la vitesse horizontale</text></g>
+      <g transform="translate(40 280)"><circle cx="6" cy="-4" r="5" fill="#16A34A"/><text x="22" y="0">Décollage : piste, lancement ou catapulte</text></g>
+      <g transform="translate(40 314)"><circle cx="6" cy="-4" r="5" fill="#0F7A37"/><text x="22" y="0" fill="#0F7A37">Atterrissage contrôlé possible si panne</text></g>
+    </g>
+  </g>
+
+  <!-- hybride -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="332" rx="20" fill="#fff" filter="url(#vf-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V72 H0 Z" fill="#6549D0"/>
+    <text x="40" y="46" font-size="21" font-weight="800" fill="#fff">Hybride (VTOL)</text>
+    <!-- diagram -->
+    <g transform="translate(256 134)" fill="none" stroke="#553BB8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="0" cy="0" rx="18" ry="40" fill="#EAE5FA"/>
+      <path d="M-16 -4 L-110 12 L-16 16 z" fill="#EAE5FA"/>
+      <path d="M16 -4 L110 12 L16 16 z" fill="#EAE5FA"/>
+      <circle cx="-80" cy="12" r="9" fill="#fff"/><circle cx="80" cy="12" r="9" fill="#fff"/>
+    </g>
+    <text x="40" y="216" font-size="13.5" font-weight="800" fill="#0E2A47">Ailes fixes + rotors</text>
+    <g font-size="13" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 246)"><circle cx="6" cy="-4" r="5" fill="#6549D0"/><text x="22" y="0">Décollage &amp; atterrissage verticaux</text></g>
+      <g transform="translate(40 280)"><circle cx="6" cy="-4" r="5" fill="#6549D0"/><text x="22" y="0">Vol stationnaire possible</text></g>
+      <g transform="translate(40 314)"><circle cx="6" cy="-4" r="5" fill="#4A35A0"/><text x="22" y="0" fill="#4A35A0">Vitesse &amp; économie de la voilure fixe</text></g>
+    </g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="500" width="1072" height="92" rx="16" fill="#0E2A47"/>
+  <g transform="translate(116 546)" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="16"/><path d="M0 -8 v8 l6 4"/></g>
+  <text x="158" y="538" font-size="16" font-weight="800" fill="#fff">Le bon compromis</text>
+  <text x="158" y="564" font-size="14" font-weight="600" fill="#CFE0FF">L'hybride combine le décollage vertical de l'hélicoptère et l'endurance de la voilure fixe.</text>
+
+  <text x="64" y="640" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 11 — Fonctionnement du drone</text>
+</svg>

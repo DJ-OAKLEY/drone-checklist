@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="as-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="as-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+    <marker id="as-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7E9AD0"/></marker>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#as-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">L'assurance : principe &amp; obligation</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">PARTAGER LE RISQUE — ET QUAND C'EST OBLIGATOIRE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 8</text>
+
+  <!-- how insurance works -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">COMMENT ÇA FONCTIONNE</text>
+  <g transform="translate(64 162)">
+    <rect width="1072" height="200" rx="20" fill="#fff" filter="url(#as-sh)"/>
+
+    <!-- many people pay premiums -->
+    <g transform="translate(110 100)">
+      <g fill="#1E5BD6"><circle cx="-30" cy="-14" r="9"/><path d="M-44 6 a14 14 0 0 1 28 0 z"/><circle cx="0" cy="-14" r="9"/><path d="M-14 6 a14 14 0 0 1 28 0 z"/><circle cx="30" cy="-14" r="9"/><path d="M16 6 a14 14 0 0 1 28 0 z"/></g>
+      <text x="0" y="44" font-size="13.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Plusieurs assurés</text>
+      <text x="0" y="64" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">paient une prime modeste</text>
+    </g>
+    <line x1="230" y1="86" x2="330" y2="86" stroke="#7E9AD0" stroke-width="3" marker-end="url(#as-ar)"/>
+
+    <!-- common fund -->
+    <g transform="translate(440 100)">
+      <rect x="-58" y="-34" width="116" height="64" rx="12" fill="#DCE9FF"/>
+      <g transform="translate(0 -2)" fill="none" stroke="#15409A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-12" rx="20" ry="6"/><path d="M-20 -12 V10 a20 6 0 0 0 40 0 V-12"/></g>
+      <text x="0" y="56" font-size="13.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Fonds commun</text>
+    </g>
+    <line x1="560" y1="86" x2="660" y2="86" stroke="#7E9AD0" stroke-width="3" marker-end="url(#as-ar)"/>
+
+    <!-- payout -->
+    <g transform="translate(770 100)">
+      <circle cx="0" cy="-8" r="32" fill="#DFF3E5"/>
+      <g transform="translate(0 -8)" fill="none" stroke="#13863B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="14"/><path d="M0 -7 v3 M0 7 v-2 M-4 4 a4 3 0 0 0 8 0 M-4 -3 a4 3 0 0 1 8 0"/></g>
+      <text x="0" y="44" font-size="13.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Indemnisation</text>
+      <text x="0" y="64" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">en cas d'accident</text>
+    </g>
+
+    <!-- premium note -->
+    <g transform="translate(890 36)">
+      <rect width="158" height="128" rx="14" fill="#EAF1FF"/>
+      <text x="79" y="34" font-size="13" font-weight="800" fill="#15409A" text-anchor="middle">La prime dépend</text>
+      <text x="79" y="64" font-size="12.5" font-weight="600" fill="#37496A" text-anchor="middle">de la probabilité</text>
+      <text x="79" y="84" font-size="12.5" font-weight="600" fill="#37496A" text-anchor="middle">d'accident</text>
+      <text x="79" y="110" font-size="12.5" font-weight="600" fill="#37496A" text-anchor="middle">&amp; du coût des dégâts</text>
+    </g>
+  </g>
+
+  <!-- obligation -->
+  <text x="64" y="416" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">EST-CE OBLIGATOIRE ?</text>
+  <g transform="translate(64 432)">
+    <rect width="524" height="156" rx="20" fill="#fff" filter="url(#as-sh)"/>
+    <rect width="10" height="156" rx="5" fill="#E11D48"/>
+    <text x="40" y="58" font-size="44" font-weight="800" fill="#E11D48">&gt; 20 kg</text>
+    <text x="40" y="92" font-size="16" font-weight="800" fill="#0E2A47">Assurance obligatoire</text>
+    <text x="40" y="120" font-size="13.5" font-weight="600" fill="#37496A">Responsabilité civile imposée par l'UE.</text>
+    <text x="40" y="142" font-size="12.5" font-weight="700" fill="#B0294A">Règlement (CE) n° 785/2004</text>
+  </g>
+  <g transform="translate(612 432)">
+    <rect width="524" height="156" rx="20" fill="#fff" filter="url(#as-sh)"/>
+    <rect width="10" height="156" rx="5" fill="#16A34A"/>
+    <text x="40" y="58" font-size="40" font-weight="800" fill="#16A34A">≤ 20 kg</text>
+    <text x="40" y="92" font-size="16" font-weight="800" fill="#0E2A47">Fortement recommandée</text>
+    <text x="40" y="120" font-size="13.5" font-weight="600" fill="#37496A">Non obligatoire pour la plupart des drones</text>
+    <text x="40" y="142" font-size="13.5" font-weight="600" fill="#37496A">de la catégorie Ouverte — mais prudente.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="608" width="1072" height="78" rx="16" fill="#0E2A47"/>
+  <g transform="translate(110 648)" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="16"/><path d="M0 -8 v8 l6 4"/></g>
+  <text x="148" y="642" font-size="16" font-weight="800" fill="#fff">Pilote sans être opérateur ?</text>
+  <text x="148" y="668" font-size="14" font-weight="600" fill="#CFE0FF">Vérifier que le drone est assuré et dans quelles conditions. Chaque opérateur assure ses drones.</text>
+
+  <text x="64" y="734" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 8 — Assurances</text>
+</svg>

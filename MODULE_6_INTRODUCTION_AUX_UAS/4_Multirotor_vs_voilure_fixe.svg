@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ty-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ty-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ty-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Multirotor vs voilure fixe</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">DEUX FAMILLES, DEUX USAGES</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 6</text>
+
+  <!-- MULTIROTOR -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="540" rx="20" fill="#fff" filter="url(#ty-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#1E5BD6"/>
+    <text x="32" y="44" font-size="22" font-weight="800" fill="#fff">Multirotor</text>
+    <text x="488" y="44" font-size="14" font-weight="700" fill="#BBD2F7" text-anchor="end">type hélicoptère</text>
+
+    <!-- drone icon -->
+    <g transform="translate(256 150)">
+      <line x1="-54" y1="-32" x2="54" y2="32" stroke="#15409A" stroke-width="7" stroke-linecap="round"/>
+      <line x1="54" y1="-32" x2="-54" y2="32" stroke="#15409A" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="-54" cy="-32" r="20" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="3"/>
+      <circle cx="54" cy="-32" r="20" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="3"/>
+      <circle cx="-54" cy="32" r="20" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="3"/>
+      <circle cx="54" cy="32" r="20" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="3"/>
+      <rect x="-20" y="-15" width="40" height="30" rx="8" fill="#15409A"/>
+    </g>
+
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 234)"><circle cx="9" cy="-5" r="11" fill="#DFF3E5"/><path d="M5 -5 l3 3 l5 -6" stroke="#16A34A" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Vol stationnaire possible</text></g>
+      <g transform="translate(40 278)"><circle cx="9" cy="-5" r="11" fill="#DFF3E5"/><path d="M5 -5 l3 3 l5 -6" stroke="#16A34A" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Très agile, évite les obstacles</text></g>
+      <g transform="translate(40 322)"><circle cx="9" cy="-5" r="11" fill="#DFF3E5"/><path d="M5 -5 l3 3 l5 -6" stroke="#16A34A" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Nacelle mobile → photo / vidéo</text></g>
+      <g transform="translate(40 372)"><circle cx="9" cy="-5" r="11" fill="#FDE7EC"/><path d="M5 -10 v9 M5 4 v0.5" stroke="#E11D48" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Panne moteur → chute verticale</text></g>
+      <g transform="translate(40 416)"><circle cx="9" cy="-5" r="11" fill="#FDE7EC"/><path d="M5 -10 v9 M5 4 v0.5" stroke="#E11D48" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Autonomie plus courte</text></g>
+    </g>
+
+    <rect x="40" y="450" width="432" height="64" rx="12" fill="#EAF1FF"/>
+    <text x="60" y="478" font-size="13.5" font-weight="800" fill="#15409A">4 hélices : 2 horaires (CW) + 2 antihoraires (CCW)</text>
+    <text x="60" y="500" font-size="12.5" font-weight="600" fill="#37496A">rotation équilibrée · vérifier le bon positionnement</text>
+  </g>
+
+  <!-- VOILURE FIXE -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="540" rx="20" fill="#fff" filter="url(#ty-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#06B6D4"/>
+    <text x="32" y="44" font-size="22" font-weight="800" fill="#fff">Voilure fixe</text>
+    <text x="488" y="44" font-size="14" font-weight="700" fill="#D6F4F9" text-anchor="end">type avion</text>
+
+    <!-- plane icon -->
+    <g transform="translate(256 150)" fill="#0597AE">
+      <path d="M-60 4 L60 -2 L60 6 L-60 12 z"/>
+      <path d="M-6 -34 L6 -34 L18 4 L-18 4 z"/>
+      <path d="M-44 14 L-22 14 L-14 26 L-36 26 z"/>
+      <circle cx="58" cy="2" r="6" fill="#15409A"/>
+    </g>
+
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 234)"><circle cx="9" cy="-5" r="11" fill="#DFF3E5"/><path d="M5 -5 l3 3 l5 -6" stroke="#16A34A" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Grande autonomie &amp; vitesse</text></g>
+      <g transform="translate(40 278)"><circle cx="9" cy="-5" r="11" fill="#DFF3E5"/><path d="M5 -5 l3 3 l5 -6" stroke="#16A34A" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Couvre de vastes zones</text></g>
+      <g transform="translate(40 322)"><circle cx="9" cy="-5" r="11" fill="#DFF3E5"/><path d="M5 -5 l3 3 l5 -6" stroke="#16A34A" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Plane en cas de panne moteur</text></g>
+      <g transform="translate(40 372)"><circle cx="9" cy="-5" r="11" fill="#FDE7EC"/><path d="M5 -10 v9 M5 4 v0.5" stroke="#E11D48" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Pas de vol stationnaire</text></g>
+      <g transform="translate(40 416)"><circle cx="9" cy="-5" r="11" fill="#FDE7EC"/><path d="M5 -10 v9 M5 4 v0.5" stroke="#E11D48" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Lancement / piste · moins agile</text></g>
+    </g>
+
+    <rect x="40" y="450" width="432" height="64" rx="12" fill="#E2F6F9"/>
+    <text x="60" y="478" font-size="13.5" font-weight="800" fill="#0597AE">Caméra fixe ou nacelle bidirectionnelle</text>
+    <text x="60" y="500" font-size="12.5" font-weight="600" fill="#37496A">idéale pour la cartographie de grandes surfaces</text>
+  </g>
+
+  <text x="64" y="736" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 6 — Introduction aux UAS · il existe aussi des drones hybrides (voilure fixe + hélices)</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="nu-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="nu-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#nu-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les nuages</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">TROIS ÉTAGES — DEUX À SURVEILLER DE PRÈS</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- 3 étages -->
+  <g transform="translate(64 144)">
+    <rect width="346" height="150" rx="18" fill="#fff" filter="url(#nu-sh)"/>
+    <rect width="346" height="44" rx="18" fill="#06B6D4"/><rect y="22" width="346" height="22" fill="#06B6D4"/>
+    <text x="24" y="30" font-size="16" font-weight="800" fill="#fff">Étage élevé</text>
+    <g font-size="13" font-weight="700" fill="#0E2A47">
+      <g transform="translate(24 74)"><text x="0" y="0">Cirrus (Ci)</text><text x="0" y="18" font-size="11" font-weight="600" fill="#5B6B82">fins, filamenteux</text></g>
+      <g transform="translate(24 116)"><text x="0" y="0">Cirrostratus · Cirrocumulus</text><text x="0" y="18" font-size="11" font-weight="600" fill="#5B6B82">annoncent un front chaud</text></g>
+    </g>
+  </g>
+  <g transform="translate(427 144)">
+    <rect width="346" height="150" rx="18" fill="#fff" filter="url(#nu-sh)"/>
+    <rect width="346" height="44" rx="18" fill="#1E5BD6"/><rect y="22" width="346" height="22" fill="#1E5BD6"/>
+    <text x="24" y="30" font-size="16" font-weight="800" fill="#fff">Étage moyen</text>
+    <g font-size="13" font-weight="700" fill="#0E2A47">
+      <g transform="translate(24 74)"><text x="0" y="0">Altostratus (As)</text><text x="0" y="18" font-size="11" font-weight="600" fill="#5B6B82">précède un front chaud</text></g>
+      <g transform="translate(24 116)"><text x="0" y="0">Altocumulus (Ac)</text><text x="0" y="18" font-size="11" font-weight="600" fill="#5B6B82">changement de météo</text></g>
+    </g>
+  </g>
+  <g transform="translate(790 144)">
+    <rect width="346" height="150" rx="18" fill="#fff" filter="url(#nu-sh)"/>
+    <rect width="346" height="44" rx="18" fill="#15409A"/><rect y="22" width="346" height="22" fill="#15409A"/>
+    <text x="24" y="30" font-size="16" font-weight="800" fill="#fff">Étage bas</text>
+    <g font-size="13" font-weight="700" fill="#0E2A47">
+      <g transform="translate(24 74)"><text x="0" y="0">Stratus · Stratocumulus</text><text x="0" y="18" font-size="11" font-weight="600" fill="#5B6B82">bruine possible</text></g>
+      <g transform="translate(24 116)"><text x="0" y="0" fill="#B0294A">Nimbostratus (Ns)</text><text x="0" y="18" font-size="11" font-weight="600" fill="#5B6B82">pluie continue</text></g>
+    </g>
+  </g>
+
+  <!-- focus -->
+  <text x="64" y="340" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">DEUX NUAGES À SURVEILLER</text>
+  <g transform="translate(64 356)">
+    <rect width="524" height="180" rx="20" fill="#fff" filter="url(#nu-sh)"/>
+    <rect width="10" height="180" rx="5" fill="#E11D48"/>
+    <g transform="translate(70 64)" fill="none" stroke="#0E2A47" stroke-width="2.6"><path d="M-30 20 a18 18 0 0 1 4 -34 a24 24 0 0 1 46 -4 a16 16 0 0 1 4 38 z" fill="#EAF0F8"/><path d="M-10 30 l-6 16 M2 30 l-6 16 M14 30 l-6 16" stroke="#1E5BD6" stroke-linecap="round"/><path d="M-16 -42 h28 l-6 14 h-16 z" fill="#FBBF24" stroke="none"/></g>
+    <text x="130" y="48" font-size="18" font-weight="800" fill="#0E2A47">Cumulonimbus (Cb)</text>
+    <text x="130" y="76" font-size="13" font-weight="600" fill="#37496A">Nuage d'orage vertical : pluie forte,</text>
+    <text x="130" y="96" font-size="13" font-weight="600" fill="#37496A">éclairs, grêle, voire tornades.</text>
+    <rect x="36" y="120" width="468" height="40" rx="12" fill="#FDE7EC"/>
+    <text x="270" y="145" font-size="13.5" font-weight="800" fill="#B0294A" text-anchor="middle">Signal clair : ne pas voler.</text>
+  </g>
+  <g transform="translate(612 356)">
+    <rect width="524" height="180" rx="20" fill="#fff" filter="url(#nu-sh)"/>
+    <rect width="10" height="180" rx="5" fill="#F59E0B"/>
+    <g transform="translate(70 60)" fill="none" stroke="#0E2A47" stroke-width="2.6"><path d="M-34 10 a16 16 0 0 1 6 -30 a22 22 0 0 1 42 -2 a14 14 0 0 1 6 32 z" fill="#EAF0F8"/><path d="M-26 24 l-3 18 M-12 24 l-3 18 M2 24 l-3 18 M16 24 l-3 18 M28 24 l-3 18" stroke="#5E6E86" stroke-linecap="round"/></g>
+    <text x="130" y="48" font-size="18" font-weight="800" fill="#0E2A47">Nimbostratus (Ns)</text>
+    <text x="130" y="76" font-size="13" font-weight="600" fill="#37496A">Couche grise étendue : pluie continue,</text>
+    <text x="130" y="96" font-size="13" font-weight="600" fill="#37496A">modérée à forte.</text>
+    <rect x="36" y="120" width="468" height="40" rx="12" fill="#FEF3DA"/>
+    <text x="270" y="145" font-size="13.5" font-weight="800" fill="#B5780C" text-anchor="middle">Visibilité réduite, vol difficile.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="568" width="1072" height="56" rx="16" fill="#0E2A47"/>
+  <text x="600" y="603" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">Chaque nuage raconte la météo à venir : savoir les lire, c'est anticiper les conditions de vol.</text>
+
+  <text x="64" y="672" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

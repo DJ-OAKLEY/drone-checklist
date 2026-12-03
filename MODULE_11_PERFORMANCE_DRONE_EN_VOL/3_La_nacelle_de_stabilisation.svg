@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="na-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="na-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#na-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">La nacelle de stabilisation</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">DES IMAGES STABLES, QUOI QUE FASSE LE DRONE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 11</text>
+
+  <!-- intro -->
+  <g transform="translate(64 148)">
+    <rect width="1072" height="92" rx="20" fill="#fff" filter="url(#na-sh)"/>
+    <rect width="10" height="92" rx="5" fill="#1E5BD6"/>
+    <circle cx="74" cy="46" r="30" fill="#DCE9FF"/>
+    <g transform="translate(74 46)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-10" width="32" height="22" rx="4"/><circle cx="0" cy="1" r="6"/><rect x="-6" y="-14" width="12" height="5" rx="2"/></g>
+    <text x="126" y="44" font-size="16.5" font-weight="800" fill="#0E2A47">La nacelle neutralise les secousses du drone pour stabiliser la caméra.</text>
+    <text x="126" y="70" font-size="14" font-weight="600" fill="#37496A">Résultat : des images nettes et alignées à l'horizontale.</text>
+  </g>
+
+  <!-- 2 vs 3 axes -->
+  <g transform="translate(64 262)">
+    <rect width="524" height="180" rx="20" fill="#fff" filter="url(#na-sh)"/>
+    <text x="32" y="46" font-size="20" font-weight="800" fill="#0E2A47">Nacelle 2 axes</text>
+    <text x="32" y="78" font-size="14" font-weight="600" fill="#37496A">Stabilisation verticale &amp;</text>
+    <text x="32" y="98" font-size="14" font-weight="800" fill="#15409A">horizontale.</text>
+    <g transform="translate(420 90)" fill="none" stroke="#1E5BD6" stroke-width="3"><line x1="-60" y1="0" x2="60" y2="0"/><line x1="0" y1="-46" x2="0" y2="46"/><circle cx="0" cy="0" r="14" fill="#DCE9FF"/></g>
+  </g>
+  <g transform="translate(612 262)">
+    <rect width="524" height="180" rx="20" fill="#fff" filter="url(#na-sh)"/>
+    <text x="32" y="46" font-size="20" font-weight="800" fill="#0E2A47">Nacelle 3 axes</text>
+    <text x="32" y="78" font-size="14" font-weight="600" fill="#37496A">Mouvements encore plus fluides,</text>
+    <text x="32" y="98" font-size="14" font-weight="800" fill="#0597AE">même en rotation du drone.</text>
+    <g transform="translate(420 90)" fill="none" stroke="#06B6D4" stroke-width="3"><line x1="-60" y1="0" x2="60" y2="0"/><line x1="0" y1="-46" x2="0" y2="46"/><ellipse cx="0" cy="0" rx="46" ry="16"/><circle cx="0" cy="0" r="14" fill="#DEF6FA"/></g>
+  </g>
+
+  <!-- precautions -->
+  <text x="64" y="486" font-size="15" font-weight="800" fill="#B5780C" letter-spacing="1">PRÉCAUTIONS DE MANIPULATION</text>
+  <g transform="translate(64 502)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#na-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#F59E0B"/>
+    <text x="36" y="48" font-size="15" font-weight="800" fill="#0E2A47">Moteurs fragiles</text>
+    <text x="36" y="78" font-size="12.5" font-weight="600" fill="#37496A">Petits mais délicats : ne jamais</text>
+    <text x="36" y="98" font-size="12.5" font-weight="800" fill="#B5780C">forcer la caméra en marche.</text>
+  </g>
+  <g transform="translate(427 502)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#na-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#F59E0B"/>
+    <text x="36" y="48" font-size="15" font-weight="800" fill="#0E2A47">Verrou de transport</text>
+    <text x="36" y="78" font-size="12.5" font-weight="600" fill="#37496A">Le retirer avant le vol,</text>
+    <text x="36" y="98" font-size="12.5" font-weight="800" fill="#B5780C">le remettre après.</text>
+  </g>
+  <g transform="translate(790 502)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#na-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#F59E0B"/>
+    <text x="36" y="48" font-size="15" font-weight="800" fill="#0E2A47">Voilure fixe</text>
+    <text x="36" y="78" font-size="12.5" font-weight="600" fill="#37496A">N'a pas toujours de nacelle :</text>
+    <text x="36" y="98" font-size="12.5" font-weight="600" fill="#5B6B82">parfois une caméra fixe.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="646" width="1072" height="48" rx="16" fill="#0E2A47"/>
+  <text x="600" y="676" font-size="15" font-weight="700" fill="#EAF1FF" text-anchor="middle">Chaque axe de la nacelle est motorisé : une manipulation soigneuse prolonge sa durée de vie.</text>
+
+  <text x="64" y="734" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 11 — Fonctionnement du drone</text>
+</svg>

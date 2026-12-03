@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bv-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="bv-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#bv-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Réduire les risques en vol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">MODE BASSE VITESSE &amp; PRATIQUES DE VOL SÛRES</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 12</text>
+
+  <!-- low speed mode -->
+  <g transform="translate(64 144)">
+    <rect width="346" height="262" rx="20" fill="#0E2A47" filter="url(#bv-sh)"/>
+    <text x="32" y="48" font-size="18" font-weight="800" fill="#fff">Mode basse vitesse</text>
+    <text x="32" y="120" font-size="54" font-weight="800" fill="#7FE3F0">3 m/s</text>
+    <text x="32" y="156" font-size="13" font-weight="600" fill="#CFE0FF">Vitesse maximale plafonnée.</text>
+    <g font-size="12.5" font-weight="700" fill="#EAF1FF">
+      <g transform="translate(32 188)"><circle cx="6" cy="-4" r="5" fill="#7FE3F0"/><text x="22" y="0">Plus de contrôle</text></g>
+      <g transform="translate(32 216)"><circle cx="6" cy="-4" r="5" fill="#7FE3F0"/><text x="22" y="0">Manœuvres plus précises</text></g>
+      <g transform="translate(32 244)"><circle cx="6" cy="-4" r="5" fill="#7FE3F0"/><text x="22" y="0">Moins de dégâts si collision</text></g>
+    </g>
+  </g>
+
+  <!-- when to use -->
+  <g transform="translate(427 144)">
+    <rect width="709" height="262" rx="20" fill="#fff" filter="url(#bv-sh)"/>
+    <text x="32" y="48" font-size="17" font-weight="800" fill="#0E2A47">Quand l'activer</text>
+    <g transform="translate(32 80)">
+      <rect width="320" height="64" rx="14" fill="#DFF3E5"/>
+      <text x="24" y="28" font-size="14" font-weight="800" fill="#0F7A37">Zones peuplées</text>
+      <text x="24" y="50" font-size="12.5" font-weight="600" fill="#37496A">Vol au-dessus ou près de groupes</text>
+    </g>
+    <g transform="translate(364 80)">
+      <rect width="313" height="64" rx="14" fill="#DFF3E5"/>
+      <text x="24" y="28" font-size="14" font-weight="800" fill="#0F7A37">Proximité de personnes</text>
+      <text x="24" y="50" font-size="12.5" font-weight="600" fill="#37496A">Interactions inévitables avec le public</text>
+    </g>
+    <g transform="translate(32 160)">
+      <rect width="645" height="76" rx="14" fill="#EAF1FF"/>
+      <text x="24" y="32" font-size="14" font-weight="800" fill="#15409A">Pourquoi c'est crucial</text>
+      <text x="24" y="58" font-size="13" font-weight="600" fill="#37496A">Voler près des gens en limitant l'impact en cas d'incident, tout en gardant la mission.</text>
+    </g>
+  </g>
+
+  <!-- safe practices -->
+  <text x="64" y="450" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">CINQ PRATIQUES DE VOL SÛRES</text>
+  <g transform="translate(64 466)" font-size="13.5" font-weight="700" fill="#0E2A47">
+    <g><rect width="524" height="56" rx="14" fill="#fff" filter="url(#bv-sh)"/><circle cx="34" cy="28" r="14" fill="#DCE9FF"/><text x="34" y="33" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">1</text><text x="62" y="25">Connaître les règlements</text><text x="62" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">distances, certification, urgences</text></g>
+    <g transform="translate(548 0)"><rect width="524" height="56" rx="14" fill="#fff" filter="url(#bv-sh)"/><circle cx="34" cy="28" r="14" fill="#DCE9FF"/><text x="34" y="33" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">2</text><text x="62" y="25">S'entraîner sur simulateur</text><text x="62" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">réflexes face aux imprévus</text></g>
+    <g transform="translate(0 68)"><rect width="524" height="56" rx="14" fill="#fff" filter="url(#bv-sh)"/><circle cx="34" cy="28" r="14" fill="#DCE9FF"/><text x="34" y="33" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">3</text><text x="62" y="25">Utiliser les aides techno</text><text x="62" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">évitement d'obstacles, RTH</text></g>
+    <g transform="translate(548 68)"><rect width="524" height="56" rx="14" fill="#fff" filter="url(#bv-sh)"/><circle cx="34" cy="28" r="14" fill="#DCE9FF"/><text x="34" y="33" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">4</text><text x="62" y="25">Check-list pré-vol</text><text x="62" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">drone, météo, paramètres</text></g>
+    <g transform="translate(0 136)"><rect width="1072" height="56" rx="14" fill="#fff" filter="url(#bv-sh)"/><circle cx="34" cy="28" r="14" fill="#DCE9FF"/><text x="34" y="33" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">5</text><text x="62" y="25">Gérer les situations d'urgence</text><text x="62" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">procédures standardisées, réaction calme face aux défaillances</text></g>
+  </g>
+
+  <text x="64" y="730" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 12 — Risques au sol (A2)</text>
+</svg>

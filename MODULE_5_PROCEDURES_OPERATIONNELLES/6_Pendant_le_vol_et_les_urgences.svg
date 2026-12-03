@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ur-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ur-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ur-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Pendant le vol &amp; les urgences</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">RÈGLES EN VOL · RÉPONSES AUX SITUATIONS CRITIQUES</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 5</text>
+
+  <!-- LEFT : règles en vol -->
+  <g transform="translate(64 144)">
+    <rect width="380" height="470" rx="20" fill="#fff" filter="url(#ur-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H360 A20 20 0 0 1 380 20 V70 H0 Z" fill="#1E5BD6"/>
+    <text x="32" y="44" font-size="20" font-weight="800" fill="#fff">Règles en vol</text>
+
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(32 112)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Drone à vue en permanence</text></g>
+      <g transform="translate(32 156)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Max 120 m au-dessus du sol</text></g>
+      <g transform="translate(32 200)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Antennes radio vers le drone</text></g>
+      <g transform="translate(32 244)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Éviter personnes &amp; animaux</text></g>
+      <g transform="translate(32 288)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Éviter lignes &amp; bâtiments</text></g>
+      <g transform="translate(32 332)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Ne pas gêner les secours</text></g>
+    </g>
+    <rect x="32" y="372" width="316" height="74" rx="12" fill="#FDE7EC"/>
+    <text x="52" y="400" font-size="13.5" font-weight="800" fill="#B0294A">Aéronef habité en approche ?</text>
+    <text x="52" y="424" font-size="13" font-weight="600" fill="#37496A">Hélico ou avion bas →</text>
+    <text x="52" y="442" font-size="13" font-weight="800" fill="#0E2A47">atterrir immédiatement.</text>
+  </g>
+
+  <!-- RIGHT : urgences -->
+  <g transform="translate(476 144)">
+    <rect width="660" height="470" rx="20" fill="#fff" filter="url(#ur-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H640 A20 20 0 0 1 660 20 V70 H0 Z" fill="#E11D48"/>
+    <text x="32" y="44" font-size="20" font-weight="800" fill="#fff">Gérer les urgences</text>
+
+    <!-- 6 mini cards 3x2 -->
+    <g transform="translate(32 90)">
+      <!-- perte liaison -->
+      <rect x="0" y="0" width="190" height="110" rx="14" fill="#FBF1F3"/>
+      <text x="14" y="28" font-size="14.5" font-weight="800" fill="#0E2A47">Perte de liaison</text>
+      <text x="14" y="52" font-size="12" font-weight="600" fill="#5B6B82">RTH avec altitude de</text>
+      <text x="14" y="70" font-size="12" font-weight="600" fill="#5B6B82">retour définie à l'avance.</text>
+      <text x="14" y="94" font-size="11" font-weight="700" fill="#B0294A">sur l'eau : suivre à la main</text>
+      <!-- interférence boussole -->
+      <rect x="206" y="0" width="190" height="110" rx="14" fill="#FBF1F3"/>
+      <text x="220" y="28" font-size="14.5" font-weight="800" fill="#0E2A47">Boussole perturbée</text>
+      <text x="220" y="52" font-size="12" font-weight="600" fill="#5B6B82">Métal, antennes, fils.</text>
+      <text x="220" y="74" font-size="12" font-weight="800" fill="#15409A">→ monter en altitude</text>
+      <text x="220" y="94" font-size="11.5" font-weight="600" fill="#5B6B82">dans les limites permises.</text>
+      <!-- panne moteur -->
+      <rect x="412" y="0" width="190" height="110" rx="14" fill="#FBF1F3"/>
+      <text x="426" y="28" font-size="14.5" font-weight="800" fill="#0E2A47">Panne moteur</text>
+      <text x="426" y="52" font-size="12" font-weight="600" fill="#5B6B82">Selon le nombre de</text>
+      <text x="426" y="70" font-size="12" font-weight="600" fill="#5B6B82">moteurs : 6+ tient mieux.</text>
+      <text x="426" y="94" font-size="11.5" font-weight="700" fill="#0E2A47">connaître son drone</text>
+
+      <!-- givrage -->
+      <rect x="0" y="124" width="190" height="110" rx="14" fill="#FBF1F3"/>
+      <text x="14" y="152" font-size="14.5" font-weight="800" fill="#0E2A47">Givrage hélices</text>
+      <text x="14" y="176" font-size="12" font-weight="600" fill="#5B6B82">Atterrissage auto possible.</text>
+      <text x="14" y="198" font-size="12" font-weight="800" fill="#15409A">guider la trajectoire</text>
+      <text x="14" y="216" font-size="11.5" font-weight="600" fill="#5B6B82">pour éviter les obstacles.</text>
+      <!-- oiseaux -->
+      <rect x="206" y="124" width="190" height="110" rx="14" fill="#FBF1F3"/>
+      <text x="220" y="152" font-size="14.5" font-weight="800" fill="#0E2A47">Oiseaux</text>
+      <text x="220" y="176" font-size="12" font-weight="600" fill="#5B6B82">Curieux ou agressifs ;</text>
+      <text x="220" y="194" font-size="12" font-weight="600" fill="#5B6B82">volent bas sur l'eau.</text>
+      <text x="220" y="216" font-size="11.5" font-weight="800" fill="#B0294A">→ atterrir &amp; interrompre</text>
+      <!-- météo / intrusion -->
+      <rect x="412" y="124" width="190" height="110" rx="14" fill="#FBF1F3"/>
+      <text x="426" y="152" font-size="14.5" font-weight="800" fill="#0E2A47">Tiers / météo</text>
+      <text x="426" y="176" font-size="12" font-weight="600" fill="#5B6B82">Personnes ou animaux</text>
+      <text x="426" y="194" font-size="12" font-weight="600" fill="#5B6B82">approchent → s'éloigner.</text>
+      <text x="426" y="216" font-size="11.5" font-weight="800" fill="#B0294A">sinon : interrompre le vol</text>
+    </g>
+
+    <rect x="32" y="350" width="596" height="44" rx="12" fill="#0E2A47"/>
+    <text x="52" y="378" font-size="13.5" font-weight="700" fill="#7FE3F0">Se préparer mentalement : une urgence survient toujours sans prévenir.</text>
+    <text x="32" y="430" font-size="12.5" font-weight="600" fill="#5B6B82">Causes : perte de contrôle · météo soudaine · interférences · aéronef non identifié · défaillance.</text>
+  </g>
+
+  <text x="64" y="666" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 5 — Procédures opérationnelles</text>
+</svg>

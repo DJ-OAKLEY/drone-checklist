@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="s11-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="s11-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#s11-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Synthèse — à retenir</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">FONCTIONNEMENT DU DRONE · L'ESSENTIEL</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 11</text>
+
+  <!-- 1 cerveau -->
+  <g transform="translate(64 146)">
+    <rect width="346" height="252" rx="20" fill="#fff" filter="url(#s11-sh)"/>
+    <rect width="10" height="252" rx="5" fill="#1E5BD6"/>
+    <circle cx="62" cy="62" r="30" fill="#DCE9FF"/>
+    <g transform="translate(62 62)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-12" width="32" height="24" rx="4"/><line x1="-6" y1="-12" x2="-6" y2="-18"/><line x1="6" y1="-12" x2="6" y2="-18"/></g>
+    <text x="296" y="56" font-size="44" font-weight="800" fill="#EAF1FF" text-anchor="end">1</text>
+    <text x="32" y="140" font-size="18" font-weight="800" fill="#0E2A47">Le cerveau</text>
+    <text x="32" y="176" font-size="14" font-weight="600" fill="#5B6B82">Gestion de vol + IMU, GNSS et</text>
+    <text x="32" y="198" font-size="14" font-weight="600" fill="#5B6B82">baromètre (altitude fiable).</text>
+  </g>
+
+  <!-- 2 moteurs -->
+  <g transform="translate(432 146)">
+    <rect width="336" height="252" rx="20" fill="#fff" filter="url(#s11-sh)"/>
+    <rect width="10" height="252" rx="5" fill="#06B6D4"/>
+    <circle cx="62" cy="62" r="30" fill="#DEF6FA"/>
+    <g transform="translate(62 62)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 -16 L-8 2 H2 L-2 16 L8 -2 H0 z" fill="#0597AE" stroke="none"/></g>
+    <text x="296" y="56" font-size="44" font-weight="800" fill="#E2F6F9" text-anchor="end">2</text>
+    <text x="32" y="140" font-size="18" font-weight="800" fill="#0E2A47">Les moteurs</text>
+    <text x="32" y="176" font-size="14" font-weight="600" fill="#5B6B82">L'ESC régule la vitesse ;</text>
+    <text x="32" y="198" font-size="14" font-weight="600" fill="#5B6B82">la portance contrebalance le poids.</text>
+  </g>
+
+  <!-- 3 familles -->
+  <g transform="translate(800 146)">
+    <rect width="336" height="252" rx="20" fill="#fff" filter="url(#s11-sh)"/>
+    <rect width="10" height="252" rx="5" fill="#16A34A"/>
+    <circle cx="62" cy="62" r="30" fill="#DFF3E5"/>
+    <g transform="translate(62 62)" fill="none" stroke="#13863B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="-18" y1="-18" x2="18" y2="18"/><line x1="18" y1="-18" x2="-18" y2="18"/><circle cx="0" cy="0" r="7" fill="#DFF3E5"/></g>
+    <text x="296" y="56" font-size="44" font-weight="800" fill="#E1F4E8" text-anchor="end">3</text>
+    <text x="32" y="140" font-size="18" font-weight="800" fill="#0E2A47">Les familles</text>
+    <text x="32" y="176" font-size="14" font-weight="600" fill="#5B6B82">Multirotor, hélicoptère, voilure</text>
+    <text x="32" y="198" font-size="14" font-weight="600" fill="#5B6B82">fixe et hybride (VTOL).</text>
+  </g>
+
+  <!-- 4 nacelle -->
+  <g transform="translate(64 422)">
+    <rect width="346" height="252" rx="20" fill="#fff" filter="url(#s11-sh)"/>
+    <rect width="10" height="252" rx="5" fill="#6549D0"/>
+    <circle cx="62" cy="62" r="30" fill="#EAE5FA"/>
+    <g transform="translate(62 62)" fill="none" stroke="#553BB8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-10" width="32" height="22" rx="4"/><circle cx="0" cy="1" r="6"/></g>
+    <text x="296" y="56" font-size="44" font-weight="800" fill="#ECE7FA" text-anchor="end">4</text>
+    <text x="32" y="140" font-size="18" font-weight="800" fill="#0E2A47">La nacelle</text>
+    <text x="32" y="176" font-size="14" font-weight="600" fill="#5B6B82">2 ou 3 axes pour stabiliser.</text>
+    <text x="32" y="198" font-size="14" font-weight="800" fill="#4A35A0">Retirer le verrou avant le vol.</text>
+  </g>
+
+  <!-- 5 charge/CG -->
+  <g transform="translate(432 422)">
+    <rect width="336" height="252" rx="20" fill="#fff" filter="url(#s11-sh)"/>
+    <rect width="10" height="252" rx="5" fill="#E11D48"/>
+    <circle cx="62" cy="62" r="30" fill="#FDE7EC"/>
+    <g transform="translate(62 62)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="0" y1="-16" x2="0" y2="12"/><line x1="-20" y1="-10" x2="20" y2="-10"/><path d="M-20 -10 l-7 14 h14 z"/><path d="M20 -10 l-7 14 h14 z"/></g>
+    <text x="296" y="56" font-size="44" font-weight="800" fill="#FCE7EC" text-anchor="end">5</text>
+    <text x="32" y="140" font-size="18" font-weight="800" fill="#0E2A47">Charge &amp; CG</text>
+    <text x="32" y="176" font-size="14" font-weight="600" fill="#5B6B82">Ne pas dépasser le poids max ;</text>
+    <text x="32" y="198" font-size="14" font-weight="800" fill="#B0294A">charge près du centre de gravité.</text>
+  </g>
+
+  <!-- 6 batteries -->
+  <g transform="translate(800 422)">
+    <rect width="336" height="252" rx="20" fill="#fff" filter="url(#s11-sh)"/>
+    <rect width="10" height="252" rx="5" fill="#F59E0B"/>
+    <circle cx="62" cy="62" r="30" fill="#FEF3DA"/>
+    <g transform="translate(62 62)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-15" y="-11" width="26" height="22" rx="3"/><line x1="11" y1="-4" x2="15" y2="-4"/><line x1="11" y1="4" x2="15" y2="4"/></g>
+    <text x="296" y="56" font-size="44" font-weight="800" fill="#FCEFD3" text-anchor="end">6</text>
+    <text x="32" y="140" font-size="18" font-weight="800" fill="#0E2A47">Les batteries</text>
+    <text x="32" y="176" font-size="14" font-weight="600" fill="#5B6B82">Li-Po surtout ; ni surcharge,</text>
+    <text x="32" y="198" font-size="14" font-weight="800" fill="#B5780C">ni décharge complète.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="700" width="1072" height="62" rx="16" fill="#0E2A47"/>
+  <text x="600" y="737" font-size="16" font-weight="700" fill="#EAF1FF" text-anchor="middle">Comprendre son drone — du cerveau aux batteries — c'est voler en sécurité et avec efficacité.</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="mt-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="mt-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#mt-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Décoder METAR, SPECI &amp; TAF</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">LES BULLETINS MÉTÉO AÉRONAUTIQUES</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- 3 types -->
+  <g transform="translate(64 140)">
+    <rect width="346" height="86" rx="18" fill="#fff" filter="url(#mt-sh)"/>
+    <rect width="10" height="86" rx="5" fill="#1E5BD6"/>
+    <text x="32" y="38" font-size="17" font-weight="800" fill="#0E2A47">METAR</text>
+    <text x="32" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Observation de routine (réel, à l'instant T)</text>
+  </g>
+  <g transform="translate(427 140)">
+    <rect width="346" height="86" rx="18" fill="#fff" filter="url(#mt-sh)"/>
+    <rect width="10" height="86" rx="5" fill="#E11D48"/>
+    <text x="32" y="38" font-size="17" font-weight="800" fill="#0E2A47">SPECI</text>
+    <text x="32" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Observation spéciale (changement soudain)</text>
+  </g>
+  <g transform="translate(790 140)">
+    <rect width="346" height="86" rx="18" fill="#fff" filter="url(#mt-sh)"/>
+    <rect width="10" height="86" rx="5" fill="#16A34A"/>
+    <text x="32" y="38" font-size="17" font-weight="800" fill="#0E2A47">TAF</text>
+    <text x="32" y="64" font-size="12.5" font-weight="600" fill="#5B6B82">Prévision d'aérodrome (24–30 h)</text>
+  </g>
+
+  <!-- decoded METAR -->
+  <g transform="translate(64 246)">
+    <rect width="1072" height="186" rx="20" fill="#fff" filter="url(#mt-sh)"/>
+    <text x="32" y="40" font-size="15" font-weight="800" fill="#1E5BD6">EXEMPLE METAR — DÉCODÉ</text>
+    <rect x="32" y="54" width="1008" height="34" rx="8" fill="#0E2A47"/>
+    <text x="48" y="77" font-size="15" font-weight="700" fill="#7FE3F0" font-family="monospace">METAR LFPG 091230Z 24015KT 9999 SCT020 BKN035 10/04 Q1022 NOSIG</text>
+    <g font-size="12.5" font-weight="600" fill="#37496A">
+      <g transform="translate(32 116)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">LFPG</tspan> · aéroport (Paris-CDG)</text></g>
+      <g transform="translate(300 116)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">091230Z</tspan> · le 9 à 12h30 UTC</text></g>
+      <g transform="translate(600 116)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">24015KT</tspan> · vent 240° / 15 kt</text></g>
+      <g transform="translate(870 116)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">9999</tspan> · visi &gt; 10 km</text></g>
+      <g transform="translate(32 148)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">SCT020 BKN035</tspan> · nuages 2000 / 3500 ft</text></g>
+      <g transform="translate(400 148)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">10/04</tspan> · T° 10°C / rosée 4°C</text></g>
+      <g transform="translate(700 148)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">Q1022</tspan> · 1022 hPa</text></g>
+      <g transform="translate(900 148)"><text x="0" y="0"><tspan font-weight="800" fill="#15409A">NOSIG</tspan> · stable</text></g>
+    </g>
+  </g>
+
+  <!-- octas + tendances -->
+  <g transform="translate(64 452)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#mt-sh)"/>
+    <text x="32" y="40" font-size="15" font-weight="800" fill="#0E2A47">Nébulosité (octas)</text>
+    <g font-size="13" font-weight="700" fill="#0E2A47">
+      <g transform="translate(32 70)"><rect width="50" height="22" rx="6" fill="#DCE9FF"/><text x="25" y="16" text-anchor="middle" fill="#15409A">FEW</text><text x="64" y="16">1–2 octas (peu)</text></g>
+      <g transform="translate(280 70)"><rect width="44" height="22" rx="6" fill="#DCE9FF"/><text x="22" y="16" text-anchor="middle" fill="#15409A">SCT</text><text x="56" y="16">3–4 (épars)</text></g>
+      <g transform="translate(32 104)"><rect width="50" height="22" rx="6" fill="#DCE9FF"/><text x="25" y="16" text-anchor="middle" fill="#15409A">BKN</text><text x="64" y="16">5–7 (fragmenté)</text></g>
+      <g transform="translate(280 104)"><rect width="44" height="22" rx="6" fill="#DCE9FF"/><text x="22" y="16" text-anchor="middle" fill="#15409A">OVC</text><text x="56" y="16">8 (couvert)</text></g>
+    </g>
+  </g>
+  <g transform="translate(612 452)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#mt-sh)"/>
+    <text x="32" y="40" font-size="15" font-weight="800" fill="#0E2A47">Groupes de tendance (TAF)</text>
+    <g font-size="13" font-weight="700" fill="#37496A">
+      <g transform="translate(32 70)"><text x="0" y="0"><tspan font-weight="800" fill="#0F7A37">FM</tspan> · changement dès une heure</text></g>
+      <g transform="translate(280 70)"><text x="0" y="0"><tspan font-weight="800" fill="#0F7A37">BECMG</tspan> · évolution</text></g>
+      <g transform="translate(32 104)"><text x="0" y="0"><tspan font-weight="800" fill="#0F7A37">TEMPO</tspan> · changement temporaire</text></g>
+      <g transform="translate(280 104)"><text x="0" y="0"><tspan font-weight="800" fill="#0F7A37">PROB30</tspan> · proba 30 %</text></g>
+    </g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="620" width="1072" height="56" rx="16" fill="#0E2A47"/>
+  <text x="600" y="647" font-size="15" font-weight="700" fill="#EAF1FF" text-anchor="middle">Abréviations clés : RA pluie · TS orage · FG brouillard · FZ gelant · SH averse · G rafale</text>
+  <text x="600" y="667" font-size="12.5" font-weight="600" fill="#9FC0FF" text-anchor="middle">Toutes les heures sont en UTC. Le SPECI alerte d'un changement non prévu par le dernier METAR.</text>
+
+  <text x="64" y="722" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="al-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="al-sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#al-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Alcool &amp; substances</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#E11D48" letter-spacing="1.2">TOLÉRANCE ZÉRO AVANT ET PENDANT LE VOL</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 4</text>
+
+  <!-- warning -->
+  <rect x="64" y="130" width="1072" height="80" rx="16" fill="#FDE7EC"/>
+  <rect x="64" y="130" width="12" height="80" rx="6" fill="#E11D48"/>
+  <g transform="translate(118 170)" fill="none" stroke="#E11D48" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -20 L20 16 H-20 z"/><line x1="0" y1="-7" x2="0" y2="5"/><circle cx="0" cy="11" r="1.8" fill="#E11D48" stroke="none"/></g>
+  <text x="156" y="166" font-size="17" font-weight="800" fill="#0E2A47">Interdits avant et pendant le vol</text>
+  <text x="156" y="192" font-size="14.5" font-weight="600" fill="#37496A">Piloter sous influence peut entraîner la <tspan font-weight="800" fill="#B0294A">révocation du certificat de compétence.</tspan></text>
+
+  <!-- effects -->
+  <text x="64" y="250" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">EFFETS DE L'ALCOOL SUR LE PILOTAGE</text>
+
+  <g transform="translate(64 266)">
+    <rect width="196" height="178" rx="18" fill="#fff" filter="url(#al-sh)"/>
+    <circle cx="98" cy="54" r="26" fill="#FDE7EC"/>
+    <g transform="translate(98 54)" stroke="#E11D48" stroke-width="3" fill="none" stroke-linecap="round"><line x1="-18" y1="0" x2="18" y2="0"/><line x1="-18" y1="-6" x2="-18" y2="6"/><line x1="18" y1="-6" x2="18" y2="6"/><line x1="-9" y1="-3" x2="-9" y2="3"/><line x1="0" y1="-4" x2="0" y2="4"/><line x1="9" y1="-3" x2="9" y2="3"/></g>
+    <text x="98" y="108" font-size="15.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Distances</text>
+    <text x="98" y="134" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">mal évaluées</text>
+  </g>
+  <g transform="translate(283 266)">
+    <rect width="196" height="178" rx="18" fill="#fff" filter="url(#al-sh)"/>
+    <circle cx="98" cy="54" r="26" fill="#FDE7EC"/>
+    <g transform="translate(98 54)" stroke="#E11D48" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-16 0 Q0 -12 16 0 Q0 12 -16 0 z"/><circle cx="0" cy="0" r="5" fill="#E11D48"/></g>
+    <text x="98" y="108" font-size="15.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Vision</text>
+    <text x="98" y="134" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">tunnel · double · nuit ↓</text>
+  </g>
+  <g transform="translate(502 266)">
+    <rect width="196" height="178" rx="18" fill="#fff" filter="url(#al-sh)"/>
+    <circle cx="98" cy="54" r="26" fill="#FDE7EC"/>
+    <g transform="translate(98 54)" fill="#E11D48"><path d="M2 -18 L-9 4 L-1 4 L-3 18 L10 -4 L1 -4 z"/></g>
+    <text x="98" y="108" font-size="15.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Réflexes</text>
+    <text x="98" y="134" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">ralentis</text>
+  </g>
+  <g transform="translate(721 266)">
+    <rect width="196" height="178" rx="18" fill="#fff" filter="url(#al-sh)"/>
+    <circle cx="98" cy="54" r="26" fill="#FDE7EC"/>
+    <g transform="translate(98 54)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 16 V4 a4 4 0 0 1 4 -4 h2 V-14 a3 3 0 0 1 6 0 V0 h2 a4 4 0 0 1 4 4 V16"/></g>
+    <text x="98" y="108" font-size="15.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Coordination</text>
+    <text x="98" y="134" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">imprécise</text>
+  </g>
+  <g transform="translate(940 266)">
+    <rect width="196" height="178" rx="18" fill="#fff" filter="url(#al-sh)"/>
+    <circle cx="98" cy="54" r="26" fill="#FDE7EC"/>
+    <g transform="translate(98 54)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3 A15 15 0 1 1 -7 -12 A12 12 0 0 0 9 3 z"/></g>
+    <text x="98" y="108" font-size="15.5" font-weight="800" fill="#0E2A47" text-anchor="middle">Fatigue</text>
+    <text x="98" y="134" font-size="12.5" font-weight="600" fill="#5B6B82" text-anchor="middle">détectée trop tard</text>
+  </g>
+
+  <!-- TAS panel -->
+  <g transform="translate(64 472)">
+    <rect width="524" height="190" rx="20" fill="#fff" filter="url(#al-sh)"/>
+    <rect width="10" height="190" rx="5" fill="#1E5BD6"/>
+    <text x="36" y="50" font-size="20" font-weight="800" fill="#0E2A47">La mesure « un pour mille »</text>
+    <text x="36" y="82" font-size="14" font-weight="600" fill="#37496A">Le taux d'alcool dans le sang (TAS) s'exprime</text>
+    <text x="36" y="102" font-size="14" font-weight="600" fill="#37496A">en pour mille : <tspan font-weight="800" fill="#15409A">1 goutte d'alcool pour 1000 de sang.</tspan></text>
+    <text x="36" y="134" font-size="13.5" font-weight="600" fill="#5B6B82">Varie selon : poids · âge · santé · sexe · repas.</text>
+    <text x="36" y="162" font-size="13.5" font-weight="700" fill="#37496A">Mesuré par test respiratoire (appareils perso peu fiables).</text>
+  </g>
+
+  <!-- no shortcut panel -->
+  <g transform="translate(612 472)">
+    <rect width="524" height="190" rx="20" fill="#0E2A47" filter="url(#al-sh)"/>
+    <text x="32" y="50" font-size="20" font-weight="800" fill="#fff">Aucun raccourci</text>
+    <text x="32" y="84" font-size="14.5" font-weight="600" fill="#CFE0FF">Rien n'accélère l'élimination de l'alcool :</text>
+    <g font-size="14" font-weight="800" fill="#fff" text-anchor="middle">
+      <rect x="32" y="98" width="120" height="34" rx="17" fill="#16314F"/><text x="92" y="120">ni sommeil</text>
+      <rect x="162" y="98" width="100" height="34" rx="17" fill="#16314F"/><text x="212" y="120">ni café</text>
+      <rect x="272" y="98" width="110" height="34" rx="17" fill="#16314F"/><text x="327" y="120">ni sport</text>
+    </g>
+    <text x="32" y="162" font-size="13.5" font-weight="700" fill="#FBBF24">Beaucoup bu ? Ne volez pas le lendemain.</text>
+  </g>
+
+  <text x="64" y="712" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 4 — Limites des performances humaines</text>
+</svg>

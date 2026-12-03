@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="av-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="av-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#av-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Avant le vol : les vérifications</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">EXAMINER LA MISSION · VÉRIFIER LE SYSTÈME</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 5</text>
+
+  <!-- LEFT : mission -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="470" rx="20" fill="#fff" filter="url(#av-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#1E5BD6"/>
+    <g transform="translate(40 35)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-15" width="26" height="30" rx="3"/><line x1="-7" y1="-7" x2="7" y2="-7"/><line x1="-7" y1="0" x2="7" y2="0"/><line x1="-7" y1="7" x2="2" y2="7"/></g>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">Examiner la mission</text>
+
+    <g font-size="15" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 116)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Revoir l'itinéraire avec l'équipe</text></g>
+      <g transform="translate(40 168)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Zone de départ dégagée &amp; signalée</text></g>
+      <g transform="translate(40 220)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Gilet de sécurité · panneau d'info</text></g>
+      <g transform="translate(40 272)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Clarifier les rôles de chacun</text></g>
+      <g transform="translate(40 324)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Participants reposés &amp; sobres</text></g>
+    </g>
+    <rect x="40" y="372" width="432" height="74" rx="12" fill="#EAF1FF"/>
+    <text x="60" y="400" font-size="13.5" font-weight="800" fill="#15409A">Le rôle d'observateur</text>
+    <text x="60" y="424" font-size="13" font-weight="600" fill="#37496A">Surveille les environs, détecte les dangers,</text>
+    <text x="60" y="442" font-size="13" font-weight="600" fill="#37496A">veille à ce que la zone reste dégagée.</text>
+  </g>
+
+  <!-- RIGHT : système -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="470" rx="20" fill="#fff" filter="url(#av-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V70 H0 Z" fill="#06B6D4"/>
+    <g transform="translate(40 35)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="6"/><path d="M0 -15 v5 M0 10 v5 M-15 0 h5 M10 0 h5 M-10 -10 l3 3 M7 7 l3 3 M10 -10 l-3 3 M-7 7 l-3 3"/></g>
+    <text x="74" y="44" font-size="21" font-weight="800" fill="#fff">Vérifier le système</text>
+
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 112)"><circle cx="9" cy="-5" r="12" fill="#E2F6F9"/><path d="M4 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="34" y="0">Batteries pleines (radio + drone)</text></g>
+      <g transform="translate(40 156)"><circle cx="9" cy="-5" r="12" fill="#E2F6F9"/><path d="M4 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="34" y="0">Pas d'interférences de fréquence</text></g>
+      <g transform="translate(40 200)"><circle cx="9" cy="-5" r="12" fill="#E2F6F9"/><path d="M4 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="34" y="0">Carte SD &amp; caméra opérationnelles</text></g>
+      <g transform="translate(40 244)"><circle cx="9" cy="-5" r="12" fill="#E2F6F9"/><path d="M4 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="34" y="0">Calibrer la boussole si besoin</text></g>
+      <g transform="translate(40 288)"><circle cx="9" cy="-5" r="12" fill="#E2F6F9"/><path d="M4 -5 l3 4 l6 -7" stroke="#0597AE" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="34" y="0">Commandes en position neutre</text></g>
+    </g>
+
+    <rect x="40" y="320" width="432" height="126" rx="12" fill="#0E2A47"/>
+    <text x="60" y="348" font-size="13" font-weight="800" fill="#7FE3F0">ORDRE D'ALLUMAGE — À RESPECTER</text>
+    <g font-size="14" font-weight="800" fill="#fff">
+      <g transform="translate(60 372)"><rect x="0" y="-16" width="26" height="24" rx="7" fill="#1E5BD6"/><text x="13" y="2" text-anchor="middle">1</text><text x="40" y="2" font-weight="700">Radiocommande d'abord</text></g>
+      <g transform="translate(60 410)"><rect x="0" y="-16" width="26" height="24" rx="7" fill="#06B6D4"/><text x="13" y="2" text-anchor="middle">2</text><text x="40" y="2" font-weight="700">Drone ensuite</text></g>
+    </g>
+    <text x="100" y="432" font-size="12" font-weight="600" fill="#9FC0FF">évite un RTH (retour) involontaire</text>
+  </g>
+
+  <text x="64" y="666" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 5 — Procédures opérationnelles</text>
+</svg>

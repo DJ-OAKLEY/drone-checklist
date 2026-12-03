@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ca-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ca-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ca-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Cartes météo &amp; synthèse</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">LIRE LE CIEL POUR DÉCIDER · L'ESSENTIEL</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- 4 cartes -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">QUATRE CARTES COMPLÉMENTAIRES</text>
+  <g transform="translate(64 162)">
+    <rect width="256" height="104" rx="18" fill="#fff" filter="url(#ca-sh)"/>
+    <circle cx="44" cy="40" r="22" fill="#DCE9FF"/>
+    <g transform="translate(44 40)" fill="none" stroke="#1E5BD6" stroke-width="2.6"><circle cx="0" cy="0" r="13"/><circle cx="0" cy="0" r="6"/><line x1="0" y1="0" x2="11" y2="-7"/></g>
+    <text x="78" y="36" font-size="15" font-weight="800" fill="#0E2A47">Radar</text>
+    <text x="20" y="78" font-size="11.5" font-weight="600" fill="#5B6B82">Précipitations en</text>
+    <text x="20" y="94" font-size="11.5" font-weight="600" fill="#5B6B82">temps réel (dBZ)</text>
+  </g>
+  <g transform="translate(336 162)">
+    <rect width="256" height="104" rx="18" fill="#fff" filter="url(#ca-sh)"/>
+    <circle cx="44" cy="40" r="22" fill="#FEF3DA"/>
+    <g transform="translate(44 40)" fill="none" stroke="#D98908" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 -12 L-6 2 H2 L-2 12 L8 -2 H0 z" fill="#FBBF24" stroke="none"/></g>
+    <text x="78" y="36" font-size="15" font-weight="800" fill="#0E2A47">Éclairs</text>
+    <text x="20" y="78" font-size="11.5" font-weight="600" fill="#5B6B82">Localise l'activité</text>
+    <text x="20" y="94" font-size="11.5" font-weight="600" fill="#5B6B82">orageuse</text>
+  </g>
+  <g transform="translate(608 162)">
+    <rect width="256" height="104" rx="18" fill="#fff" filter="url(#ca-sh)"/>
+    <circle cx="44" cy="40" r="22" fill="#DEF6FA"/>
+    <g transform="translate(44 40)" fill="none" stroke="#0597AE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="9"/><ellipse cx="0" cy="0" rx="9" ry="4"/><line x1="-9" y1="0" x2="9" y2="0"/></g>
+    <text x="78" y="36" font-size="15" font-weight="800" fill="#0E2A47">Satellite</text>
+    <text x="20" y="78" font-size="11.5" font-weight="600" fill="#5B6B82">Vue d'ensemble</text>
+    <text x="20" y="94" font-size="11.5" font-weight="600" fill="#5B6B82">de la nébulosité</text>
+  </g>
+  <g transform="translate(880 162)">
+    <rect width="256" height="104" rx="18" fill="#fff" filter="url(#ca-sh)"/>
+    <circle cx="44" cy="40" r="22" fill="#DFF3E5"/>
+    <g transform="translate(44 40)" fill="none" stroke="#13863B" stroke-width="2.6" stroke-linecap="round"><path d="M-13 -6 q6 -6 13 0 q7 6 13 0"/><path d="M-13 2 q6 -6 13 0 q7 6 13 0"/><path d="M-13 10 q6 -6 13 0 q7 6 13 0"/></g>
+    <text x="78" y="36" font-size="15" font-weight="800" fill="#0E2A47">Surface</text>
+    <text x="20" y="78" font-size="11.5" font-weight="600" fill="#5B6B82">Pressions, isobares</text>
+    <text x="20" y="94" font-size="11.5" font-weight="600" fill="#5B6B82">&amp; fronts</text>
+  </g>
+
+  <!-- fronts + features -->
+  <g transform="translate(64 286)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#ca-sh)"/>
+    <text x="32" y="40" font-size="15" font-weight="800" fill="#0E2A47">Les fronts</text>
+    <g font-size="12.5" font-weight="700" fill="#37496A">
+      <g transform="translate(32 70)"><rect width="14" height="14" rx="3" fill="#1E5BD6"/><text x="24" y="12">Froid · averses brèves &amp; intenses</text></g>
+      <g transform="translate(32 100)"><rect width="14" height="14" rx="3" fill="#E11D48"/><text x="24" y="12">Chaud · pluie douce &amp; durable</text></g>
+      <g transform="translate(32 130)"><rect width="14" height="14" rx="3" fill="#6549D0"/><text x="24" y="12">Occlus · mixte · Stationnaire · stable</text></g>
+    </g>
+  </g>
+  <g transform="translate(612 286)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#ca-sh)"/>
+    <text x="32" y="40" font-size="15" font-weight="800" fill="#0E2A47">Reliefs de pression</text>
+    <g font-size="12.5" font-weight="700" fill="#37496A">
+      <g transform="translate(32 70)"><circle cx="7" cy="-3" r="5" fill="#16A34A"/><text x="24" y="2">Dorsale · haute pression → temps calme</text></g>
+      <g transform="translate(32 100)"><circle cx="7" cy="-3" r="5" fill="#E11D48"/><text x="24" y="2">Thalweg · basse pression → perturbations</text></g>
+      <g transform="translate(32 130)"><circle cx="7" cy="-3" r="5" fill="#F59E0B"/><text x="24" y="2">Marais · faible gradient → peu de vent</text></g>
+    </g>
+  </g>
+
+  <!-- synthèse recap -->
+  <text x="64" y="474" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">MÉTÉO — À RETENIR</text>
+  <g transform="translate(64 490)" font-size="13" font-weight="700" fill="#0E2A47">
+    <g><rect width="346" height="56" rx="14" fill="#EAF1FF"/><text x="20" y="24">Le vent d'abord</text><text x="20" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">rafales &amp; turbulences = danger n°1</text></g>
+    <g transform="translate(363 0)"><rect width="346" height="56" rx="14" fill="#EAF1FF"/><text x="20" y="24">Froid &amp; altitude</text><text x="20" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">portance &amp; batteries affectées</text></g>
+    <g transform="translate(726 0)"><rect width="346" height="56" rx="14" fill="#EAF1FF"/><text x="20" y="24">Visibilité</text><text x="20" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">brouillard &lt; 1 km · brume 1–5 km</text></g>
+    <g transform="translate(0 68)"><rect width="346" height="56" rx="14" fill="#EAF1FF"/><text x="20" y="24">Nuages clés</text><text x="20" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">Cumulonimbus = ne pas voler</text></g>
+    <g transform="translate(363 68)"><rect width="346" height="56" rx="14" fill="#EAF1FF"/><text x="20" y="24">Lire les bulletins</text><text x="20" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">METAR / SPECI / TAF en UTC</text></g>
+    <g transform="translate(726 68)"><rect width="346" height="56" rx="14" fill="#EAF1FF"/><text x="20" y="24">Vérifier sur place</text><text x="20" y="44" font-size="11.5" font-weight="600" fill="#5B6B82">la météo locale peut différer</text></g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="636" width="1072" height="58" rx="16" fill="#0E2A47"/>
+  <text x="600" y="672" font-size="16" font-weight="700" fill="#EAF1FF" text-anchor="middle">Avant chaque vol : consulter la météo, croiser les sources et observer le ciel sur le terrain.</text>
+
+  <text x="64" y="742" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

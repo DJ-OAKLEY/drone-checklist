@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ke-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ke-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ke-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Énergie cinétique &amp; liaison au sol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">DEUX CALCULS TECHNIQUES À MAÎTRISER</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 3</text>
+
+  <!-- LEFT : énergie cinétique -->
+  <g transform="translate(64 150)">
+    <rect width="512" height="476" rx="20" fill="#fff" filter="url(#ke-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V64 H0 Z" fill="#1E5BD6"/>
+    <text x="32" y="40" font-size="21" font-weight="800" fill="#fff">Énergie cinétique</text>
+    <text x="488" y="40" font-size="15" font-weight="700" fill="#CFE0FF" text-anchor="end">au choc</text>
+
+    <rect x="40" y="86" width="432" height="80" rx="14" fill="#EAF1FF"/>
+    <text x="256" y="138" font-size="34" font-weight="800" fill="#15409A" text-anchor="middle">KE = ½ · m · v²</text>
+
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 200)"><rect x="0" y="-16" width="40" height="26" rx="7" fill="#DCE9FF"/><text x="20" y="2" font-weight="800" fill="#1E5BD6" text-anchor="middle">KE</text><text x="56" y="2">énergie — en joules (J)</text></g>
+      <g transform="translate(40 240)"><rect x="0" y="-16" width="40" height="26" rx="7" fill="#DCE9FF"/><text x="20" y="2" font-weight="800" fill="#1E5BD6" text-anchor="middle">m</text><text x="56" y="2">masse — en kilogrammes (kg)</text></g>
+      <g transform="translate(40 280)"><rect x="0" y="-16" width="40" height="26" rx="7" fill="#DCE9FF"/><text x="20" y="2" font-weight="800" fill="#1E5BD6" text-anchor="middle">v</text><text x="56" y="2">vitesse — en mètres/seconde (m/s)</text></g>
+    </g>
+
+    <rect x="40" y="312" width="432" height="62" rx="12" fill="#FEF3DA"/>
+    <text x="60" y="340" font-size="14" font-weight="800" fill="#B5780C">Exception classe C1</text>
+    <text x="60" y="362" font-size="13.5" font-weight="600" fill="#37496A">&gt; 900 g toléré si &lt; 80 J au choc à vitesse max.</text>
+
+    <rect x="40" y="390" width="432" height="58" rx="12" fill="#0E2A47"/>
+    <text x="60" y="416" font-size="13" font-weight="800" fill="#7FE3F0">EXEMPLE</text>
+    <text x="60" y="438" font-size="14.5" font-weight="700" fill="#fff">0,5 kg à 15 m/s → ½ × 0,5 × 15² ≈ 56 J</text>
+  </g>
+
+  <!-- RIGHT : liaison au sol -->
+  <g transform="translate(624 150)">
+    <rect width="512" height="476" rx="20" fill="#fff" filter="url(#ke-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V64 H0 Z" fill="#06B6D4"/>
+    <text x="32" y="40" font-size="21" font-weight="800" fill="#fff">Liaison au sol</text>
+    <text x="488" y="40" font-size="15" font-weight="700" fill="#D6F4F9" text-anchor="end">C2 · C3 · C4</text>
+
+    <!-- diagram -->
+    <rect x="40" y="86" width="432" height="160" rx="14" fill="#EAF8FB"/>
+    <g transform="translate(150 130)">
+      <line x1="-20" y1="-7" x2="20" y2="7" stroke="#15409A" stroke-width="3.4" stroke-linecap="round"/>
+      <line x1="20" y1="-7" x2="-20" y2="7" stroke="#15409A" stroke-width="3.4" stroke-linecap="round"/>
+      <circle cx="-20" cy="-7" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/><circle cx="20" cy="-7" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/>
+      <circle cx="-20" cy="7" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/><circle cx="20" cy="7" r="7" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="2"/>
+      <rect x="-9" y="-6" width="18" height="12" rx="3" fill="#15409A"/>
+    </g>
+    <line x1="150" y1="142" x2="150" y2="214" stroke="#0597AE" stroke-width="3.4" stroke-dasharray="6 5"/>
+    <rect x="128" y="214" width="44" height="14" rx="3" fill="#5E6E86"/>
+    <text x="150" y="242" font-size="11.5" font-weight="700" fill="#5B6B82" text-anchor="middle">ancrage sol</text>
+    <text x="210" y="170" font-size="13" font-weight="800" fill="#0597AE">liaison filaire</text>
+    <text x="210" y="190" font-size="12.5" font-weight="600" fill="#5B6B82">sécurisation / alimentation</text>
+
+    <g font-size="15" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 290)"><circle cx="6" cy="-5" r="5" fill="#06B6D4"/><text x="24" y="0">Résistance &gt; <tspan font-weight="800" fill="#0597AE">10 × le poids</tspan> du drone</text></g>
+      <g transform="translate(40 330)"><circle cx="6" cy="-5" r="5" fill="#06B6D4"/><text x="24" y="0">Longueur de liaison <tspan font-weight="800" fill="#0597AE">≤ 50 m</tspan></text></g>
+    </g>
+
+    <rect x="40" y="362" width="432" height="86" rx="12" fill="#0E2A47"/>
+    <text x="60" y="388" font-size="13" font-weight="800" fill="#7FE3F0">EXEMPLE</text>
+    <text x="60" y="412" font-size="14.5" font-weight="700" fill="#fff">Drone de 10 kg :</text>
+    <text x="60" y="434" font-size="14.5" font-weight="800" fill="#fff">liaison &gt; 100 kg · longueur ≤ 50 m</text>
+  </g>
+
+  <text x="64" y="668" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 3 — Cadre réglementaire de l'aviation</text>
+</svg>

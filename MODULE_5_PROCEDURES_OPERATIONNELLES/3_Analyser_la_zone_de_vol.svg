@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="zo-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="zo-sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#zo-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Analyser la zone de vol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">CONNAÎTRE LE TERRAIN ET CHOISIR SON POINT DE DÉCOLLAGE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 5</text>
+
+  <!-- 6 vigilance cards -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">CE QU'IL FAUT ÉVITER / SURVEILLER</text>
+
+  <g transform="translate(64 162)">
+    <rect width="346" height="128" rx="18" fill="#fff" filter="url(#zo-sh)"/>
+    <circle cx="56" cy="50" r="26" fill="#FDE7EC"/>
+    <g transform="translate(56 50)" fill="#E11D48"><circle cx="-9" cy="-7" r="5"/><path d="M-18 8 a9 9 0 0 1 18 0 z"/><circle cx="9" cy="-4" r="4.5"/><path d="M1 10 a8 8 0 0 1 16 0 z"/></g>
+    <text x="98" y="44" font-size="17" font-weight="800" fill="#0E2A47">Les foules</text>
+    <text x="98" y="70" font-size="13" font-weight="600" fill="#5B6B82">Parcs, loisirs, événements</text>
+    <text x="98" y="90" font-size="13" font-weight="600" fill="#5B6B82">sportifs ou rassemblements.</text>
+  </g>
+  <g transform="translate(427 162)">
+    <rect width="346" height="128" rx="18" fill="#fff" filter="url(#zo-sh)"/>
+    <circle cx="56" cy="50" r="26" fill="#FDE7EC"/>
+    <g transform="translate(56 50)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 16 L-8 -10 L8 -10 L14 16 z"/><line x1="0" y1="-10" x2="0" y2="-20"/><circle cx="0" cy="-22" r="2.4" fill="#E11D48"/></g>
+    <text x="98" y="44" font-size="17" font-weight="800" fill="#0E2A47">Zones réglementées</text>
+    <text x="98" y="70" font-size="13" font-weight="600" fill="#5B6B82">CTR aéroport · zones P / R :</text>
+    <text x="98" y="90" font-size="13" font-weight="800" fill="#B0294A">autorisation préalable.</text>
+  </g>
+  <g transform="translate(790 162)">
+    <rect width="346" height="128" rx="18" fill="#fff" filter="url(#zo-sh)"/>
+    <circle cx="56" cy="50" r="26" fill="#FDE7EC"/>
+    <g transform="translate(56 50)" stroke="#E11D48" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-16 0 Q0 -12 16 0 Q0 12 -16 0 z"/><circle cx="0" cy="0" r="5" fill="#E11D48"/><line x1="-19" y1="-12" x2="19" y2="12"/></g>
+    <text x="98" y="44" font-size="17" font-weight="800" fill="#0E2A47">Perte de visibilité</text>
+    <text x="98" y="70" font-size="13" font-weight="600" fill="#5B6B82">Topographie qui masque le</text>
+    <text x="98" y="90" font-size="13" font-weight="600" fill="#5B6B82">drone ou coupe la liaison.</text>
+  </g>
+  <g transform="translate(64 306)">
+    <rect width="346" height="128" rx="18" fill="#fff" filter="url(#zo-sh)"/>
+    <circle cx="56" cy="50" r="26" fill="#FEF3DA"/>
+    <g transform="translate(56 50)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 10 q8 -20 16 0 q8 20 16 0" /><path d="M-16 0 q8 -20 16 0 q8 20 16 0"/></g>
+    <text x="98" y="44" font-size="17" font-weight="800" fill="#0E2A47">Surfaces réfléchissantes</text>
+    <text x="98" y="70" font-size="13" font-weight="600" fill="#5B6B82">Eau, verre, mosaïque →</text>
+    <text x="98" y="90" font-size="13" font-weight="800" fill="#B5780C">couper les capteurs du dessous.</text>
+  </g>
+  <g transform="translate(427 306)">
+    <rect width="346" height="128" rx="18" fill="#fff" filter="url(#zo-sh)"/>
+    <circle cx="56" cy="50" r="26" fill="#FEF3DA"/>
+    <g transform="translate(56 50)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -8 L-2 -8 M-2 -8 L-2 14 M-8 14 h12"/><path d="M6 -14 l12 4 l-12 4 z" fill="#FCEBCB"/><line x1="6" y1="-14" x2="6" y2="14"/></g>
+    <text x="98" y="44" font-size="17" font-weight="800" fill="#0E2A47">Interférences</text>
+    <text x="98" y="70" font-size="13" font-weight="600" fill="#5B6B82">Mâts, antennes, structures</text>
+    <text x="98" y="90" font-size="13" font-weight="600" fill="#5B6B82">métalliques → la boussole.</text>
+  </g>
+  <g transform="translate(790 306)">
+    <rect width="346" height="128" rx="18" fill="#fff" filter="url(#zo-sh)"/>
+    <circle cx="56" cy="50" r="26" fill="#DCE9FF"/>
+    <g transform="translate(56 50)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-20 -6 L0 -14 L20 -6 L0 2 z"/><path d="M-20 4 L0 -4 L20 4 L0 12 z"/></g>
+    <text x="98" y="44" font-size="17" font-weight="800" fill="#0E2A47">Préparer en amont</text>
+    <text x="98" y="70" font-size="13" font-weight="600" fill="#5B6B82">Cartes, images satellite,</text>
+    <text x="98" y="90" font-size="13" font-weight="600" fill="#5B6B82">NOTAM si zone inconnue.</text>
+  </g>
+
+  <!-- takeoff site -->
+  <g transform="translate(64 458)">
+    <rect width="1072" height="156" rx="20" fill="#fff" filter="url(#zo-sh)"/>
+    <rect width="10" height="156" rx="5" fill="#16A34A"/>
+    <text x="36" y="44" font-size="20" font-weight="800" fill="#0E2A47">Choisir le site de décollage</text>
+    <g font-size="13.5" font-weight="700" fill="#37496A">
+      <g transform="translate(36 80)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Surface plane &amp; dégagée</text></g>
+      <g transform="translate(36 110)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Espace suffisant, pas exigu</text></g>
+      <g transform="translate(36 140)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Loin des arbres, lignes, bâtiments</text></g>
+      <g transform="translate(396 80)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Éviter le gravier</text></g>
+      <g transform="translate(396 110)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Plaque de lancement si besoin</text></g>
+      <g transform="translate(396 140)"><circle cx="5" cy="-4" r="4.5" fill="#16A34A"/><text x="18" y="0">Prévoir une position alternative</text></g>
+    </g>
+    <rect x="760" y="40" width="288" height="96" rx="14" fill="#E7F4EC"/>
+    <text x="780" y="72" font-size="14" font-weight="800" fill="#0F7A37">Distances de sécurité</text>
+    <text x="780" y="98" font-size="12.5" font-weight="600" fill="#37496A">selon votre catégorie de vol —</text>
+    <text x="780" y="118" font-size="12.5" font-weight="600" fill="#37496A">barrières ou panneaux si utile.</text>
+  </g>
+
+  <text x="64" y="666" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 5 — Procédures opérationnelles</text>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ck-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ck-sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" rx="28" fill="url(#ck-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">La checklist pré-vol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">TOUJOURS DANS LE MÊME ORDRE — POUR EN FAIRE UN AUTOMATISME</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">Module 1</text>
+
+  <!-- ===== CARD 1 — AÉRONEF ===== -->
+  <g transform="translate(80 150)">
+    <rect width="200" height="320" rx="18" fill="#fff" filter="url(#ck-sh)"/>
+    <path d="M0 18 A18 18 0 0 1 18 0 H182 A18 18 0 0 1 200 18 V64 H0 Z" fill="#1E5BD6"/>
+    <circle cx="40" cy="34" r="22" fill="#ffffff" opacity="0.18"/>
+    <g transform="translate(40 34)" stroke="#fff" stroke-width="3" stroke-linecap="round">
+      <line x1="-13" y1="-8" x2="13" y2="8"/><line x1="13" y1="-8" x2="-13" y2="8"/>
+      <circle cx="-13" cy="-8" r="5" fill="#fff" stroke="none"/><circle cx="13" cy="-8" r="5" fill="#fff" stroke="none"/>
+      <circle cx="-13" cy="8" r="5" fill="#fff" stroke="none"/><circle cx="13" cy="8" r="5" fill="#fff" stroke="none"/>
+    </g>
+    <text x="74" y="42" font-size="19" font-weight="800" fill="#fff">Aéronef</text>
+    <g font-size="13" font-weight="600" fill="#37496A">
+      <g transform="translate(22 96)"><rect width="18" height="18" rx="5" fill="#E6EEFC"/><path d="M4 9 l4 4 l7 -8" stroke="#1E5BD6" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Hélices &amp; bras</text></g>
+      <g transform="translate(22 134)"><rect width="18" height="18" rx="5" fill="#E6EEFC"/><path d="M4 9 l4 4 l7 -8" stroke="#1E5BD6" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">État de la coque</text></g>
+      <g transform="translate(22 172)"><rect width="18" height="18" rx="5" fill="#E6EEFC"/><path d="M4 9 l4 4 l7 -8" stroke="#1E5BD6" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Capteurs propres</text></g>
+      <g transform="translate(22 210)"><rect width="18" height="18" rx="5" fill="#E6EEFC"/><path d="M4 9 l4 4 l7 -8" stroke="#1E5BD6" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Batteries chargées</text></g>
+      <g transform="translate(22 248)"><rect width="18" height="18" rx="5" fill="#E6EEFC"/><path d="M4 9 l4 4 l7 -8" stroke="#1E5BD6" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Firmware à jour</text></g>
+    </g>
+  </g>
+
+  <!-- ===== CARD 2 — PILOTE ===== -->
+  <g transform="translate(294 150)">
+    <rect width="200" height="320" rx="18" fill="#fff" filter="url(#ck-sh)"/>
+    <path d="M0 18 A18 18 0 0 1 18 0 H182 A18 18 0 0 1 200 18 V64 H0 Z" fill="#06B6D4"/>
+    <circle cx="40" cy="34" r="22" fill="#ffffff" opacity="0.18"/>
+    <g transform="translate(40 36)" fill="#fff"><circle cx="0" cy="-9" r="8"/><path d="M-14 16 a14 14 0 0 1 28 0 z"/></g>
+    <text x="74" y="42" font-size="19" font-weight="800" fill="#fff">Pilote</text>
+    <g font-size="13" font-weight="600" fill="#37496A">
+      <g transform="translate(22 96)"><rect width="18" height="18" rx="5" fill="#DEF6FA"/><path d="M4 9 l4 4 l7 -8" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Forme physique</text></g>
+      <g transform="translate(22 134)"><rect width="18" height="18" rx="5" fill="#DEF6FA"/><path d="M4 9 l4 4 l7 -8" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Reposé, concentré</text></g>
+      <g transform="translate(22 172)"><rect width="18" height="18" rx="5" fill="#DEF6FA"/><path d="M4 9 l4 4 l7 -8" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Aucune substance</text></g>
+      <text x="50" y="200" font-size="13" font-weight="600" fill="#37496A">altérant la vigilance</text>
+      <g transform="translate(22 222)"><rect width="18" height="18" rx="5" fill="#DEF6FA"/><path d="M4 9 l4 4 l7 -8" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Tenue adaptée</text></g>
+    </g>
+  </g>
+
+  <!-- ===== CARD 3 — ENVIRONNEMENT ===== -->
+  <g transform="translate(508 150)">
+    <rect width="200" height="320" rx="18" fill="#fff" filter="url(#ck-sh)"/>
+    <path d="M0 18 A18 18 0 0 1 18 0 H182 A18 18 0 0 1 200 18 V64 H0 Z" fill="#16A34A"/>
+    <circle cx="36" cy="34" r="22" fill="#ffffff" opacity="0.18"/>
+    <g transform="translate(36 36)" fill="#fff"><circle cx="-8" cy="-6" r="8"/><path d="M-16 8 a13 13 0 0 1 26 0 a9 9 0 0 0 6 -15 a11 11 0 0 0 -20 -4 z"/></g>
+    <text x="64" y="40" font-size="14" font-weight="800" fill="#fff">Environnement</text>
+    <g font-size="13" font-weight="600" fill="#37496A">
+      <g transform="translate(22 96)"><rect width="18" height="18" rx="5" fill="#DFF3E5"/><path d="M4 9 l4 4 l7 -8" stroke="#13863B" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Météo &amp; vent</text></g>
+      <g transform="translate(22 134)"><rect width="18" height="18" rx="5" fill="#DFF3E5"/><path d="M4 9 l4 4 l7 -8" stroke="#13863B" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Visibilité, plafond</text></g>
+      <g transform="translate(22 172)"><rect width="18" height="18" rx="5" fill="#DFF3E5"/><path d="M4 9 l4 4 l7 -8" stroke="#13863B" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Terrain, obstacles</text></g>
+      <g transform="translate(22 210)"><rect width="18" height="18" rx="5" fill="#DFF3E5"/><path d="M4 9 l4 4 l7 -8" stroke="#13863B" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Présence de tiers</text></g>
+    </g>
+  </g>
+
+  <!-- ===== CARD 4 — ESPACE AÉRIEN ===== -->
+  <g transform="translate(722 150)">
+    <rect width="200" height="320" rx="18" fill="#fff" filter="url(#ck-sh)"/>
+    <path d="M0 18 A18 18 0 0 1 18 0 H182 A18 18 0 0 1 200 18 V64 H0 Z" fill="#6549D0"/>
+    <circle cx="36" cy="34" r="22" fill="#ffffff" opacity="0.18"/>
+    <g transform="translate(36 34)" fill="none" stroke="#fff" stroke-width="3"><path d="M-15 8 a15 7 0 1 0 30 0" stroke-linecap="round"/><circle cx="0" cy="-2" r="4" fill="#fff"/><path d="M0 -2 v-12"/></g>
+    <text x="66" y="42" font-size="15.5" font-weight="800" fill="#fff">Espace aérien</text>
+    <g font-size="13" font-weight="600" fill="#37496A">
+      <g transform="translate(22 96)"><rect width="18" height="18" rx="5" fill="#EAE5FA"/><path d="M4 9 l4 4 l7 -8" stroke="#553BB8" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Géoportail</text></g>
+      <g transform="translate(22 134)"><rect width="18" height="18" rx="5" fill="#EAE5FA"/><path d="M4 9 l4 4 l7 -8" stroke="#553BB8" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">AlphaTango</text></g>
+      <g transform="translate(22 172)"><rect width="18" height="18" rx="5" fill="#EAE5FA"/><path d="M4 9 l4 4 l7 -8" stroke="#553BB8" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">NOTAM consultés</text></g>
+      <g transform="translate(22 210)"><rect width="18" height="18" rx="5" fill="#EAE5FA"/><path d="M4 9 l4 4 l7 -8" stroke="#553BB8" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Accords préalables</text></g>
+    </g>
+  </g>
+
+  <!-- ===== CARD 5 — DOCUMENTS ===== -->
+  <g transform="translate(936 150)">
+    <rect width="200" height="320" rx="18" fill="#fff" filter="url(#ck-sh)"/>
+    <path d="M0 18 A18 18 0 0 1 18 0 H182 A18 18 0 0 1 200 18 V64 H0 Z" fill="#F59E0B"/>
+    <circle cx="40" cy="34" r="22" fill="#ffffff" opacity="0.18"/>
+    <g transform="translate(40 34)" fill="#fff"><rect x="-12" y="-15" width="24" height="30" rx="3"/><g stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"><line x1="-6" y1="-8" x2="6" y2="-8"/><line x1="-6" y1="-2" x2="6" y2="-2"/><line x1="-6" y1="4" x2="2" y2="4"/></g></g>
+    <text x="74" y="42" font-size="18" font-weight="800" fill="#fff">Documents</text>
+    <g font-size="13" font-weight="600" fill="#37496A">
+      <g transform="translate(22 96)"><rect width="18" height="18" rx="5" fill="#FDF0D9"/><path d="M4 9 l4 4 l7 -8" stroke="#C9820A" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Attestation de</text></g>
+      <text x="50" y="124" font-size="13" font-weight="600" fill="#37496A">formation à jour</text>
+      <g transform="translate(22 146)"><rect width="18" height="18" rx="5" fill="#FDF0D9"/><path d="M4 9 l4 4 l7 -8" stroke="#C9820A" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Enregistrement</text></g>
+      <text x="50" y="174" font-size="13" font-weight="600" fill="#37496A">exploitant</text>
+      <g transform="translate(22 196)"><rect width="18" height="18" rx="5" fill="#FDF0D9"/><path d="M4 9 l4 4 l7 -8" stroke="#C9820A" stroke-width="3" fill="none" stroke-linecap="round"/><text x="28" y="14">Assurance RC</text></g>
+    </g>
+  </g>
+
+  <!-- mission plan banner -->
+  <rect x="80" y="500" width="1056" height="120" rx="18" fill="#0E2A47" filter="url(#ck-sh)"/>
+  <g transform="translate(116 540)" stroke="#06B6D4" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-9 0 L0 -9 L9 0 L0 9 z"/></g>
+  <text x="144" y="546" font-size="19" font-weight="800" fill="#fff">+ Plan de mission</text>
+  <text x="144" y="582" font-size="16" font-weight="600" fill="#CFE0FF">Trajectoire prévue  ·  points de décollage et d'atterrissage  ·  zone de repli en cas d'urgence</text>
+  <text x="80" y="660" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 1 — Sécurité aérienne</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ex-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ex-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ex-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Quand l'assurance ne joue pas</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#E11D48" letter-spacing="1.2">LES EXCLUSIONS À CONNAÎTRE AVANT DE VOLER</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 8</text>
+
+  <!-- exclusions -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">CAS NON COUVERTS</text>
+  <g transform="translate(64 162)">
+    <rect width="346" height="170" rx="18" fill="#fff" filter="url(#ex-sh)"/>
+    <rect width="10" height="170" rx="5" fill="#E11D48"/>
+    <circle cx="62" cy="58" r="28" fill="#FDE7EC"/>
+    <g transform="translate(62 58)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 16 L-8 -10 L8 -10 L14 16 z"/><line x1="0" y1="-10" x2="0" y2="-20"/><circle cx="0" cy="-22" r="2.4" fill="#E11D48"/></g>
+    <text x="36" y="110" font-size="17" font-weight="800" fill="#0E2A47">Vol illégal</text>
+    <text x="36" y="138" font-size="13" font-weight="600" fill="#5B6B82">Vol non autorisé ou hors</text>
+    <text x="36" y="158" font-size="13" font-weight="600" fill="#5B6B82">cadre réglementaire.</text>
+  </g>
+  <g transform="translate(427 162)">
+    <rect width="346" height="170" rx="18" fill="#fff" filter="url(#ex-sh)"/>
+    <rect width="10" height="170" rx="5" fill="#E11D48"/>
+    <circle cx="62" cy="58" r="28" fill="#FDE7EC"/>
+    <g transform="translate(62 58)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 -12 L15 12 M15 -12 L-15 12"/></g>
+    <text x="36" y="110" font-size="17" font-weight="800" fill="#0E2A47">Négligence grave</text>
+    <text x="36" y="138" font-size="13" font-weight="600" fill="#5B6B82">La RC ne s'applique alors</text>
+    <text x="36" y="158" font-size="13" font-weight="800" fill="#B0294A">pas → frais à votre charge.</text>
+  </g>
+  <g transform="translate(790 162)">
+    <rect width="346" height="170" rx="18" fill="#fff" filter="url(#ex-sh)"/>
+    <rect width="10" height="170" rx="5" fill="#E11D48"/>
+    <circle cx="62" cy="58" r="28" fill="#FDE7EC"/>
+    <g transform="translate(62 58)" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="-16" y1="-6" x2="16" y2="6"/><line x1="16" y1="-6" x2="-16" y2="6"/><circle cx="-16" cy="-6" r="5"/><circle cx="16" cy="-6" r="5"/><circle cx="-16" cy="6" r="5"/><circle cx="16" cy="6" r="5"/></g>
+    <text x="36" y="110" font-size="17" font-weight="800" fill="#0E2A47">Votre propre drone</text>
+    <text x="36" y="138" font-size="13" font-weight="600" fill="#5B6B82">Non couvert par la RC</text>
+    <text x="36" y="158" font-size="13" font-weight="600" fill="#5B6B82">(prévoir une non-vie).</text>
+  </g>
+
+  <!-- vigilance points -->
+  <text x="64" y="380" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">À VÉRIFIER DANS VOTRE CONTRAT</text>
+  <g transform="translate(64 396)">
+    <rect width="1072" height="180" rx="20" fill="#fff" filter="url(#ex-sh)"/>
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 56)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Couverture des drones</text><text x="36" y="22" font-size="12.5" font-weight="600" fill="#5B6B82">souvent limitée en habitation</text></g>
+      <g transform="translate(560 56)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Montant de la franchise</text><text x="36" y="22" font-size="12.5" font-weight="600" fill="#5B6B82">reste à votre charge</text></g>
+      <g transform="translate(40 124)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Plafonds &amp; restrictions</text><text x="36" y="22" font-size="12.5" font-weight="600" fill="#5B6B82">propres à chaque compagnie</text></g>
+      <g transform="translate(560 124)"><circle cx="10" cy="-5" r="13" fill="#EAF1FF"/><path d="M5 -5 l3 4 l6 -7" stroke="#1E5BD6" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="36" y="0">Portée géographique</text><text x="36" y="22" font-size="12.5" font-weight="600" fill="#5B6B82">couverture à l'étranger ?</text></g>
+    </g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="596" width="1072" height="78" rx="16" fill="#0E2A47"/>
+  <g transform="translate(110 636)" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -18 L18 14 H-18 z"/><line x1="0" y1="-6" x2="0" y2="4"/><circle cx="0" cy="9" r="1.6" fill="#FBBF24" stroke="none"/></g>
+  <text x="148" y="630" font-size="16" font-weight="800" fill="#fff">Voler dans les règles, c'est aussi rester assuré</text>
+  <text x="148" y="656" font-size="14" font-weight="600" fill="#CFE0FF">Un accident pendant un vol illégal ou par négligence grave n'est jamais indemnisé.</text>
+
+  <text x="64" y="724" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 8 — Assurances</text>
+</svg>

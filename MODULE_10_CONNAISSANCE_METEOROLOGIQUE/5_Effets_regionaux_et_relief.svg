@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="re-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="re-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#re-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Effets régionaux &amp; relief</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">BRISES, MONTAGNE, DÉSERT ET ONDES OROGRAPHIQUES</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- brises -->
+  <g transform="translate(64 144)">
+    <rect width="524" height="200" rx="20" fill="#fff" filter="url(#re-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Brises marine &amp; terrestre</text>
+    <g transform="translate(32 64)">
+      <rect width="220" height="110" rx="14" fill="#DEF6FA"/>
+      <text x="110" y="30" font-size="14" font-weight="800" fill="#0597AE" text-anchor="middle">Jour · brise marine</text>
+      <path d="M30 64 h120" stroke="#0597AE" stroke-width="3" marker-end="url(#re-ar)"/>
+      <text x="110" y="86" font-size="11.5" font-weight="600" fill="#37496A" text-anchor="middle">mer → terre</text>
+      <text x="110" y="102" font-size="11" font-weight="600" fill="#5B6B82" text-anchor="middle">(terre plus chaude)</text>
+    </g>
+    <g transform="translate(272 64)">
+      <rect width="220" height="110" rx="14" fill="#EAF1FF"/>
+      <text x="110" y="30" font-size="14" font-weight="800" fill="#15409A" text-anchor="middle">Nuit · brise terrestre</text>
+      <path d="M150 64 h-120" stroke="#15409A" stroke-width="3" marker-end="url(#re-ar)"/>
+      <text x="110" y="86" font-size="11.5" font-weight="600" fill="#37496A" text-anchor="middle">terre → mer</text>
+      <text x="110" y="102" font-size="11" font-weight="600" fill="#5B6B82" text-anchor="middle">(terre plus froide)</text>
+    </g>
+  </g>
+  <defs>
+    <marker id="re-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0597AE"/></marker>
+  </defs>
+
+  <!-- ondes orographiques -->
+  <g transform="translate(612 144)">
+    <rect width="524" height="200" rx="20" fill="#fff" filter="url(#re-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Ondes orographiques</text>
+    <!-- mountain + wave -->
+    <path d="M40 160 L130 70 L210 160 z" fill="#DCE9FF" stroke="#1E5BD6" stroke-width="2"/>
+    <path d="M210 90 q40 -30 80 0 q40 30 80 0 q40 -30 80 0" fill="none" stroke="#06B6D4" stroke-width="3.5"/>
+    <path d="M60 80 h130" stroke="#0597AE" stroke-width="3" marker-end="url(#re-ar)"/>
+    <text x="120" y="72" font-size="11.5" font-weight="700" fill="#0597AE" text-anchor="middle">vent</text>
+    <text x="370" y="120" font-size="11.5" font-weight="700" fill="#0597AE" text-anchor="middle">oscillations en aval</text>
+    <text x="32" y="186" font-size="12.5" font-weight="600" fill="#5B6B82">Vent perpendiculaire au relief → turbulences &amp; montées/descentes brusques.</text>
+  </g>
+
+  <!-- montagne -->
+  <g transform="translate(64 364)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#re-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#6549D0"/>
+    <text x="36" y="42" font-size="17" font-weight="800" fill="#0E2A47">Dangers en montagne</text>
+    <g font-size="13" font-weight="700" fill="#37496A">
+      <g transform="translate(36 74)"><circle cx="5" cy="-4" r="4.5" fill="#6549D0"/><text x="18" y="0">Vents forts &amp; imprévisibles</text></g>
+      <g transform="translate(36 102)"><circle cx="5" cy="-4" r="4.5" fill="#6549D0"/><text x="18" y="0">Faible densité de l'air (altitude)</text></g>
+      <g transform="translate(36 130)"><circle cx="5" cy="-4" r="4.5" fill="#6549D0"/><text x="18" y="0">Turbulences près des crêtes</text></g>
+    </g>
+  </g>
+
+  <!-- désert -->
+  <g transform="translate(612 364)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#re-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#F59E0B"/>
+    <text x="36" y="42" font-size="17" font-weight="800" fill="#0E2A47">Dangers en désert</text>
+    <g font-size="13" font-weight="700" fill="#37496A">
+      <g transform="translate(36 74)"><circle cx="5" cy="-4" r="4.5" fill="#F59E0B"/><text x="18" y="0">Sable → composants endommagés</text></g>
+      <g transform="translate(36 102)"><circle cx="5" cy="-4" r="4.5" fill="#F59E0B"/><text x="18" y="0">Forts écarts de température jour/nuit</text></g>
+      <g transform="translate(36 130)"><circle cx="5" cy="-4" r="4.5" fill="#F59E0B"/><text x="18" y="0">Vents forts</text></g>
+    </g>
+  </g>
+
+  <!-- closing : ressaut -->
+  <rect x="64" y="534" width="1072" height="80" rx="16" fill="#0E2A47"/>
+  <g transform="translate(110 574)" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -18 L18 14 H-18 z"/><line x1="0" y1="-6" x2="0" y2="4"/><circle cx="0" cy="9" r="1.6" fill="#FBBF24" stroke="none"/></g>
+  <text x="148" y="568" font-size="16" font-weight="800" fill="#fff">Le ressaut</text>
+  <text x="148" y="594" font-size="14" font-weight="600" fill="#CFE0FF">L'air comprimé qui redescend derrière un relief crée des turbulences sévères près du sol.</text>
+
+  <text x="64" y="662" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

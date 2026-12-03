@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="mo-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="mo-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#mo-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Comment fonctionnent les moteurs</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">PORTANCE, PROPULSION ET RÉGULATION</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 11</text>
+
+  <!-- 3 types of lift -->
+  <g transform="translate(64 150)">
+    <rect width="346" height="200" rx="20" fill="#fff" filter="url(#mo-sh)"/>
+    <rect width="346" height="56" rx="20" fill="#1E5BD6"/><rect y="28" width="346" height="28" fill="#1E5BD6"/>
+    <text x="24" y="36" font-size="16" font-weight="800" fill="#fff">Multirotor</text>
+    <text x="28" y="92" font-size="13" font-weight="600" fill="#37496A">Direction par modulation de la</text>
+    <text x="28" y="112" font-size="13" font-weight="800" fill="#15409A">vitesse de chaque moteur.</text>
+    <text x="28" y="142" font-size="12.5" font-weight="600" fill="#5B6B82">Cela ajuste portance et couple</text>
+    <text x="28" y="162" font-size="12.5" font-weight="600" fill="#5B6B82">pour orienter le drone.</text>
+  </g>
+  <g transform="translate(427 150)">
+    <rect width="346" height="200" rx="20" fill="#fff" filter="url(#mo-sh)"/>
+    <rect width="346" height="56" rx="20" fill="#06B6D4"/><rect y="28" width="346" height="28" fill="#06B6D4"/>
+    <text x="24" y="36" font-size="16" font-weight="800" fill="#fff">Hélicoptère (mono-rotor)</text>
+    <text x="28" y="92" font-size="13" font-weight="600" fill="#37496A">Vitesse de rotation constante.</text>
+    <text x="28" y="122" font-size="13" font-weight="800" fill="#0597AE">Pales inclinables</text>
+    <text x="28" y="142" font-size="12.5" font-weight="600" fill="#5B6B82">pour ajuster la portance.</text>
+  </g>
+  <g transform="translate(790 150)">
+    <rect width="346" height="200" rx="20" fill="#fff" filter="url(#mo-sh)"/>
+    <rect width="346" height="56" rx="20" fill="#16A34A"/><rect y="28" width="346" height="28" fill="#16A34A"/>
+    <text x="24" y="36" font-size="16" font-weight="800" fill="#fff">Voilure fixe</text>
+    <text x="28" y="92" font-size="13" font-weight="600" fill="#37496A">Hélices = propulsion +</text>
+    <text x="28" y="112" font-size="13" font-weight="800" fill="#0F7A37">vitesse de l'air.</text>
+    <text x="28" y="142" font-size="12.5" font-weight="600" fill="#5B6B82">Ce sont les ailes qui portent</text>
+    <text x="28" y="162" font-size="12.5" font-weight="600" fill="#5B6B82">l'appareil.</text>
+  </g>
+
+  <!-- ESC + combustion -->
+  <g transform="translate(64 374)">
+    <rect width="524" height="160" rx="20" fill="#fff" filter="url(#mo-sh)"/>
+    <circle cx="70" cy="60" r="32" fill="#DCE9FF"/>
+    <g transform="translate(70 60)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 -16 L-8 2 H2 L-2 16 L8 -2 H0 z" fill="#1E5BD6" stroke="none"/></g>
+    <text x="120" y="52" font-size="18" font-weight="800" fill="#0E2A47">ESC</text>
+    <text x="120" y="80" font-size="13" font-weight="600" fill="#37496A">Contrôleur Électronique de Vitesse :</text>
+    <text x="120" y="100" font-size="13" font-weight="800" fill="#15409A">régule la vitesse des moteurs électriques.</text>
+    <text x="120" y="128" font-size="12" font-weight="600" fill="#5B6B82">Le cas le plus courant sur les drones.</text>
+  </g>
+  <g transform="translate(612 374)">
+    <rect width="524" height="160" rx="20" fill="#fff" filter="url(#mo-sh)"/>
+    <circle cx="70" cy="60" r="32" fill="#FEF3DA"/>
+    <g transform="translate(70 60)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-4 -16 C-12 -6 -12 4 0 16 C12 4 12 -6 4 -16 C2 -8 -2 -8 -4 -16 z"/></g>
+    <text x="120" y="52" font-size="18" font-weight="800" fill="#0E2A47">Moteurs à combustion</text>
+    <text x="120" y="80" font-size="13" font-weight="600" fill="#37496A">2 ou 4 temps, voire turbines à gaz.</text>
+    <text x="120" y="108" font-size="12.5" font-weight="800" fill="#B5780C">Prudence : manipulation &amp; stockage</text>
+    <text x="120" y="128" font-size="12.5" font-weight="800" fill="#B5780C">du carburant selon le fabricant.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="558" width="1072" height="92" rx="16" fill="#0E2A47"/>
+  <g transform="translate(116 604)" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="16"/><path d="M0 -8 v8 l6 4"/></g>
+  <text x="158" y="596" font-size="16" font-weight="800" fill="#fff">L'essentiel sur la propulsion</text>
+  <text x="158" y="622" font-size="14" font-weight="600" fill="#CFE0FF">Vol vertical : la rotation doit générer assez de portance pour contrebalancer le poids du drone.</text>
+
+  <text x="64" y="712" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 11 — Fonctionnement du drone</text>
+</svg>

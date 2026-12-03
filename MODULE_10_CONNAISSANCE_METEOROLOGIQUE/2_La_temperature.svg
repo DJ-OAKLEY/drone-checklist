@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="te-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="te-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#te-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">La température</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">VARIATIONS, NORME ISA &amp; EFFETS SUR LE DRONE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- ISA -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="276" rx="20" fill="#fff" filter="url(#te-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V64 H0 Z" fill="#1E5BD6"/>
+    <text x="32" y="42" font-size="19" font-weight="800" fill="#fff">Atmosphère Standard (ISA · OACI)</text>
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(32 104)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0"><tspan font-weight="800" fill="#15409A">15 °C</tspan> au niveau de la mer</text></g>
+      <g transform="translate(32 148)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0"><tspan font-weight="800" fill="#15409A">-0,65 °C</tspan> par 100 m (troposphère)</text></g>
+      <g transform="translate(32 192)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Stratosphère stable : <tspan font-weight="800" fill="#15409A">≈ -56,5 °C</tspan></text></g>
+      <g transform="translate(32 236)"><circle cx="9" cy="-5" r="11" fill="#EAF1FF"/><path d="M5 -5 l3 3 l5 -6" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="32" y="0">Pression : <tspan font-weight="800" fill="#15409A">1013,25 hPa</tspan>, -1 hPa / 28 ft</text></g>
+    </g>
+  </g>
+
+  <!-- units + cycle -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="276" rx="20" fill="#fff" filter="url(#te-sh)"/>
+    <text x="32" y="44" font-size="18" font-weight="800" fill="#0E2A47">Unités &amp; rythme du jour</text>
+    <g font-size="14" font-weight="800" fill="#0597AE" text-anchor="middle">
+      <g transform="translate(32 64)"><rect width="140" height="40" rx="12" fill="#E2F6F9"/><text x="70" y="26">°C</text></g>
+      <g transform="translate(186 64)"><rect width="140" height="40" rx="12" fill="#E2F6F9"/><text x="70" y="26">°F</text></g>
+      <g transform="translate(340 64)"><rect width="140" height="40" rx="12" fill="#E2F6F9"/><text x="70" y="26">K (Kelvin)</text></g>
+    </g>
+    <text x="32" y="142" font-size="12.5" font-weight="600" fill="#5B6B82">°F = (°C × 9/5) + 32 · °C = K − 273,15</text>
+    <rect x="32" y="160" width="448" height="92" rx="14" fill="#FEF3DA"/>
+    <text x="52" y="188" font-size="14" font-weight="800" fill="#B5780C">Cycle diurne</text>
+    <text x="52" y="214" font-size="13" font-weight="600" fill="#37496A">Minimum ≈ 30 min après l'aube.</text>
+    <text x="52" y="236" font-size="13" font-weight="600" fill="#37496A">Pic vers <tspan font-weight="800">14 h en été</tspan>, <tspan font-weight="800">13 h en hiver</tspan>.</text>
+  </g>
+
+  <!-- effects -->
+  <text x="64" y="466" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">EFFETS SUR LE DRONE</text>
+  <g transform="translate(64 482)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#te-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#06B6D4"/>
+    <circle cx="58" cy="50" r="26" fill="#DEF6FA"/>
+    <g transform="translate(58 50)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round"><path d="M0 -16 V6 a6 6 0 1 1 -6 0 V-16 a3 3 0 0 1 6 0 z"/></g>
+    <text x="100" y="44" font-size="16" font-weight="800" fill="#0E2A47">Air froid = dense</text>
+    <text x="100" y="70" font-size="12.5" font-weight="600" fill="#5B6B82">Meilleure portance.</text>
+    <text x="100" y="90" font-size="12.5" font-weight="800" fill="#0597AE">Air chaud = moins de portance.</text>
+  </g>
+  <g transform="translate(427 482)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#te-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#F59E0B"/>
+    <circle cx="58" cy="50" r="26" fill="#FEF3DA"/>
+    <g transform="translate(58 50)" fill="none" stroke="#D98908" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-9" width="22" height="18" rx="3"/><line x1="9" y1="-4" x2="12" y2="-4"/><line x1="9" y1="4" x2="12" y2="4"/></g>
+    <text x="100" y="44" font-size="16" font-weight="800" fill="#0E2A47">Batteries sensibles</text>
+    <text x="100" y="70" font-size="12.5" font-weight="600" fill="#5B6B82">Froid → décharge rapide.</text>
+    <text x="100" y="90" font-size="12.5" font-weight="600" fill="#5B6B82">Chaud → surchauffe.</text>
+  </g>
+  <g transform="translate(790 482)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#te-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#E11D48"/>
+    <circle cx="58" cy="50" r="26" fill="#FDE7EC"/>
+    <g transform="translate(58 50)" fill="none" stroke="#E11D48" stroke-width="2.8" stroke-linecap="round"><path d="M0 -16 V16 M-16 0 H16 M-11 -11 L11 11 M11 -11 L-11 11"/></g>
+    <text x="100" y="44" font-size="16" font-weight="800" fill="#0E2A47">Givre</text>
+    <text x="100" y="70" font-size="12.5" font-weight="600" fill="#5B6B82">Sur hélices &amp; capteurs →</text>
+    <text x="100" y="90" font-size="12.5" font-weight="800" fill="#B0294A">perte de portance, crash.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="626" width="1072" height="56" rx="16" fill="#0E2A47"/>
+  <text x="600" y="661" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">Dans la troposphère, la température baisse avec l'altitude — et la densité de l'air avec elle.</text>
+
+  <text x="64" y="730" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

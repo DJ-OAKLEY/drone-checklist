@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="me-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="me-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#me-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les conditions météo</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">VÉRIFIER AVANT — ET À DIFFÉRENTES ALTITUDES</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 5</text>
+
+  <!-- 4 checks -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">CE QU'IL FAUT VÉRIFIER</text>
+  <g transform="translate(64 162)">
+    <rect width="250" height="140" rx="18" fill="#fff" filter="url(#me-sh)"/>
+    <circle cx="125" cy="50" r="26" fill="#DCE9FF"/>
+    <g transform="translate(125 50)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round"><path d="M0 -16 V6 a6 6 0 1 1 -6 0 V-16 a3 3 0 0 1 6 0 z" fill="#DCE9FF"/></g>
+    <text x="125" y="100" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Température</text>
+  </g>
+  <g transform="translate(338 162)">
+    <rect width="250" height="140" rx="18" fill="#fff" filter="url(#me-sh)"/>
+    <circle cx="125" cy="50" r="26" fill="#DEF6FA"/>
+    <g transform="translate(125 50)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 -4 h18 a5 5 0 1 0 -5 -5 M-16 6 h24 a5 5 0 1 1 -5 5"/></g>
+    <text x="125" y="100" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Vent</text>
+    <text x="125" y="124" font-size="12" font-weight="600" fill="#5B6B82" text-anchor="middle">vitesse &amp; direction</text>
+  </g>
+  <g transform="translate(612 162)">
+    <rect width="250" height="140" rx="18" fill="#fff" filter="url(#me-sh)"/>
+    <circle cx="125" cy="50" r="26" fill="#EAF0F8"/>
+    <g transform="translate(125 50)" fill="none" stroke="#5E6E86" stroke-width="3" stroke-linecap="round"><line x1="-16" y1="-4" x2="16" y2="-4"/><line x1="-16" y1="4" x2="10" y2="4"/><line x1="-16" y1="12" x2="14" y2="12"/></g>
+    <text x="125" y="100" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Brouillard</text>
+  </g>
+  <g transform="translate(886 162)">
+    <rect width="250" height="140" rx="18" fill="#fff" filter="url(#me-sh)"/>
+    <circle cx="125" cy="50" r="26" fill="#E2F6F9"/>
+    <g transform="translate(125 50)" fill="none" stroke="#0597AE" stroke-width="2.6" stroke-linecap="round"><path d="M0 -16 v32 M-16 0 h32 M-11 -11 l22 22 M11 -11 l-22 22"/></g>
+    <text x="125" y="100" font-size="16" font-weight="800" fill="#0E2A47" text-anchor="middle">Neige</text>
+  </g>
+
+  <!-- cold dangers -->
+  <text x="64" y="350" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">DANGERS DU FROID</text>
+  <g transform="translate(64 366)">
+    <rect width="524" height="158" rx="20" fill="#fff" filter="url(#me-sh)"/>
+    <rect width="10" height="158" rx="5" fill="#E11D48"/>
+    <g transform="translate(60 56)" fill="none" stroke="#1E5BD6" stroke-width="2.8" stroke-linecap="round"><path d="M0 -16 V16 M-16 0 H16 M-11 -11 L11 11 M11 -11 L-11 11"/></g>
+    <text x="100" y="46" font-size="17" font-weight="800" fill="#0E2A47">Batteries affaiblies</text>
+    <text x="100" y="72" font-size="13.5" font-weight="600" fill="#37496A">Sous 0 °C, performances en chute.</text>
+    <text x="100" y="92" font-size="13.5" font-weight="800" fill="#15409A">Maintenir les batteries au chaud.</text>
+    <line x1="40" y1="108" x2="484" y2="108" stroke="#EEF1F5" stroke-width="2"/>
+    <text x="40" y="136" font-size="13.5" font-weight="700" fill="#B0294A">Givre sur les hélices → risque de crash accru.</text>
+  </g>
+
+  <!-- altitude wind -->
+  <g transform="translate(612 366)">
+    <rect width="524" height="158" rx="20" fill="#0E2A47" filter="url(#me-sh)"/>
+    <text x="32" y="48" font-size="18" font-weight="800" fill="#fff">Le vent forcit avec l'altitude</text>
+    <text x="32" y="78" font-size="14" font-weight="600" fill="#CFE0FF">Plus on monte, plus le vent peut être fort.</text>
+    <text x="32" y="100" font-size="14" font-weight="800" fill="#7FE3F0">Vérifier la météo à plusieurs altitudes.</text>
+    <g transform="translate(420 80)" fill="none" stroke="#7FE3F0" stroke-width="2.6" stroke-linecap="round"><path d="M-44 24 h30 a5 5 0 1 0 -5 -5"/><path d="M-44 8 h44 a5 5 0 1 1 -5 5"/><path d="M-44 -8 h22 a5 5 0 1 0 -5 -5"/></g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="548" width="1072" height="72" rx="16" fill="#EAF1FF"/>
+  <g transform="translate(108 584)" fill="none" stroke="#1E5BD6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="16"/><path d="M0 -9 v8 l6 5"/></g>
+  <text x="146" y="580" font-size="15.5" font-weight="800" fill="#15409A">Par temps de gel : préparation spécifique</text>
+  <text x="146" y="603" font-size="14" font-weight="600" fill="#37496A">Comprendre l'effet du froid sur batteries et hélices avant de décoller.</text>
+
+  <text x="64" y="672" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 5 — Procédures opérationnelles</text>
+</svg>

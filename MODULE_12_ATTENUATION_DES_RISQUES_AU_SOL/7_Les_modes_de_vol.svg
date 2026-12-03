@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="mv-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="mv-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#mv-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les modes de vol</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">CHOISIR SELON LA MISSION ET L'ENVIRONNEMENT</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 12</text>
+
+  <!-- 3 modes -->
+  <g transform="translate(64 150)">
+    <rect width="346" height="234" rx="20" fill="#fff" filter="url(#mv-sh)"/>
+    <rect width="346" height="56" rx="20" fill="#E11D48"/><rect y="28" width="346" height="28" fill="#E11D48"/>
+    <text x="24" y="36" font-size="16" font-weight="800" fill="#fff">Manuel</text>
+    <text x="28" y="92" font-size="13" font-weight="600" fill="#37496A">Contrôle total, aucune</text>
+    <text x="28" y="112" font-size="13" font-weight="600" fill="#37496A">assistance.</text>
+    <text x="28" y="146" font-size="13" font-weight="800" fill="#0F7A37">+ Précision maximale</text>
+    <text x="28" y="174" font-size="13" font-weight="800" fill="#B0294A">− Le plus risqué</text>
+    <text x="28" y="206" font-size="12" font-weight="600" fill="#5B6B82">Réservé aux pilotes experts.</text>
+  </g>
+  <g transform="translate(427 150)">
+    <rect width="346" height="234" rx="20" fill="#fff" filter="url(#mv-sh)"/>
+    <rect width="346" height="56" rx="20" fill="#1E5BD6"/><rect y="28" width="346" height="28" fill="#1E5BD6"/>
+    <text x="24" y="36" font-size="16" font-weight="800" fill="#fff">Assisté</text>
+    <text x="28" y="92" font-size="13" font-weight="800" fill="#15409A">Semi : altitude tenue,</text>
+    <text x="28" y="110" font-size="12.5" font-weight="600" fill="#37496A">reste manuel sur les autres axes.</text>
+    <text x="28" y="142" font-size="13" font-weight="800" fill="#15409A">Entièrement : position</text>
+    <text x="28" y="160" font-size="12.5" font-weight="600" fill="#37496A">tenue en altitude &amp; à l'horizontale.</text>
+    <text x="28" y="200" font-size="12" font-weight="600" fill="#5B6B82">Débutants &amp; prises de vue.</text>
+  </g>
+  <g transform="translate(790 150)">
+    <rect width="346" height="234" rx="20" fill="#fff" filter="url(#mv-sh)"/>
+    <rect width="346" height="56" rx="20" fill="#16A34A"/><rect y="28" width="346" height="28" fill="#16A34A"/>
+    <text x="24" y="36" font-size="16" font-weight="800" fill="#fff">Basse vitesse</text>
+    <text x="28" y="92" font-size="13" font-weight="600" fill="#37496A">Vitesse maximale réduite</text>
+    <text x="28" y="112" font-size="13" font-weight="800" fill="#0F7A37">(3 m/s).</text>
+    <text x="28" y="146" font-size="13" font-weight="800" fill="#0F7A37">+ Approche contrôlée</text>
+    <text x="28" y="174" font-size="13" font-weight="800" fill="#0F7A37">+ Moins de collisions</text>
+    <text x="28" y="206" font-size="12" font-weight="600" fill="#5B6B82">Zones peuplées &amp; obstacles.</text>
+  </g>
+
+  <!-- choix selon contexte -->
+  <text x="64" y="430" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">CHOISIR SELON LE CONTEXTE</text>
+  <g transform="translate(64 446)">
+    <rect width="346" height="150" rx="18" fill="#fff" filter="url(#mv-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#6549D0"/>
+    <text x="32" y="44" font-size="15" font-weight="800" fill="#0E2A47">Objectif de mission</text>
+    <text x="32" y="76" font-size="12.5" font-weight="600" fill="#37496A">Précision (inspection) →</text>
+    <text x="32" y="94" font-size="12.5" font-weight="800" fill="#4A35A0">mode manuel.</text>
+    <text x="32" y="122" font-size="12.5" font-weight="600" fill="#37496A">Prise de vue standard →</text>
+    <text x="32" y="140" font-size="12.5" font-weight="800" fill="#4A35A0">entièrement assisté.</text>
+  </g>
+  <g transform="translate(427 446)">
+    <rect width="346" height="150" rx="18" fill="#fff" filter="url(#mv-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#1E5BD6"/>
+    <text x="32" y="44" font-size="15" font-weight="800" fill="#0E2A47">Environnement</text>
+    <text x="32" y="76" font-size="12.5" font-weight="600" fill="#37496A">Encombré / obstacles →</text>
+    <text x="32" y="94" font-size="12.5" font-weight="800" fill="#15409A">mode assisté.</text>
+    <text x="32" y="122" font-size="12.5" font-weight="600" fill="#37496A">Présence de public →</text>
+    <text x="32" y="140" font-size="12.5" font-weight="800" fill="#15409A">basse vitesse.</text>
+  </g>
+  <g transform="translate(790 446)">
+    <rect width="346" height="150" rx="18" fill="#fff" filter="url(#mv-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#06B6D4"/>
+    <text x="32" y="44" font-size="15" font-weight="800" fill="#0E2A47">Météo</text>
+    <text x="32" y="76" font-size="12.5" font-weight="600" fill="#37496A">Conditions instables →</text>
+    <text x="32" y="94" font-size="12.5" font-weight="800" fill="#0597AE">modes assistés.</text>
+    <text x="32" y="124" font-size="12" font-weight="600" fill="#5B6B82">Meilleure stabilité, le drone</text>
+    <text x="32" y="142" font-size="12" font-weight="600" fill="#5B6B82">compense le vent.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="616" width="1072" height="60" rx="16" fill="#0E2A47"/>
+  <text x="600" y="644" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">Plus l'assistance est forte, plus le vol est sûr ; plus le contrôle est manuel, plus il est précis.</text>
+  <text x="600" y="666" font-size="13" font-weight="600" fill="#9FC0FF" text-anchor="middle">Le bon mode est celui qui correspond à la mission, à l'environnement et à la météo.</text>
+
+  <text x="64" y="724" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 12 — Risques au sol (A2)</text>
+</svg>

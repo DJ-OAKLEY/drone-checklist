@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ap-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ap-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ap-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Après le vol &amp; maintenance</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">L'ATTERRISSAGE NE CLÔT PAS LA MISSION</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 1</text>
+
+  <!-- LEFT PANEL : après le vol -->
+  <g transform="translate(64 150)">
+    <rect width="512" height="566" rx="20" fill="#fff" filter="url(#ap-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V66 H0 Z" fill="#06B6D4"/>
+    <g transform="translate(40 33)" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-12 4 L-12 -10 L0 -18 L12 -10 L12 4 z"/><path d="M-6 4 L-6 -6 L6 -6 L6 4"/>
+    </g>
+    <text x="74" y="42" font-size="21" font-weight="800" fill="#fff">Après chaque vol</text>
+
+    <!-- item 1 -->
+    <g transform="translate(40 108)">
+      <circle cx="14" cy="6" r="15" fill="#DEF6FA"/><path d="M8 6 l4 4 l8 -9" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="44" y="2" font-size="17" font-weight="800" fill="#0E2A47">État du drone</text>
+      <text x="44" y="26" font-size="13.5" font-weight="600" fill="#5B6B82">Inspecter et noter toute anomalie observée</text>
+    </g>
+    <!-- item 2 -->
+    <g transform="translate(40 218)">
+      <circle cx="14" cy="6" r="15" fill="#DEF6FA"/><path d="M8 6 l4 4 l8 -9" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="44" y="2" font-size="17" font-weight="800" fill="#0E2A47">Batteries LiPo</text>
+      <text x="44" y="26" font-size="13.5" font-weight="600" fill="#5B6B82">Charge intermédiaire · sac ignifuge ·</text>
+      <text x="44" y="46" font-size="13.5" font-weight="600" fill="#5B6B82">température ambiante stable</text>
+    </g>
+    <!-- item 3 -->
+    <g transform="translate(40 338)">
+      <circle cx="14" cy="6" r="15" fill="#DEF6FA"/><path d="M8 6 l4 4 l8 -9" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="44" y="2" font-size="17" font-weight="800" fill="#0E2A47">Carnet de vol</text>
+      <text x="44" y="26" font-size="13.5" font-weight="600" fill="#5B6B82">Date · durée · lieu · observations utiles</text>
+    </g>
+    <!-- item 4 -->
+    <g transform="translate(40 448)">
+      <circle cx="14" cy="6" r="15" fill="#DEF6FA"/><path d="M8 6 l4 4 l8 -9" stroke="#0597AE" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="44" y="2" font-size="17" font-weight="800" fill="#0E2A47">Données collectées</text>
+      <text x="44" y="26" font-size="13.5" font-weight="600" fill="#5B6B82">Sauvegarder les fichiers de la mission</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL : maintenance -->
+  <g transform="translate(624 150)">
+    <rect width="512" height="566" rx="20" fill="#fff" filter="url(#ap-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V66 H0 Z" fill="#1E5BD6"/>
+    <g transform="translate(40 33)" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="6"/>
+      <path d="M0 -16 v6 M0 10 v6 M-16 0 h6 M10 0 h6 M-11 -11 l4 4 M7 7 l4 4 M11 -11 l-4 4 M-7 7 l-4 4"/>
+    </g>
+    <text x="74" y="42" font-size="21" font-weight="800" fill="#fff">Maintenance préventive</text>
+
+    <g font-size="16.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 104)"><circle cx="6" cy="0" r="5" fill="#1E5BD6"/><text x="28" y="5">Inspection visuelle systématique</text></g>
+      <g transform="translate(40 168)"><circle cx="6" cy="0" r="5" fill="#1E5BD6"/><text x="28" y="5">Remplacer les hélices fissurées</text></g>
+      <g transform="translate(40 232)"><circle cx="6" cy="0" r="5" fill="#1E5BD6"/><text x="28" y="5">Suivre les cycles de chaque batterie</text></g>
+      <g transform="translate(40 296)"><circle cx="6" cy="0" r="5" fill="#1E5BD6"/><text x="28" y="5">Mises à jour logicielles régulières</text></g>
+      <g transform="translate(40 360)"><circle cx="6" cy="0" r="5" fill="#1E5BD6"/><text x="28" y="5">Calibrations des capteurs (compas, IMU)</text></g>
+    </g>
+
+    <rect x="40" y="408" width="432" height="118" rx="14" fill="#EAF1FF"/>
+    <text x="64" y="446" font-size="15" font-weight="800" fill="#15409A">Pourquoi ?</text>
+    <text x="64" y="474" font-size="13.5" font-weight="600" fill="#37496A">La plupart des défaillances en vol résultent</text>
+    <text x="64" y="494" font-size="13.5" font-weight="600" fill="#37496A">d'une maintenance négligée. Ces gestes simples</text>
+    <text x="64" y="514" font-size="13.5" font-weight="600" fill="#37496A">préviennent l'écrasante majorité des pannes.</text>
+  </g>
+
+  <text x="64" y="788" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 1 — Sécurité aérienne</text>
+</svg>

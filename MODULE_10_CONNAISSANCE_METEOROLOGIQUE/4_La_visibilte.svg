@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="vi-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="vi-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#vi-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">La visibilité</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">BROUILLARD, BRUME ET CONDITIONS DE VOL À VUE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 10</text>
+
+  <!-- brouillard vs brume scale -->
+  <g transform="translate(64 144)">
+    <rect width="1072" height="150" rx="20" fill="#fff" filter="url(#vi-sh)"/>
+    <text x="32" y="44" font-size="17" font-weight="800" fill="#0E2A47">Brouillard ou brume ? Une affaire de distance</text>
+    <!-- scale -->
+    <rect x="40" y="74" width="320" height="40" rx="12" fill="#FDE7EC"/>
+    <text x="200" y="92" font-size="14" font-weight="800" fill="#B0294A" text-anchor="middle">BROUILLARD</text>
+    <text x="200" y="108" font-size="11.5" font-weight="700" fill="#B0294A" text-anchor="middle">visibilité &lt; 1 km</text>
+    <rect x="372" y="74" width="380" height="40" rx="12" fill="#FEF3DA"/>
+    <text x="562" y="92" font-size="14" font-weight="800" fill="#B5780C" text-anchor="middle">BRUME</text>
+    <text x="562" y="108" font-size="11.5" font-weight="700" fill="#B5780C" text-anchor="middle">1 à 5 km</text>
+    <rect x="764" y="74" width="268" height="40" rx="12" fill="#DFF3E5"/>
+    <text x="898" y="92" font-size="14" font-weight="800" fill="#0F7A37" text-anchor="middle">CLAIR</text>
+    <text x="898" y="108" font-size="11.5" font-weight="700" fill="#0F7A37" text-anchor="middle">&gt; 5 km</text>
+  </g>
+
+  <!-- 2 fog types -->
+  <text x="64" y="332" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">DEUX TYPES DE BROUILLARD</text>
+  <g transform="translate(64 348)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#vi-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#1E5BD6"/>
+    <text x="36" y="44" font-size="17" font-weight="800" fill="#0E2A47">Rayonnement</text>
+    <text x="36" y="78" font-size="13.5" font-weight="600" fill="#37496A">Nuits claires, peu de vent : le sol</text>
+    <text x="36" y="98" font-size="13.5" font-weight="600" fill="#37496A">se refroidit et l'air atteint le</text>
+    <text x="36" y="118" font-size="13.5" font-weight="800" fill="#15409A">point de rosée.</text>
+  </g>
+  <g transform="translate(612 348)">
+    <rect width="524" height="150" rx="20" fill="#fff" filter="url(#vi-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#06B6D4"/>
+    <text x="36" y="44" font-size="17" font-weight="800" fill="#0E2A47">Advection</text>
+    <text x="36" y="78" font-size="13.5" font-weight="600" fill="#37496A">De l'air humide et chaud se déplace</text>
+    <text x="36" y="98" font-size="13.5" font-weight="600" fill="#37496A">sur une surface plus froide</text>
+    <text x="36" y="118" font-size="13.5" font-weight="800" fill="#0597AE">(ex. air maritime sur eau froide).</text>
+  </g>
+
+  <!-- factors + formation -->
+  <g transform="translate(64 526)">
+    <rect width="524" height="140" rx="20" fill="#fff" filter="url(#vi-sh)"/>
+    <text x="32" y="42" font-size="16" font-weight="800" fill="#0E2A47">Ce qui réduit la visibilité</text>
+    <g font-size="13" font-weight="700" fill="#37496A">
+      <g transform="translate(32 74)"><circle cx="5" cy="-4" r="4.5" fill="#1E5BD6"/><text x="18" y="0">Brouillard &amp; brume</text></g>
+      <g transform="translate(280 74)"><circle cx="5" cy="-4" r="4.5" fill="#1E5BD6"/><text x="18" y="0">Fumée &amp; pollution</text></g>
+      <g transform="translate(32 104)"><circle cx="5" cy="-4" r="4.5" fill="#1E5BD6"/><text x="18" y="0">Précipitations</text></g>
+      <g transform="translate(280 104)"><circle cx="5" cy="-4" r="4.5" fill="#1E5BD6"/><text x="18" y="0">Éblouissement solaire</text></g>
+    </g>
+  </g>
+  <g transform="translate(612 526)">
+    <rect width="524" height="140" rx="20" fill="#0E2A47" filter="url(#vi-sh)"/>
+    <text x="32" y="42" font-size="16" font-weight="800" fill="#fff">Anticiper le brouillard</text>
+    <text x="32" y="74" font-size="13.5" font-weight="600" fill="#CFE0FF">Se forme quand température et point de</text>
+    <text x="32" y="94" font-size="13.5" font-weight="600" fill="#CFE0FF">rosée se rejoignent : ciel dégagé, vent</text>
+    <text x="32" y="114" font-size="13.5" font-weight="800" fill="#7FE3F0">faible, humidité élevée.</text>
+  </g>
+
+  <text x="64" y="712" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 10 — Météorologie</text>
+</svg>

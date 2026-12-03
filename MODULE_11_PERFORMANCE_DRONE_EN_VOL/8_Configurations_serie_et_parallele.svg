@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="sp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="sp-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#sp-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Configurations série &amp; parallèle</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">DÉCODER LA NOTATION 3S1P ET CALCULER SA BATTERIE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 11</text>
+
+  <!-- série -->
+  <g transform="translate(64 142)">
+    <rect width="524" height="186" rx="20" fill="#fff" filter="url(#sp-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H504 A20 20 0 0 1 524 20 V60 H0 Z" fill="#1E5BD6"/>
+    <text x="28" y="40" font-size="18" font-weight="800" fill="#fff">Série (S) → la tension s'additionne</text>
+    <!-- 3 cells in a row -->
+    <g transform="translate(40 110)">
+      <g font-size="12" font-weight="800" fill="#15409A" text-anchor="middle">
+        <rect x="0" y="-22" width="80" height="44" rx="8" fill="#DCE9FF"/><text x="40" y="4">3,7 V</text>
+        <rect x="100" y="-22" width="80" height="44" rx="8" fill="#DCE9FF"/><text x="140" y="4">3,7 V</text>
+        <rect x="200" y="-22" width="80" height="44" rx="8" fill="#DCE9FF"/><text x="240" y="4">3,7 V</text>
+      </g>
+      <g stroke="#1E5BD6" stroke-width="3"><line x1="80" y1="0" x2="100" y2="0"/><line x1="180" y1="0" x2="200" y2="0"/></g>
+      <text x="300" y="5" font-size="20" font-weight="800" fill="#0E2A47">=</text>
+      <rect x="326" y="-22" width="150" height="44" rx="10" fill="#1E5BD6"/>
+      <text x="401" y="6" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">11,1 V</text>
+    </g>
+    <text x="40" y="166" font-size="12.5" font-weight="700" fill="#5B6B82">La capacité (mAh), elle, reste inchangée.</text>
+  </g>
+
+  <!-- parallèle -->
+  <g transform="translate(612 142)">
+    <rect width="524" height="186" rx="20" fill="#fff" filter="url(#sp-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H504 A20 20 0 0 1 524 20 V60 H0 Z" fill="#06B6D4"/>
+    <text x="28" y="40" font-size="18" font-weight="800" fill="#fff">Parallèle (P) → la capacité s'additionne</text>
+    <!-- 2 cells stacked -->
+    <g transform="translate(40 96)">
+      <g font-size="11.5" font-weight="800" fill="#0597AE" text-anchor="middle">
+        <rect x="0" y="-14" width="120" height="28" rx="7" fill="#DEF6FA"/><text x="60" y="5">2200 mAh</text>
+        <rect x="0" y="22" width="120" height="28" rx="7" fill="#DEF6FA"/><text x="60" y="41">2200 mAh</text>
+      </g>
+      <text x="148" y="22" font-size="20" font-weight="800" fill="#0E2A47">=</text>
+      <rect x="174" y="2" width="160" height="40" rx="10" fill="#06B6D4"/>
+      <text x="254" y="28" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">4400 mAh</text>
+    </g>
+    <text x="40" y="166" font-size="12.5" font-weight="700" fill="#5B6B82">La tension (V), elle, reste inchangée.</text>
+  </g>
+
+  <!-- notation decoder + voltage table -->
+  <g transform="translate(64 348)">
+    <rect width="524" height="186" rx="20" fill="#fff" filter="url(#sp-sh)"/>
+    <text x="32" y="42" font-size="16" font-weight="800" fill="#0E2A47">La notation <tspan fill="#1E5BD6">X</tspan>S<tspan fill="#06B6D4">Y</tspan>P</text>
+    <text x="32" y="72" font-size="13.5" font-weight="700" fill="#1E5BD6">X = nb d'éléments en série (tension)</text>
+    <text x="32" y="94" font-size="13.5" font-weight="700" fill="#0597AE">Y = nb de branches en parallèle (capacité)</text>
+    <text x="32" y="124" font-size="13" font-weight="600" fill="#5B6B82">Élément LiPo : 3,7 V nominal (4,2 V à pleine charge)</text>
+    <!-- voltage chips -->
+    <g font-size="12.5" font-weight="800" text-anchor="middle">
+      <g transform="translate(32 144)"><rect width="108" height="30" rx="8" fill="#EAF1FF"/><text x="54" y="20" fill="#15409A">3S = 11,1 V</text></g>
+      <g transform="translate(150 144)"><rect width="108" height="30" rx="8" fill="#EAF1FF"/><text x="54" y="20" fill="#15409A">4S = 14,8 V</text></g>
+      <g transform="translate(268 144)"><rect width="108" height="30" rx="8" fill="#EAF1FF"/><text x="54" y="20" fill="#15409A">6S = 22,2 V</text></g>
+    </g>
+  </g>
+
+  <!-- worked example -->
+  <g transform="translate(612 348)">
+    <rect width="524" height="186" rx="20" fill="#0E2A47" filter="url(#sp-sh)"/>
+    <text x="32" y="42" font-size="16" font-weight="800" fill="#fff">Exemple — pack 3S2P</text>
+    <text x="32" y="70" font-size="13" font-weight="600" fill="#CFE0FF">6 éléments de 3,7 V / 2200 mAh :</text>
+    <g font-size="13.5" font-weight="700" fill="#EAF1FF">
+      <g transform="translate(32 96)"><text x="0" y="0">Tension = 3 × 3,7 V = <tspan font-weight="800" fill="#7FE3F0">11,1 V</tspan></text></g>
+      <g transform="translate(32 122)"><text x="0" y="0">Capacité = 2 × 2200 = <tspan font-weight="800" fill="#7FE3F0">4400 mAh</tspan></text></g>
+      <g transform="translate(32 148)"><text x="0" y="0">Énergie = 11,1 V × 4,4 Ah ≈ <tspan font-weight="800" fill="#7FE3F0">49 Wh</tspan></text></g>
+    </g>
+  </g>
+
+  <!-- C-rate -->
+  <g transform="translate(64 554)">
+    <rect width="1072" height="106" rx="20" fill="#fff" filter="url(#sp-sh)"/>
+    <rect width="10" height="106" rx="5" fill="#E11D48"/>
+    <text x="36" y="40" font-size="16" font-weight="800" fill="#0E2A47">Le taux de C — courant de décharge maximal</text>
+    <text x="36" y="70" font-size="14" font-weight="700" fill="#B0294A">Courant max (A) = taux de C × capacité (Ah)</text>
+    <text x="36" y="92" font-size="13" font-weight="600" fill="#5B6B82">Ex. : 2200 mAh (2,2 Ah) à 25C → 25 × 2,2 = <tspan font-weight="800" fill="#0E2A47">55 A</tspan> en pointe. Charge usuelle à 1C, soit 2,2 A.</text>
+  </g>
+
+  <text x="64" y="700" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 11 — Fonctionnement du drone</text>
+</svg>

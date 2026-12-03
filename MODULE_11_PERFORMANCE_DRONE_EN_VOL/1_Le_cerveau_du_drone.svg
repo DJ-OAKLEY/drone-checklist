@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ce-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ce-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+    <marker id="ce-ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7E9AD0"/></marker>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ce-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Le « cerveau » du drone</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">SYSTÈME DE GESTION DE VOL &amp; CAPTEURS</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 11</text>
+
+  <!-- flow -->
+  <g transform="translate(64 150)">
+    <rect width="1072" height="150" rx="20" fill="#fff" filter="url(#ce-sh)"/>
+    <g transform="translate(120 75)">
+      <rect x="-80" y="-44" width="160" height="88" rx="14" fill="#DEF6FA"/>
+      <text x="0" y="-8" font-size="14" font-weight="800" fill="#0597AE" text-anchor="middle">Capteurs</text>
+      <text x="0" y="14" font-size="11.5" font-weight="600" fill="#37496A" text-anchor="middle">position, altitude,</text>
+      <text x="0" y="30" font-size="11.5" font-weight="600" fill="#37496A" text-anchor="middle">vitesse</text>
+    </g>
+    <line x1="210" y1="75" x2="320" y2="75" stroke="#7E9AD0" stroke-width="3" marker-end="url(#ce-ar)"/>
+    <g transform="translate(440 75)">
+      <rect x="-90" y="-48" width="180" height="96" rx="14" fill="#1E5BD6"/>
+      <g transform="translate(0 -14)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-12" width="32" height="24" rx="4"/><line x1="-16" y1="-4" x2="-22" y2="-4"/><line x1="-16" y1="4" x2="-22" y2="4"/><line x1="16" y1="-4" x2="22" y2="-4"/><line x1="16" y1="4" x2="22" y2="4"/><line x1="-6" y1="-12" x2="-6" y2="-18"/><line x1="6" y1="-12" x2="6" y2="-18"/></g>
+      <text x="0" y="28" font-size="13.5" font-weight="800" fill="#fff" text-anchor="middle">Gestion de vol</text>
+    </g>
+    <line x1="560" y1="75" x2="670" y2="75" stroke="#7E9AD0" stroke-width="3" marker-end="url(#ce-ar)"/>
+    <g transform="translate(800 75)">
+      <rect x="-90" y="-44" width="180" height="88" rx="14" fill="#DFF3E5"/>
+      <text x="0" y="-8" font-size="14" font-weight="800" fill="#13863B" text-anchor="middle">Moteurs / gouvernes</text>
+      <text x="0" y="16" font-size="11.5" font-weight="600" fill="#37496A" text-anchor="middle">stabiliser &amp; diriger</text>
+    </g>
+    <text x="970" y="80" font-size="12.5" font-weight="700" fill="#5E84C4">en continu</text>
+  </g>
+
+  <!-- two modes -->
+  <g transform="translate(64 320)">
+    <rect width="524" height="120" rx="20" fill="#fff" filter="url(#ce-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#F59E0B"/>
+    <text x="36" y="42" font-size="16" font-weight="800" fill="#0E2A47">Système basique</text>
+    <text x="36" y="72" font-size="13" font-weight="600" fill="#37496A">Relaie les commandes sans stabilisation</text>
+    <text x="36" y="92" font-size="13" font-weight="800" fill="#B5780C">auto : c'est l'opérateur qui stabilise.</text>
+  </g>
+  <g transform="translate(612 320)">
+    <rect width="524" height="120" rx="20" fill="#fff" filter="url(#ce-sh)"/>
+    <rect width="10" height="120" rx="5" fill="#16A34A"/>
+    <text x="36" y="42" font-size="16" font-weight="800" fill="#0E2A47">Système stabilisé</text>
+    <text x="36" y="72" font-size="13" font-weight="600" fill="#37496A">Stabilisation automatique grâce à</text>
+    <text x="36" y="92" font-size="13" font-weight="800" fill="#0F7A37">l'IMU (centrale inertielle).</text>
+  </g>
+
+  <!-- key sensors -->
+  <text x="64" y="478" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">LES CAPTEURS CLÉS</text>
+  <g transform="translate(64 494)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#ce-sh)"/>
+    <circle cx="58" cy="50" r="26" fill="#DCE9FF"/>
+    <g transform="translate(58 50)" fill="none" stroke="#1E5BD6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="14"/><path d="M-14 0 h28 M0 -14 a20 14 0 0 1 0 28 a20 14 0 0 1 0 -28"/></g>
+    <text x="100" y="42" font-size="16" font-weight="800" fill="#0E2A47">IMU</text>
+    <text x="100" y="66" font-size="12" font-weight="600" fill="#5B6B82">Centrale inertielle : position,</text>
+    <text x="100" y="84" font-size="12" font-weight="600" fill="#5B6B82">mouvements &amp; variations.</text>
+  </g>
+  <g transform="translate(427 494)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#ce-sh)"/>
+    <circle cx="58" cy="50" r="26" fill="#DEF6FA"/>
+    <g transform="translate(58 50)" fill="none" stroke="#0597AE" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 14 C-10 4 -14 -10 0 -14 C14 -10 10 4 0 14 z"/><circle cx="0" cy="-4" r="3"/></g>
+    <text x="100" y="42" font-size="16" font-weight="800" fill="#0E2A47">GNSS / GPS</text>
+    <text x="100" y="66" font-size="12" font-weight="600" fill="#5B6B82">Localisation précise &amp; distance</text>
+    <text x="100" y="84" font-size="12" font-weight="600" fill="#5B6B82">au point de départ.</text>
+  </g>
+  <g transform="translate(790 494)">
+    <rect width="346" height="120" rx="18" fill="#fff" filter="url(#ce-sh)"/>
+    <circle cx="58" cy="50" r="26" fill="#DFF3E5"/>
+    <g transform="translate(58 50)" fill="none" stroke="#13863B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="13"/><line x1="0" y1="0" x2="0" y2="-8"/><line x1="0" y1="0" x2="6" y2="3"/></g>
+    <text x="100" y="42" font-size="16" font-weight="800" fill="#0E2A47">Baromètre</text>
+    <text x="100" y="66" font-size="12" font-weight="600" fill="#5B6B82">Altitude — plus fiable que</text>
+    <text x="100" y="84" font-size="12" font-weight="800" fill="#0F7A37">le GNSS pour la hauteur.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="638" width="1072" height="56" rx="16" fill="#0E2A47"/>
+  <text x="600" y="673" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">En vol libre (voilure fixe), le programme est figé : seule reste une commande d'arrêt d'urgence.</text>
+
+  <text x="64" y="734" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 11 — Fonctionnement du drone</text>
+</svg>

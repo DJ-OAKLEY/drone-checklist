@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="pr-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="pr-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#pr-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Selon votre usage du drone</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">RÉCRÉATIF · PROFESSIONNEL · TRANSPORT</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 8</text>
+
+  <!-- récréatif -->
+  <g transform="translate(64 144)">
+    <rect width="346" height="330" rx="20" fill="#fff" filter="url(#pr-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H326 A20 20 0 0 1 346 20 V72 H0 Z" fill="#16A34A"/>
+    <g transform="translate(40 36)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 14 C-10 4 -14 -10 0 -14 C14 -10 10 4 0 14 z"/></g>
+    <text x="74" y="44" font-size="20" font-weight="800" fill="#fff">Récréatif</text>
+
+    <text x="32" y="116" font-size="15" font-weight="800" fill="#0E2A47">Assurance habitation</text>
+    <text x="32" y="146" font-size="13.5" font-weight="600" fill="#37496A">Vérifier les clauses pour le vol</text>
+    <text x="32" y="166" font-size="13.5" font-weight="600" fill="#37496A">de loisir.</text>
+
+    <rect x="32" y="194" width="282" height="110" rx="12" fill="#E7F4EC"/>
+    <text x="52" y="222" font-size="13.5" font-weight="800" fill="#0F7A37">Souvent incluse…</text>
+    <text x="52" y="248" font-size="12.5" font-weight="600" fill="#37496A">RC + non-vie peuvent figurer</text>
+    <text x="52" y="268" font-size="12.5" font-weight="600" fill="#37496A">dans l'habitation, mais avec</text>
+    <text x="52" y="288" font-size="12.5" font-weight="800" fill="#0F7A37">des limites pour les drones.</text>
+  </g>
+
+  <!-- professionnel -->
+  <g transform="translate(427 144)">
+    <rect width="346" height="330" rx="20" fill="#fff" filter="url(#pr-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H326 A20 20 0 0 1 346 20 V72 H0 Z" fill="#1E5BD6"/>
+    <g transform="translate(40 36)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-7" width="26" height="18" rx="2"/><path d="M-5 -7 V-12 a3 3 0 0 1 3 -3 h4 a3 3 0 0 1 3 3 V-7"/></g>
+    <text x="74" y="44" font-size="20" font-weight="800" fill="#fff">Professionnel</text>
+
+    <text x="32" y="116" font-size="15" font-weight="800" fill="#0E2A47">Vols rémunérés</text>
+    <text x="32" y="146" font-size="13.5" font-weight="600" fill="#37496A">L'habitation ne s'applique</text>
+    <text x="32" y="166" font-size="13.5" font-weight="800" fill="#B0294A">généralement pas.</text>
+
+    <rect x="32" y="194" width="282" height="110" rx="12" fill="#EAF1FF"/>
+    <text x="52" y="222" font-size="13.5" font-weight="800" fill="#15409A">Assurance professionnelle</text>
+    <text x="52" y="248" font-size="12.5" font-weight="600" fill="#37496A">Obligatoire pour couvrir une</text>
+    <text x="52" y="268" font-size="12.5" font-weight="600" fill="#37496A">activité rémunérée.</text>
+    <text x="52" y="288" font-size="12.5" font-weight="800" fill="#15409A">Vérifier ses limitations.</text>
+  </g>
+
+  <!-- transport -->
+  <g transform="translate(790 144)">
+    <rect width="346" height="330" rx="20" fill="#fff" filter="url(#pr-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H326 A20 20 0 0 1 346 20 V72 H0 Z" fill="#F59E0B"/>
+    <g transform="translate(40 36)" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 8 V-6 h18 v14 M3 -2 h8 l4 5 v5 h-12 M-15 8 h2 M13 8 h2"/><circle cx="-9" cy="9" r="3"/><circle cx="9" cy="9" r="3"/></g>
+    <text x="74" y="44" font-size="20" font-weight="800" fill="#fff">Transport</text>
+
+    <text x="32" y="116" font-size="15" font-weight="800" fill="#0E2A47">Drone confié à un transporteur</text>
+    <text x="32" y="146" font-size="13.5" font-weight="600" fill="#37496A">En cas de dommage, indemnité</text>
+    <text x="32" y="166" font-size="13.5" font-weight="800" fill="#B5780C">calculée au poids seulement.</text>
+
+    <rect x="32" y="194" width="282" height="110" rx="12" fill="#FCF3DF"/>
+    <text x="52" y="222" font-size="13.5" font-weight="800" fill="#B5780C">Assurance transport</text>
+    <text x="52" y="248" font-size="12.5" font-weight="600" fill="#37496A">Via le transporteur ou un</text>
+    <text x="52" y="268" font-size="12.5" font-weight="600" fill="#37496A">assureur. Souvent incluse</text>
+    <text x="52" y="288" font-size="12.5" font-weight="800" fill="#B5780C">dans l'assurance pro.</text>
+  </g>
+
+  <!-- choisir banner -->
+  <text x="64" y="522" font-size="15" font-weight="800" fill="#5B6B82" letter-spacing="1">BIEN CHOISIR SA COMPAGNIE</text>
+  <g transform="translate(64 538)">
+    <rect width="1072" height="92" rx="20" fill="#fff" filter="url(#pr-sh)"/>
+    <g font-size="13.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 40)"><circle cx="8" cy="-4" r="5" fill="#1E5BD6"/><text x="22" y="0">Comparer les conditions</text></g>
+      <g transform="translate(310 40)"><circle cx="8" cy="-4" r="5" fill="#1E5BD6"/><text x="22" y="0">Restrictions « drones »</text></g>
+      <g transform="translate(580 40)"><circle cx="8" cy="-4" r="5" fill="#1E5BD6"/><text x="22" y="0">Plafonds &amp; franchises</text></g>
+      <g transform="translate(850 40)"><circle cx="8" cy="-4" r="5" fill="#1E5BD6"/><text x="22" y="0">Portée à l'étranger</text></g>
+      <g transform="translate(40 72)"><text x="0" y="0" font-size="12.5" font-weight="600" fill="#5B6B82">Vérifier aussi la réglementation du pays de vol, en plus de la portée géographique du contrat.</text></g>
+    </g>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="650" width="1072" height="56" rx="16" fill="#0E2A47"/>
+  <text x="600" y="685" font-size="15.5" font-weight="700" fill="#EAF1FF" text-anchor="middle">La bonne assurance, c'est la tranquillité d'esprit — adaptée à votre usage réel du drone.</text>
+
+  <text x="64" y="752" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 8 — Assurances</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="rc-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="rc-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#rc-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">La télécommande &amp; la radio</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">LE LIEN ENTRE LE PILOTE ET SON DRONE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 6</text>
+
+  <!-- frequencies -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">FRÉQUENCE : VITESSE vs PORTÉE</text>
+  <g transform="translate(64 162)">
+    <rect width="524" height="180" rx="18" fill="#fff" filter="url(#rc-sh)"/>
+    <rect width="10" height="180" rx="5" fill="#1E5BD6"/>
+    <text x="40" y="56" font-size="28" font-weight="800" fill="#15409A">2,4 GHz</text>
+    <text x="40" y="84" font-size="13.5" font-weight="600" fill="#37496A">Portée plus longue, débit plus lent.</text>
+    <rect x="40" y="100" width="444" height="40" rx="10" fill="#EAF1FF"/>
+    <text x="60" y="125" font-size="13" font-weight="700" fill="#15409A">Vidéo HD jusqu'à 4 km · 125 mW (limite légale)</text>
+    <text x="40" y="166" font-size="12.5" font-weight="600" fill="#5B6B82">Mêmes bandes que le WiFi → risque d'interférence.</text>
+  </g>
+  <g transform="translate(612 162)">
+    <rect width="524" height="180" rx="18" fill="#fff" filter="url(#rc-sh)"/>
+    <rect width="10" height="180" rx="5" fill="#06B6D4"/>
+    <text x="40" y="56" font-size="28" font-weight="800" fill="#0597AE">5,8 GHz</text>
+    <text x="40" y="84" font-size="13.5" font-weight="600" fill="#37496A">Débit plus rapide, portée plus courte.</text>
+    <rect x="40" y="100" width="444" height="40" rx="10" fill="#E2F6F9"/>
+    <text x="60" y="125" font-size="13" font-weight="700" fill="#0597AE">Plus la fréquence est haute → plus rapide mais plus court</text>
+    <text x="40" y="166" font-size="12.5" font-weight="600" fill="#5B6B82">Alternative : liaison 4G ou ordinateur dans certains cas.</text>
+  </g>
+
+  <!-- antenna + line of sight -->
+  <g transform="translate(64 368)">
+    <rect width="524" height="246" rx="20" fill="#fff" filter="url(#rc-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V64 H0 Z" fill="#15409A"/>
+    <text x="32" y="42" font-size="19" font-weight="800" fill="#fff">Bien orienter l'antenne</text>
+
+    <!-- diagram -->
+    <g transform="translate(110 160)">
+      <!-- controller -->
+      <rect x="-30" y="-10" width="50" height="34" rx="6" fill="#EAF0F8" stroke="#C7D6EC" stroke-width="2"/>
+      <line x1="10" y1="-10" x2="40" y2="-44" stroke="#1E5BD6" stroke-width="6" stroke-linecap="round"/>
+      <text x="-4" y="48" font-size="11" font-weight="700" fill="#5B6B82" text-anchor="middle">le flanc vers le drone</text>
+      <!-- waves -->
+      <g stroke="#16A34A" stroke-width="2.6" fill="none" opacity="0.8"><path d="M52 -40 q14 8 0 24"/><path d="M62 -48 q22 14 0 40"/></g>
+      <!-- drone -->
+      <g transform="translate(150 -36)">
+        <line x1="-14" y1="-5" x2="14" y2="5" stroke="#15409A" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="-5" x2="-14" y2="5" stroke="#15409A" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="-14" cy="-5" r="5" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.6"/><circle cx="14" cy="-5" r="5" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.6"/><circle cx="-14" cy="5" r="5" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.6"/><circle cx="14" cy="5" r="5" fill="#BBD2F7" stroke="#1E5BD6" stroke-width="1.6"/>
+        <rect x="-7" y="-4" width="14" height="8" rx="2" fill="#15409A"/>
+      </g>
+    </g>
+    <g transform="translate(300 96)" font-size="13.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(0 16)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="20" y="0">Le flanc vers le drone</text></g>
+      <g transform="translate(0 50)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="20" y="0">Pas l'extrémité (peu efficace)</text></g>
+      <g transform="translate(0 84)"><circle cx="6" cy="-4" r="5" fill="#1E5BD6"/><text x="20" y="0">Crucial en vol longue portée</text></g>
+    </g>
+  </g>
+
+  <!-- line of sight + RTH -->
+  <g transform="translate(612 368)">
+    <rect width="524" height="246" rx="20" fill="#0E2A47" filter="url(#rc-sh)"/>
+    <text x="32" y="50" font-size="19" font-weight="800" fill="#fff">Garder la ligne de vue</text>
+    <text x="32" y="82" font-size="14" font-weight="600" fill="#CFE0FF">Les obstacles dégradent le signal GHz —</text>
+    <text x="32" y="104" font-size="14" font-weight="600" fill="#CFE0FF">surtout sur longue distance.</text>
+    <rect x="32" y="128" width="460" height="86" rx="14" fill="#16314F"/>
+    <g transform="translate(72 171)" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 12 h24 M0 12 V-12 M-7 -5 L0 -12 L7 -5"/></g>
+    <text x="112" y="162" font-size="15" font-weight="800" fill="#fff">Liaison perdue ?</text>
+    <text x="112" y="184" font-size="13" font-weight="600" fill="#CFE0FF">Retour automatique &amp; atterrissage</text>
+    <text x="112" y="204" font-size="13" font-weight="600" fill="#CFE0FF">(souvent activé par défaut).</text>
+  </g>
+
+  <text x="64" y="666" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 6 — Introduction aux UAS</text>
+</svg>

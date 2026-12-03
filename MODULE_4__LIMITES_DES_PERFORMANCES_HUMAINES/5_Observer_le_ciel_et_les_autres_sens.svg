@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="ci-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="ci-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#ci-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Observer le ciel &amp; les autres sens</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">PERCEVOIR SON ENVIRONNEMENT DE VOL</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 4</text>
+
+  <!-- LEFT : balayage -->
+  <g transform="translate(64 144)">
+    <rect width="512" height="380" rx="20" fill="#fff" filter="url(#ci-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V64 H0 Z" fill="#1E5BD6"/>
+    <text x="32" y="40" font-size="20" font-weight="800" fill="#fff">Balayer le ciel</text>
+
+    <rect x="32" y="84" width="448" height="128" rx="14" fill="#EAF1FF"/>
+    <polyline points="92,120 200,108 300,150 408,116" fill="none" stroke="#1E5BD6" stroke-width="2.4" stroke-dasharray="4 6"/>
+    <g fill="#1E5BD6"><circle cx="92" cy="120" r="6"/><circle cx="200" cy="108" r="6"/><circle cx="300" cy="150" r="6"/><circle cx="408" cy="116" r="6"/></g>
+    <g transform="translate(250 178)">
+      <line x1="-14" y1="-5" x2="14" y2="5" stroke="#15409A" stroke-width="2.6" stroke-linecap="round"/><line x1="14" y1="-5" x2="-14" y2="5" stroke="#15409A" stroke-width="2.6" stroke-linecap="round"/>
+      <rect x="-7" y="-4" width="14" height="8" rx="2" fill="#15409A"/>
+    </g>
+    <text x="250" y="200" font-size="11.5" font-weight="700" fill="#5E84C4" text-anchor="middle">points distincts · pas un balayage continu</text>
+
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 250)"><circle cx="6" cy="-5" r="5" fill="#1E5BD6"/><text x="22" y="0">Fixer des points distincts du ciel</text></g>
+      <g transform="translate(40 286)"><circle cx="6" cy="-5" r="5" fill="#1E5BD6"/><text x="22" y="0">Alterner drone ↔ instruments ↔ ciel</text></g>
+      <g transform="translate(40 322)"><circle cx="6" cy="-5" r="5" fill="#1E5BD6"/><text x="22" y="0">Repérer tôt : un aéronef va vite</text></g>
+    </g>
+  </g>
+
+  <!-- RIGHT : autres sens -->
+  <g transform="translate(624 144)">
+    <rect width="512" height="380" rx="20" fill="#fff" filter="url(#ci-sh)"/>
+    <path d="M0 20 A20 20 0 0 1 20 0 H492 A20 20 0 0 1 512 20 V64 H0 Z" fill="#06B6D4"/>
+    <text x="32" y="40" font-size="20" font-weight="800" fill="#fff">Les autres sens</text>
+
+    <g transform="translate(40 100)">
+      <circle cx="28" cy="20" r="28" fill="#DEF6FA"/>
+      <g transform="translate(28 20)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 8 a12 12 0 1 1 18 6 c-5 4 -4 8 -1 11"/><circle cx="-3" cy="2" r="3"/></g>
+      <text x="72" y="14" font-size="17" font-weight="800" fill="#0E2A47">Ouïe</text>
+      <text x="72" y="38" font-size="13" font-weight="600" fill="#5B6B82">Sirènes, aéronefs, oiseaux, bruits anormaux.</text>
+      <text x="72" y="56" font-size="13" font-weight="800" fill="#B0294A">Pas d'écouteurs en vol.</text>
+    </g>
+    <g transform="translate(40 192)">
+      <circle cx="28" cy="20" r="28" fill="#DEF6FA"/>
+      <g transform="translate(28 20)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 6 V-6 a3 3 0 0 1 6 0 V-2 M-6 -2 V-10 a3 3 0 0 1 6 0 V-2 M0 -2 V-9 a3 3 0 0 1 6 0 V-2 M6 -2 V-5 a3 3 0 0 1 6 0 V8 a10 10 0 0 1 -20 2 l-3 -6 a3 3 0 0 1 5 -3 z"/></g>
+      <text x="72" y="14" font-size="17" font-weight="800" fill="#0E2A47">Toucher</text>
+      <text x="72" y="38" font-size="13" font-weight="600" fill="#5B6B82">Vérifier la fixation des composants ;</text>
+      <text x="72" y="56" font-size="13" font-weight="600" fill="#5B6B82">la radio peut vibrer pour alerter.</text>
+    </g>
+    <g transform="translate(40 284)">
+      <circle cx="28" cy="20" r="28" fill="#DEF6FA"/>
+      <g transform="translate(28 20)" fill="none" stroke="#0597AE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 -14 V-2 a8 8 0 1 1 -8 8 h3"/><path d="M-3 14 a6 6 0 0 0 10 0"/></g>
+      <text x="72" y="14" font-size="17" font-weight="800" fill="#0E2A47">Odorat</text>
+      <text x="72" y="38" font-size="13" font-weight="600" fill="#5B6B82">Détecter une odeur de brûlé soudaine —</text>
+      <text x="72" y="56" font-size="13" font-weight="600" fill="#5B6B82">signe d'un problème technique.</text>
+    </g>
+  </g>
+
+  <!-- illusions banner -->
+  <rect x="64" y="548" width="1072" height="92" rx="18" fill="#0E2A47" filter="url(#ci-sh)"/>
+  <g transform="translate(116 594)" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 0 Q0 -13 18 0 Q0 13 -18 0 z"/><circle cx="0" cy="0" r="5.5" fill="#FBBF24" stroke="none"/><line x1="-20" y1="-12" x2="20" y2="12" stroke-width="2.4"/></g>
+  <text x="158" y="588" font-size="18" font-weight="800" fill="#fff">Méfiez-vous des illusions d'optique</text>
+  <text x="158" y="616" font-size="14.5" font-weight="600" fill="#CFE0FF">Fatigue ou mauvaise visibilité → le cerveau interprète mal distances et situations. <tspan font-weight="800" fill="#7FE3F0">Soyez reposé.</tspan></text>
+
+  <text x="64" y="694" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 4 — Limites des performances humaines</text>
+</svg>

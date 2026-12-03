@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="'Montserrat','Segoe UI',system-ui,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="dp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/><stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <filter id="dp-sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#15409A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" rx="28" fill="url(#dp-bg)"/>
+
+  <text x="64" y="70" font-size="34" font-weight="800" fill="#0E2A47">Les données personnelles</text>
+  <text x="64" y="100" font-size="18" font-weight="600" fill="#1E5BD6" letter-spacing="1.2">TOUTE INFO LIÉE À UNE PERSONNE PHYSIQUE VIVANTE</text>
+  <text x="1136" y="70" font-size="14" font-weight="700" fill="#5E84C4" text-anchor="end">PrepaDrone · Module 7</text>
+
+  <!-- common data -->
+  <text x="64" y="146" font-size="15" font-weight="800" fill="#1E5BD6" letter-spacing="1">DONNÉES IDENTIFIANTES COURANTES</text>
+  <g transform="translate(64 162)">
+    <rect width="1072" height="190" rx="20" fill="#fff" filter="url(#dp-sh)"/>
+    <g font-size="14.5" font-weight="700" fill="#0E2A47">
+      <g transform="translate(40 60)"><circle cx="18" cy="0" r="18" fill="#EAF1FF"/><g transform="translate(18 0)" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round"><circle cx="0" cy="-3" r="4"/><path d="M-7 8 a7 7 0 0 1 14 0"/></g><text x="46" y="5">Nom &amp; prénom</text></g>
+      <g transform="translate(380 60)"><circle cx="18" cy="0" r="18" fill="#EAF1FF"/><g transform="translate(18 0)" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 8 C-8 0 -8 -8 0 -8 C8 -8 8 0 0 8 z"/><circle cx="0" cy="-3" r="2.5"/></g><text x="46" y="5">Adresse postale</text></g>
+      <g transform="translate(720 60)"><circle cx="18" cy="0" r="18" fill="#EAF1FF"/><g transform="translate(18 0)" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-6" width="18" height="12" rx="2"/><path d="M-9 -5 L0 2 L9 -5"/></g><text x="46" y="5">E-mail</text></g>
+      <g transform="translate(40 130)"><circle cx="18" cy="0" r="18" fill="#EAF1FF"/><g transform="translate(18 0)" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -9 a3 3 0 0 1 3 0 l2 5 l-3 2 a10 10 0 0 0 6 6 l2 -3 l5 2 a3 3 0 0 1 0 3 a4 4 0 0 1 -4 3 a18 18 0 0 1 -16 -16 a4 4 0 0 1 1 -2 z"/></g><text x="46" y="5">Téléphone</text></g>
+      <g transform="translate(380 130)"><circle cx="18" cy="0" r="18" fill="#EAF1FF"/><g transform="translate(18 0)" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="-10" y="-7" width="20" height="14" rx="2"/><circle cx="-4" cy="0" r="3"/><line x1="3" y1="-3" x2="8" y2="-3"/><line x1="3" y1="3" x2="8" y2="3"/></g><text x="46" y="5">N° d'identification</text></g>
+      <g transform="translate(720 130)"><circle cx="18" cy="0" r="18" fill="#EAF1FF"/><g transform="translate(18 0)" stroke="#1E5BD6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="9"/><circle cx="0" cy="0" r="3" fill="#1E5BD6" stroke="none"/></g><text x="46" y="5">Photos &amp; voix</text></g>
+    </g>
+  </g>
+
+  <!-- sensitive data -->
+  <text x="64" y="402" font-size="15" font-weight="800" fill="#B0294A" letter-spacing="1">DONNÉES SENSIBLES — PROTECTION RENFORCÉE</text>
+  <g transform="translate(64 418)">
+    <rect width="1072" height="150" rx="20" fill="#FBF1F3" filter="url(#dp-sh)"/>
+    <rect width="10" height="150" rx="5" fill="#E11D48"/>
+    <g font-size="15" font-weight="800" fill="#0E2A47" text-anchor="middle">
+      <g transform="translate(40 44)"><rect width="220" height="40" rx="20" fill="#FDE7EC"/><text x="110" y="26">Santé</text></g>
+      <g transform="translate(280 44)"><rect width="220" height="40" rx="20" fill="#FDE7EC"/><text x="110" y="26">Origine ethnique</text></g>
+      <g transform="translate(520 44)"><rect width="220" height="40" rx="20" fill="#FDE7EC"/><text x="110" y="26">Opinions politiques</text></g>
+      <g transform="translate(760 44)"><rect width="272" height="40" rx="20" fill="#FDE7EC"/><text x="136" y="26">Orientation sexuelle</text></g>
+    </g>
+    <text x="40" y="120" font-size="14" font-weight="700" fill="#B0294A">Collecte uniquement avec consentement explicite de la personne, ou si la loi l'autorise.</text>
+  </g>
+
+  <!-- closing -->
+  <rect x="64" y="588" width="1072" height="74" rx="16" fill="#0E2A47"/>
+  <g transform="translate(110 625)" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-3" r="11"/><line x1="8" y1="6" x2="16" y2="14"/></g>
+  <text x="148" y="620" font-size="16" font-weight="800" fill="#fff">Le critère clé</text>
+  <text x="148" y="646" font-size="14" font-weight="600" fill="#CFE0FF">Toute information permettant d'identifier une personne physique vivante est une donnée personnelle.</text>
+
+  <text x="64" y="710" font-size="14" font-weight="700" fill="#5E84C4">PrepaDrone · Module 7 — Intégrité &amp; protection des données</text>
+</svg>
