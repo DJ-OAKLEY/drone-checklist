@@ -4,4 +4,4 @@ compatibility_date = "2026-12-04"
 
 [[kv_namespaces]]
 binding = "DRONE_KV"
-id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+id = "3e992993b066464e8a01e13513f4758b"
