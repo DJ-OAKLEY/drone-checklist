@@ -1,0 +1,10 @@
+{
+  "name": "drone-checklist-api",
+  "description": "API Render sécurisée pour l'historique Dropbox",
+  "features": [
+    "OAuth Dropbox",
+    "Refresh token côté serveur",
+    "Historique JSON dans /drone/historique-vols.json",
+    "CORS limité au site GitHub Pages"
+  ]
+}

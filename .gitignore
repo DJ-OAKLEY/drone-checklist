@@ -1,2 +1,4 @@
-.DS_Store
-Thumbs.db
+# Secrets Render / OAuth
+server/.env
+server/.env.*
+
