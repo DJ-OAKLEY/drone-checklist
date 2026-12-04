@@ -1,4 +1,5 @@
-# Secrets Render / OAuth
+# Secrets Render / OAuth : ne jamais commiter les fichiers locaux.
 server/.env
 server/.env.*
-
+server/node_modules/
+server/.dropbox-token.enc

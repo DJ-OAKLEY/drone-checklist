@@ -1,5 +1,7 @@
-# Render secrets
+# Secrets et dépendances de l'API Render
 .env
 .env.*
 node_modules/
 npm-debug.log*
+.dropbox-token.enc
+*.tmp
