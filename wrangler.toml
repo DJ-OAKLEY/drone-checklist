@@ -1,0 +1,7 @@
+name = "drone-checklist-pages"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-04"
+
+[[kv_namespaces]]
+binding = "DRONE_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
