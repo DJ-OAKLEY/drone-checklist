@@ -14,7 +14,7 @@
 
   "vars": {
     "DROPBOX_REDIRECT_URI": "https://drone-checklist.juanito-lavergne.workers.dev/api/auth/callback",
-    "PUBLIC_URL": "https://drone-checklist.juanito-lavergne.workers.dev/"
+    "PUBLIC_URL": "https://drone-checklist.juanito-lavergne.workers.dev"
   },
 
   "observability": { "enabled": true }
