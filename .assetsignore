@@ -1,0 +1,9 @@
+.git
+.gitignore
+wrangler.jsonc
+wrangler.toml
+functions/
+server/
+node_modules
+.wrangler
+.dev.vars
