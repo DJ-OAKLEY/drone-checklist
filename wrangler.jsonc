@@ -1,8 +1,21 @@
 {
-  // ...
+  "name": "drone-checklist",
+  "compatibility_date": "2026-12-04",
+  "main": "./.wrangler/pages-functions/index.js",
+
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+
+  "kv_namespaces": [
+    { "binding": "DRONE_KV", "id": "3e992993b066464e8a01e13513f4758b" }
+  ],
+
   "vars": {
     "DROPBOX_REDIRECT_URI": "https://drone-checklist.juanito-lavergne.workers.dev/api/auth/callback",
     "PUBLIC_URL": "https://drone-checklist.juanito-lavergne.workers.dev/"
   },
-  // ...
+
+  "observability": { "enabled": true }
 }
