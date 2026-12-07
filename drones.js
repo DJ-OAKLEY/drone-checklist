@@ -141,4 +141,9 @@
 
   actualiserSelectionDrone();
   afficherDrones();
+
+  // Charger les champs et actions complémentaires du carnet une fois le DOM prêt.
+  const flightLogEnhancement = document.createElement("script");
+  flightLogEnhancement.src = "flight-log.js";
+  document.body.appendChild(flightLogEnhancement);
 })();
