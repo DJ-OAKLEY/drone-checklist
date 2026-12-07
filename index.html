@@ -26,7 +26,7 @@
       <button type="button" class="tab-button" data-tab="trainingTab" aria-selected="false">Formation A1-A3</button>
     </nav>
 
-    <!-- Onglet Checklist -->
+    <!-- ONGLET CHECKLIST -->
     <section id="checklistTab" class="tab-content active">
       <div class="checklist-grid">
         <article class="checklist-card checklist-phase phase-aircraft">
@@ -89,13 +89,22 @@
       <button type="button" class="btn-reset" id="resetChecklist">Réinitialiser toutes les cases</button>
     </section>
 
-    <!-- Onglet Historique -->
+    <!-- ONGLET HISTORIQUE -->
     <section id="flightsTab" class="tab-content">
       <article class="card">
-        <h2>Configuration Dropbox</h2>
-        <div class="form-grid"><div class="form-group full"><label for="dropboxToken">Token Dropbox *</label><input type="password" id="dropboxToken" placeholder="Collez votre token Dropbox ici" required><p class="save-info">ℹ️ Votre token est stocké localement et jamais envoyé à un serveur</p></div></div>
-        <div class="actions"><button type="button" id="saveToken">Enregistrer le token</button><button type="button" class="secondary" id="clearToken">Effacer le token</button></div>
+        <h2>Accès sécurisé</h2>
+        <p id="authStatus" role="status">Vérification de la session…</p>
+        <div id="loginPanel" class="form-grid">
+          <div class="form-group full"><label for="appPassword">Mot de passe de l'application</label><input id="appPassword" type="password" autocomplete="current-password"></div>
+          <div class="actions"><button type="button" id="loginButton">Se connecter</button></div>
+        </div>
+        <div class="actions" id="dropboxActions" hidden>
+          <button type="button" id="connectDropbox">Connecter Dropbox</button>
+          <button type="button" class="secondary" id="logoutButton">Se déconnecter</button>
+        </div>
+        <p class="save-info">Le mot de passe protège l'accès au carnet. Aucun token Dropbox n'est stocké dans ce navigateur.</p>
       </article>
+
       <article class="card">
         <h2>Enregistrer un vol</h2>
         <form id="flightForm">
@@ -106,33 +115,103 @@
             <div class="form-group"><label for="startTime">Début *</label><input type="time" id="startTime" required></div>
             <div class="form-group"><label for="endTime">Fin *</label><input type="time" id="endTime" required></div>
             <div class="form-group full"><label for="designation">Désignation *</label><input type="text" id="designation" placeholder="Ex. Inspection toiture..." required></div>
-            <div class="form-group full"><label for="comments">Commentaires</label><textarea id="comments" placeholder="Conditions météo, observations..."></textarea></div>
+            <div class="form-group"><label for="flightWeather">Conditions météo *</label>
+              <select id="flightWeather" required>
+                <option value="">-- Choisir --</option>
+                <option>Ensoleillé</option>
+                <option>Nuageux</option>
+                <option>Vent faible</option>
+                <option>Vent modéré</option>
+                <option>Vent fort</option>
+                <option>Pluie</option>
+                <option>Brouillard</option>
+                <option>Neige</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="flightDuration">Durée de vol *</label>
+              <select id="flightDuration" required>
+                <option value="">-- Choisir --</option>
+                <option value="5">5 min</option>
+                <option value="10">10 min</option>
+                <option value="15">15 min</option>
+                <option value="20">20 min</option>
+                <option value="25">25 min</option>
+                <option value="30">30 min</option>
+                <option value="35">35 min</option>
+                <option value="40">40 min</option>
+                <option value="45">45 min</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="flightPreChecklist">Checklist pré-vol</label>
+              <select id="flightPreChecklist"><option value="Conforme">Conforme</option><option value="Non Conforme">Non Conforme</option></select>
+            </div>
+            <div class="form-group"><label for="flightPostChecklist">Checklist post-vol</label>
+              <select id="flightPostChecklist"><option value="Conforme">Conforme</option><option value="Non Conforme">Non Conforme</option></select>
+            </div>
+            <div class="form-group"><label for="droneFlightCount">Nombre de vols pour ce drone</label><input id="droneFlightCount" type="text" value="0" readonly aria-live="polite"></div>
+            <div class="form-group"><label for="droneAverageDuration">Temps moyen des vols du drone</label><input id="droneAverageDuration" type="text" value="—" readonly aria-live="polite"></div>
+            <div class="form-group"><label for="droneTotalDuration">Temps total de vol du drone</label><input id="droneTotalDuration" type="text" value="0 min" readonly aria-live="polite"></div>
+            <div class="form-group full"><label for="comments">Commentaires</label><textarea id="comments" placeholder="Observations..."></textarea></div>
           </div>
-          <div class="actions"><button type="submit">Enregistrer le vol</button><button type="reset" class="secondary">Réinitialiser</button></div>
+          <div class="actions">
+            <button type="submit">Enregistrer le vol</button>
+            <button type="button" class="secondary" id="cancelFlightEdit" hidden>Annuler la modification</button>
+            <button type="reset" class="secondary">Réinitialiser</button>
+          </div>
           <p class="save-info">✓ Les données sont sauvegardées dans Dropbox</p>
         </form>
       </article>
+
       <article class="card">
         <h2>Historique de vol</h2>
-        <div id="loadingMessage" class="loading">Chargement...</div>
-        <div class="table-wrapper" id="tableContainer" style="display: none;"><table><thead><tr><th>Drone</th><th>N° Série</th><th>Lieu</th><th>Date</th><th>Début</th><th>Fin</th><th>Désignation</th><th>Commentaires</th><th>Action</th></tr></thead><tbody id="flightHistory"></tbody></table></div>
-        <div class="actions"><button type="button" class="danger" id="clearHistory">Effacer tout l'historique</button><button type="button" class="secondary" id="exportData">📥 Télécharger les données</button></div>
+        <div id="loadingMessage" class="loading" hidden>Chargement...</div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Drone</th><th>N° Série</th><th>Lieu</th><th>Date</th><th>Début</th><th>Fin</th>
+                <th>Désignation</th><th>Commentaires</th><th>Météo</th><th>Pré-vol</th><th>Post-vol</th>
+                <th>Durée</th><th>Nb vols drone</th><th>Temps moyen drone</th><th>Temps total drone</th><th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="flightHistory"></tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <button type="button" class="danger" id="clearHistory">Effacer tout l'historique</button>
+          <button type="button" class="secondary" id="exportData">📥 Télécharger les données</button>
+        </div>
       </article>
     </section>
 
-    <!-- Onglet Mes drones -->
+    <!-- ONGLET MES DRONES -->
     <section id="dronesTab" class="tab-content">
       <article class="card">
         <h2>Ajouter un drone</h2>
         <form id="droneForm">
-          <div class="form-grid"><div class="form-group"><label for="droneRegistryBrand">Marque *</label><input type="text" id="droneRegistryBrand" placeholder="Ex. DJI" required></div><div class="form-group"><label for="droneRegistryModel">Modèle *</label><input type="text" id="droneRegistryModel" placeholder="Ex. Air 3S" required></div><div class="form-group"><label for="droneRegistrySerial">N° de série *</label><input type="text" id="droneRegistrySerial" required></div><div class="form-group full"><label for="droneRegistryNotes">Notes</label><textarea id="droneRegistryNotes" placeholder="Informations complémentaires..."></textarea></div></div>
+          <div class="form-grid">
+            <div class="form-group"><label for="droneRegistryBrand">Marque *</label><input type="text" id="droneRegistryBrand" placeholder="Ex. DJI" required></div>
+            <div class="form-group"><label for="droneRegistryModel">Modèle *</label><input type="text" id="droneRegistryModel" placeholder="Ex. Air 3S" required></div>
+            <div class="form-group"><label for="droneRegistrySerial">N° de série *</label><input type="text" id="droneRegistrySerial" required></div>
+            <div class="form-group full"><label for="droneRegistryNotes">Notes</label><textarea id="droneRegistryNotes" placeholder="Informations complémentaires..."></textarea></div>
+          </div>
           <div class="actions"><button type="submit">Ajouter le drone</button><button type="reset" class="secondary">Réinitialiser</button></div>
         </form>
       </article>
-      <article class="card"><h2>Mes drones</h2><p id="emptyDrones" class="empty-message">Aucun drone enregistré.</p><div class="table-wrapper"><table><thead><tr><th>Marque</th><th>Modèle</th><th>N° de série</th><th>Notes</th><th>Action</th></tr></thead><tbody id="droneList"></tbody></table></div></article>
+      <article class="card">
+        <h2>Mes drones</h2>
+        <p id="emptyDrones" class="empty-message">Aucun drone enregistré.</p>
+        <div class="table-wrapper">
+          <table>
+            <thead><tr><th>Marque</th><th>Modèle</th><th>N° de série</th><th>Notes</th><th>Action</th></tr></thead>
+            <tbody id="droneList"></tbody>
+          </table>
+        </div>
+      </article>
     </section>
 
-    <!-- Onglet Formation : créé uniquement dans index.html -->
+    <!-- ONGLET FORMATION : contenu généré par formation.js -->
     <section id="trainingTab" class="tab-content" aria-labelledby="trainingTitle"></section>
   </main>
 
