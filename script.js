@@ -394,9 +394,9 @@ form.addEventListener("submit", async event => {
   const heureDebut = document.getElementById("startTime").value;
   const heureFin = document.getElementById("endTime").value;
 
-  if (heureFin && heureFin <= heureDebut) {
-    return alert("L'heure de fin doit être postérieure à l'heure de début.");
-  }
+ if (heureFin && heureFin <= heureDebut) {
+  return alert("L'heure de fin doit être postérieure à l'heure de début.");
+}
 
   const vol = {
     droneBrand: selectedDrone.dataset.brand,
