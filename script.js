@@ -21,13 +21,16 @@ let flights = [];
 let authenticated = false;
 let editingIndex = null;
 
-/* Tous les appels API sont same-origin : la session est uniquement dans un cookie HttpOnly. */
 async function api(path, options = {}) {
   const response = await fetch(path, {
     ...options,
     credentials: "same-origin",
-    headers: { ...(options.body ? { "Content-Type": "application/json" } : {}), ...(options.headers || {}) }
+    headers: {
+      ...(options.body ? { "Content-Type": "application/json" } : {}),
+      ...(options.headers || {})
+    }
   });
+
   const data = response.status === 204 ? {} : await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(data.error || `Erreur serveur ${response.status}`);
   return data;
@@ -37,28 +40,40 @@ async function api(path, options = {}) {
 tabButtons.forEach(button => {
   button.addEventListener("click", () => {
     const targetId = button.dataset.tab;
+
     tabButtons.forEach(btn => {
       const selected = btn === button;
       btn.classList.toggle("active", selected);
       btn.setAttribute("aria-selected", String(selected));
     });
-    tabContents.forEach(content => content.classList.toggle("active", content.id === targetId));
+
+    tabContents.forEach(content => {
+      content.classList.toggle("active", content.id === targetId);
+    });
+
     if (targetId === "flightsTab") chargerVols();
   });
 });
 
-/* CHECKLIST (sans stockage : les cases sont remises à zéro au rechargement) */
+/* CHECKLIST */
 document.querySelectorAll("[data-action]").forEach(button => {
   button.addEventListener("click", () => {
     const checked = button.dataset.action === "select";
-    document.querySelectorAll(`.checklist[data-card="${button.dataset.card}"] input[type="checkbox"]`)
-      .forEach(input => { input.checked = checked; });
+    document
+      .querySelectorAll(`.checklist[data-card="${button.dataset.card}"] input[type="checkbox"]`)
+      .forEach(input => {
+        input.checked = checked;
+      });
   });
 });
 
 resetChecklistButton.addEventListener("click", () => {
   if (!confirm("Décocher toutes les cases ?")) return;
-  document.querySelectorAll('.checklist input[type="checkbox"]').forEach(input => { input.checked = false; });
+
+  document.querySelectorAll('.checklist input[type="checkbox"]').forEach(input => {
+    input.checked = false;
+  });
+
   afficherSucces("Checklist réinitialisée.");
 });
 
@@ -70,33 +85,56 @@ function afficherSucces(message) {
 }
 
 function securiserTexte(texte) {
-  return String(texte ?? "-").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#039;");
+  return String(texte ?? "-")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
 }
 
 function dureeVol(vol) {
   const savedDuration = Number(vol.flightDurationMinutes);
   if (Number.isFinite(savedDuration) && savedDuration > 0) return savedDuration;
+
   if (!vol.heureDebut || !vol.heureFin) return 0;
+
   const [startHour, startMinute] = vol.heureDebut.split(":").map(Number);
   const [endHour, endMinute] = vol.heureFin.split(":").map(Number);
   const minutes = (endHour * 60 + endMinute) - (startHour * 60 + startMinute);
+
   return minutes > 0 ? minutes : 0;
 }
 
 function statsDrone(serial, omitIndex = null) {
-  const droneFlights = flights.filter((vol, index) => index !== omitIndex && String(vol.droneSerial || "") === String(serial || ""));
-  const total = droneFlights.reduce((sum, vol) => sum + dureeVol(vol), 0);
-  return { count: droneFlights.length, total };
+  const droneFlights = flights.filter(
+    (vol, index) =>
+      index !== omitIndex &&
+      String(vol.droneSerial || "") === String(serial || "")
+  );
+
+  return {
+    count: droneFlights.length,
+    total: droneFlights.reduce((sum, vol) => sum + dureeVol(vol), 0)
+  };
 }
 
 function afficherTemps(minutes) {
   if (!minutes) return "0 min";
+
   const hours = Math.floor(minutes / 60);
   const remainder = minutes % 60;
+
   return hours ? `${hours} h ${remainder} min` : `${remainder} min`;
 }
 
-/* Statistiques du formulaire : le vol en cours de saisie est inclus. */
+function notifierMiseAJourVols() {
+  document.dispatchEvent(
+    new CustomEvent("flights-updated", { detail: { flights } })
+  );
+}
+
+/* Statistiques du formulaire */
 function actualiserStatsForm() {
   const serial = droneSelect.value;
   const stats = statsDrone(serial, editingIndex);
@@ -106,7 +144,8 @@ function actualiserStatsForm() {
 
   document.getElementById("droneFlightCount").value = String(count);
   document.getElementById("droneTotalDuration").value = afficherTemps(total);
-  document.getElementById("droneAverageDuration").value = count ? afficherTemps(Math.round(total / count)) : "—";
+  document.getElementById("droneAverageDuration").value =
+    count && total ? afficherTemps(Math.round(total / count)) : "—";
 }
 
 form.addEventListener("change", actualiserStatsForm);
@@ -114,20 +153,35 @@ form.addEventListener("change", actualiserStatsForm);
 /* SESSION */
 function afficherEtatSession(isAuthenticated, message = "") {
   authenticated = isAuthenticated;
-  authStatus.textContent = message || (authenticated ? "Session ouverte." : "Connectez-vous pour accéder au carnet de vols.");
+  authStatus.textContent =
+    message ||
+    (authenticated
+      ? "Session ouverte."
+      : "Connectez-vous pour accéder au carnet de vols.");
+
   loginPanel.hidden = authenticated;
   dropboxActions.hidden = !authenticated;
-  form.querySelectorAll("input, select, textarea, button").forEach(control => { control.disabled = !authenticated; });
-  document.dispatchEvent(new CustomEvent("session-changed", { detail: { authenticated } }));
+
+  form.querySelectorAll("input, select, textarea, button").forEach(control => {
+    control.disabled = !authenticated;
+  });
+
+  document.dispatchEvent(
+    new CustomEvent("session-changed", {
+      detail: { authenticated }
+    })
+  );
 }
 
 async function verifierSession() {
   try {
     const status = await api("/api/auth/status");
     afficherEtatSession(status.authenticated);
+
     if (!status.authenticated) return;
 
     await chargerVols();
+
     try {
       const dropbox = await api("/api/auth/dropbox/status");
       authStatus.textContent = dropbox.connected
@@ -144,8 +198,13 @@ async function verifierSession() {
 document.getElementById("loginButton").addEventListener("click", async () => {
   const password = passwordInput.value;
   if (!password) return alert("Saisissez le mot de passe de l'application.");
+
   try {
-    await api("/api/auth/login", { method: "POST", body: JSON.stringify({ password }) });
+    await api("/api/auth/login", {
+      method: "POST",
+      body: JSON.stringify({ password })
+    });
+
     passwordInput.value = "";
     await verifierSession();
   } catch (error) {
@@ -167,26 +226,35 @@ document.getElementById("logoutButton").addEventListener("click", async () => {
   } catch (error) {
     console.warn(error);
   }
+
   annulerModification();
   flights = [];
+  notifierMiseAJourVols();
   afficherEtatSession(false, "Vous êtes déconnecté.");
-  historyBody.innerHTML = '<tr><td colspan="16" class="empty-message">Connectez-vous pour afficher l\'historique.</td></tr>';
+  historyBody.innerHTML =
+    '<tr><td colspan="16" class="empty-message">Connectez-vous pour afficher l’historique.</td></tr>';
 });
 
 /* HISTORIQUE */
 async function chargerVols() {
   if (!authenticated) {
-    historyBody.innerHTML = '<tr><td colspan="16" class="empty-message">Connectez-vous pour afficher l\'historique.</td></tr>';
+    historyBody.innerHTML =
+      '<tr><td colspan="16" class="empty-message">Connectez-vous pour afficher l’historique.</td></tr>';
     return;
   }
+
   loadingMessage.hidden = false;
+
   try {
-    flights = await api("/api/flights");
+    const loaded = await api("/api/flights");
+    flights = Array.isArray(loaded) ? loaded : [];
     afficherVols();
     actualiserStatsForm();
+    notifierMiseAJourVols();
   } catch (error) {
     console.error(error);
-    historyBody.innerHTML = `<tr><td colspan="16" class="empty-message">${securiserTexte(error.message)}</td></tr>`;
+    historyBody.innerHTML =
+      `<tr><td colspan="16" class="empty-message">${securiserTexte(error.message)}</td></tr>`;
   } finally {
     loadingMessage.hidden = true;
   }
@@ -194,22 +262,26 @@ async function chargerVols() {
 
 function afficherVols() {
   historyBody.replaceChildren();
+
   if (!flights.length) {
-    historyBody.innerHTML = '<tr><td colspan="16" class="empty-message">Aucun vol enregistré.</td></tr>';
+    historyBody.innerHTML =
+      '<tr><td colspan="16" class="empty-message">Aucun vol enregistré.</td></tr>';
     return;
   }
 
   flights.forEach((vol, index) => {
     const row = document.createElement("tr");
     const stats = statsDrone(vol.droneSerial);
-    const drone = `${securiserTexte(vol.droneBrand || "-")} ${securiserTexte(vol.droneModel || "-")}`;
+    const drone =
+      `${securiserTexte(vol.droneBrand || "-")} ${securiserTexte(vol.droneModel || "-")}`;
+
     const values = [
       `<strong>${drone}</strong>`,
       `<code>${securiserTexte(vol.droneSerial)}</code>`,
       securiserTexte(vol.lieu),
       securiserTexte(vol.date),
       securiserTexte(vol.heureDebut),
-      securiserTexte(vol.heureFin),
+      securiserTexte(vol.heureFin || "—"),
       securiserTexte(vol.designation),
       securiserTexte(vol.commentaires || "—"),
       securiserTexte(vol.weather || "—"),
@@ -217,7 +289,11 @@ function afficherVols() {
       securiserTexte(vol.postflightChecklist || "—"),
       securiserTexte(afficherTemps(dureeVol(vol))),
       securiserTexte(stats.count),
-      securiserTexte(stats.count ? afficherTemps(Math.round(stats.total / stats.count)) : "—"),
+      securiserTexte(
+        stats.count && stats.total
+          ? afficherTemps(Math.round(stats.total / stats.count))
+          : "—"
+      ),
       securiserTexte(afficherTemps(stats.total))
     ];
 
@@ -228,6 +304,7 @@ function afficherVols() {
     });
 
     const actionCell = document.createElement("td");
+
     const editButton = document.createElement("button");
     editButton.type = "button";
     editButton.className = "secondary";
@@ -259,14 +336,18 @@ function commencerModification(index) {
   document.getElementById("designation").value = vol.designation || "";
   document.getElementById("comments").value = vol.commentaires || "";
   document.getElementById("flightWeather").value = vol.weather || "";
-  document.getElementById("flightPreChecklist").value = vol.preflightChecklist || "Conforme";
-  document.getElementById("flightPostChecklist").value = vol.postflightChecklist || "Conforme";
+  document.getElementById("flightPreChecklist").value =
+    vol.preflightChecklist || "Conforme";
+  document.getElementById("flightPostChecklist").value =
+    vol.postflightChecklist || "Conforme";
+
   const duration = dureeVol(vol);
   durationSelect.value = duration ? String(duration) : "";
 
   submitButton.textContent = "Enregistrer les modifications";
   cancelEditButton.hidden = false;
   formHeading.textContent = "Modifier un vol";
+
   actualiserStatsForm();
   form.closest(".card").scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -288,7 +369,10 @@ form.addEventListener("reset", () => {
 
 historyBody.addEventListener("click", event => {
   const editButton = event.target.closest("[data-edit]");
-  if (editButton) return commencerModification(Number(editButton.dataset.edit));
+  if (editButton) {
+    commencerModification(Number(editButton.dataset.edit));
+    return;
+  }
 
   const deleteButton = event.target.closest("[data-delete]");
   if (deleteButton) supprimerVol(Number(deleteButton.dataset.delete));
@@ -296,16 +380,23 @@ historyBody.addEventListener("click", event => {
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
-  if (!authenticated) return alert("Connectez-vous avant d'enregistrer un vol.");
+
+  if (!authenticated) {
+    return alert("Connectez-vous avant d'enregistrer un vol.");
+  }
 
   const selectedDrone = droneSelect.selectedOptions[0];
+
   if (!droneSelect.value || !selectedDrone?.dataset.serial) {
     return alert("Veuillez enregistrer puis sélectionner un drone dans l'onglet « Mes drones ».");
   }
 
   const heureDebut = document.getElementById("startTime").value;
   const heureFin = document.getElementById("endTime").value;
-  if (heureFin <= heureDebut) return alert("L'heure de fin doit être postérieure à l'heure de début.");
+
+  if (heureFin && heureFin <= heureDebut) {
+    return alert("L'heure de fin doit être postérieure à l'heure de début.");
+  }
 
   const vol = {
     droneBrand: selectedDrone.dataset.brand,
@@ -320,7 +411,7 @@ form.addEventListener("submit", async event => {
     weather: document.getElementById("flightWeather").value,
     preflightChecklist: document.getElementById("flightPreChecklist").value,
     postflightChecklist: document.getElementById("flightPostChecklist").value,
-    flightDurationMinutes: Number(durationSelect.value)
+    flightDurationMinutes: Number(durationSelect.value) || 0
   };
 
   const isEditing = editingIndex !== null;
@@ -328,31 +419,57 @@ form.addEventListener("submit", async event => {
   submitButton.textContent = "Enregistrement…";
 
   try {
-    const currentFlights = await api("/api/flights");
-    if (isEditing) currentFlights[editingIndex] = { ...currentFlights[editingIndex], ...vol };
-    else currentFlights.push(vol);
+    const loaded = await api("/api/flights");
+    const currentFlights = Array.isArray(loaded) ? loaded : [];
 
-    await api("/api/flights", { method: "PUT", body: JSON.stringify(currentFlights) });
+    if (isEditing) {
+      currentFlights[editingIndex] = {
+        ...currentFlights[editingIndex],
+        ...vol
+      };
+    } else {
+      currentFlights.push(vol);
+    }
+
+    await api("/api/flights", {
+      method: "PUT",
+      body: JSON.stringify(currentFlights)
+    });
+
     flights = currentFlights;
     annulerModification();
     afficherVols();
     actualiserStatsForm();
-    afficherSucces(isEditing ? "Modifications enregistrées dans Dropbox." : "Vol enregistré dans Dropbox.");
+    notifierMiseAJourVols();
+
+    afficherSucces(
+      isEditing
+        ? "Modifications enregistrées dans Dropbox."
+        : "Vol enregistré dans Dropbox."
+    );
   } catch (error) {
     console.error(error);
     alert("Le vol n'a pas été enregistré : " + error.message);
   } finally {
     submitButton.disabled = false;
-    submitButton.textContent = editingIndex === null ? "Enregistrer le vol" : "Enregistrer les modifications";
+    submitButton.textContent =
+      editingIndex === null
+        ? "Enregistrer le vol"
+        : "Enregistrer les modifications";
   }
 });
 
 async function sauvegarderVols(nouveauxVols, successText) {
   try {
-    await api("/api/flights", { method: "PUT", body: JSON.stringify(nouveauxVols) });
+    await api("/api/flights", {
+      method: "PUT",
+      body: JSON.stringify(nouveauxVols)
+    });
+
     flights = nouveauxVols;
     afficherVols();
     actualiserStatsForm();
+    notifierMiseAJourVols();
     afficherSucces(successText);
   } catch (error) {
     console.error(error);
@@ -363,19 +480,28 @@ async function sauvegarderVols(nouveauxVols, successText) {
 
 async function supprimerVol(index) {
   if (!confirm("Supprimer ce vol ?")) return;
+
   if (editingIndex === index) annulerModification();
+
   const updated = flights.filter((_, i) => i !== index);
   await sauvegarderVols(updated, "Vol supprimé.");
 }
 
 clearHistoryButton.addEventListener("click", async () => {
-  if (!flights.length || !confirm("Êtes-vous sûr ? Cette action est irréversible.")) return;
+  if (!flights.length || !confirm("Êtes-vous sûr ? Cette action est irréversible.")) {
+    return;
+  }
+
   annulerModification();
   await sauvegarderVols([], "Historique effacé.");
 });
 
 exportButton.addEventListener("click", () => {
-  const blob = new Blob([JSON.stringify({ vols: flights, dateExport: new Date().toLocaleString("fr-FR") }, null, 2)], { type: "application/json" });
+  const blob = new Blob(
+    [JSON.stringify({ vols: flights, dateExport: new Date().toLocaleString("fr-FR") }, null, 2)],
+    { type: "application/json" }
+  );
+
   const url = URL.createObjectURL(blob);
   const anchor = document.createElement("a");
   anchor.href = url;
@@ -384,6 +510,7 @@ exportButton.addEventListener("click", () => {
   anchor.click();
   anchor.remove();
   URL.revokeObjectURL(url);
+
   afficherSucces("Données téléchargées !");
 });
 
@@ -392,7 +519,11 @@ afficherEtatSession(false, "Vérification de la session…");
 verifierSession();
 
 const query = new URLSearchParams(window.location.search);
+
 if (query.has("dropbox")) {
   history.replaceState({}, "", window.location.pathname);
-  if (query.get("dropbox") === "connected") afficherSucces("Dropbox connecté.");
+
+  if (query.get("dropbox") === "connected") {
+    afficherSucces("Dropbox connecté.");
+  }
 }
