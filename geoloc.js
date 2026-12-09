@@ -32,28 +32,58 @@
     }
   }
 
-  button.addEventListener("click", () => {
-    status.textContent = "Localisation en cours…";
+  const PRECISION_CIBLE_M = 3;   // précision souhaitée, en mètres
+const DELAI_MAX_MS = 20000;    // attente maximale, en millisecondes
 
-    navigator.geolocation.getCurrentPosition(
-      async ({ coords }) => {
-        const lat = coords.latitude.toFixed(5);
-        const lon = coords.longitude.toFixed(5);
-        const adresse = await adresseDepuisCoordonnees(lat, lon);
+button.addEventListener("click", () => {
+  status.textContent = "Recherche d'une position précise…";
 
-        // Repli sur les coordonnées si l'adresse n'a pas pu être obtenue
-        locationInput.value = adresse || `${lat}, ${lon}`;
-        status.textContent = `Position récupérée (précision ≈ ${Math.round(coords.accuracy)} m).`;
-      },
-      error => {
-        status.textContent = "Localisation impossible : " + error.message;
-      },
-      {
-        enableHighAccuracy: true,  // GPS si disponible (mobile)
-        timeout: 10000,
-        maximumAge: 60000
+  let meilleure = null;
+  let watchId = null;
+  let minuteur = null;
+
+  const terminer = async () => {
+    navigator.geolocation.clearWatch(watchId);
+    clearTimeout(minuteur);
+
+    if (!meilleure) {
+      status.textContent = "Aucune position obtenue.";
+      return;
+    }
+
+    const { coords } = meilleure;
+    const lat = coords.latitude.toFixed(6);
+    const lon = coords.longitude.toFixed(6);
+    const adresse = await adresseDepuisCoordonnees(lat, lon);
+
+    locationInput.value = adresse || `${lat}, ${lon}`;
+    status.textContent = `Position récupérée (précision ≈ ${coords.accuracy.toFixed(1)} m).`;
+  };
+
+  minuteur = setTimeout(terminer, DELAI_MAX_MS);
+
+  watchId = navigator.geolocation.watchPosition(
+    position => {
+      // Conserver la position la plus précise reçue jusqu'ici
+      if (!meilleure || position.coords.accuracy < meilleure.coords.accuracy) {
+        meilleure = position;
       }
-    );
-  });
+      // Arrêter dès que la précision cible est atteinte
+      if (position.coords.accuracy <= PRECISION_CIBLE_M) {
+        terminer();
+      }
+    },
+    error => {
+      clearTimeout(minuteur);
+      navigator.geolocation.clearWatch(watchId);
+      status.textContent = "Localisation impossible : " + error.message;
+    },
+    {
+      enableHighAccuracy: true,
+      timeout: DELAI_MAX_MS,
+      maximumAge: 0   // position fraîche, pas de cache
+    }
+  );
+});
 
 })();
