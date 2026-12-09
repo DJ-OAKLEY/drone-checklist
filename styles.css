@@ -512,3 +512,17 @@ code {
 }
 
 }
+.password-field {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.password-field input {
+  flex: 1;
+  min-width: 0;
+}
+
+.password-field button {
+  flex: 0 0 auto;
+}
