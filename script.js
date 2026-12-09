@@ -12,6 +12,7 @@ const loadingMessage = document.getElementById("loadingMessage");
 const authStatus = document.getElementById("authStatus");
 const loginPanel = document.getElementById("loginPanel");
 const passwordInput = document.getElementById("appPassword");
+const togglePasswordButton = document.getElementById("togglePassword");
 const dropboxActions = document.getElementById("dropboxActions");
 const cancelEditButton = document.getElementById("cancelFlightEdit");
 const submitButton = form.querySelector('button[type="submit"]');
@@ -215,6 +216,16 @@ document.getElementById("loginButton").addEventListener("click", async () => {
 passwordInput.addEventListener("keydown", event => {
   if (event.key === "Enter") document.getElementById("loginButton").click();
 });
+
+if (togglePasswordButton) {
+  togglePasswordButton.addEventListener("click", () => {
+    const passwordVisible = passwordInput.type === "password";
+
+    passwordInput.type = passwordVisible ? "text" : "password";
+    togglePasswordButton.textContent = passwordVisible ? "Masquer" : "Afficher";
+    togglePasswordButton.setAttribute("aria-pressed", String(passwordVisible));
+  });
+}
 
 document.getElementById("connectDropbox").addEventListener("click", () => {
   window.location.assign("/api/auth/dropbox");
