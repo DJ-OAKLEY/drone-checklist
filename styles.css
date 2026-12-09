@@ -718,3 +718,103 @@ code {
     page-break-inside: avoid;
   }
 }
+
+/* ===== CORRECTIF CARNET DE VOLS : rendu identique Safari / Firefox / Chrome ===== */
+
+/* Le conteneur gère seul le défilement horizontal */
+#flightsTab .table-wrapper {
+  width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 14px; /* place réservée à la barre de défilement (Safari) */
+}
+
+/* Le tableau prend la largeur de son contenu, sans compression */
+#flightsTab table {
+  width: max-content;
+  min-width: 100%;
+  table-layout: auto;
+  border-collapse: collapse;
+  font-family: inherit;
+  font-size: var(--font-tableau);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+#flightsTab th,
+#flightsTab td {
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: var(--font-tableau);
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: visible;
+}
+
+/* Éléments internes : même famille et même taille que le texte */
+#flightsTab td strong,
+#flightsTab td a,
+#flightsTab td code,
+#flightsTab td button {
+  font-family: inherit;
+  font-size: var(--font-tableau);
+  line-height: 1.4;
+}
+
+#flightsTab td code {
+  padding: 0;
+  background: none;
+  color: inherit;
+}
+
+/* Boutons : Safari n'hérite pas de la taille par défaut */
+#flightsTab td:last-child button {
+  display: inline-block;
+  width: auto;
+  margin: 0 2px;
+  padding: 4px 10px;
+  transform: none;
+  white-space: nowrap;
+}
+
+/* Tablette : pas de changement de structure, seule la taille varie via --font-tableau */
+
+/* Téléphone : restaurer l'affichage en cartes */
+@media (max-width: 700px) {
+  #flightsTab .table-wrapper {
+    overflow: visible;
+    padding-bottom: 0;
+    border: none;
+    background: none;
+  }
+
+  #flightsTab table {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #flightsTab td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Impression : pas de défilement, colonne Actions masquée */
+@media print {
+  #flightsTab .table-wrapper {
+    overflow: visible;
+    padding-bottom: 0;
+    border: none;
+  }
+
+  #flightsTab table {
+    width: 100%;
+  }
+
+  #flightsTab th,
+  #flightsTab td {
+    white-space: normal;
+  }
+}
