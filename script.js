@@ -22,6 +22,42 @@ let flights = [];
 let authenticated = false;
 let editingIndex = null;
 
+/* COORDONNÉES DU LIEU (renseignées par geoloc.js) */
+
+function lireCoordonnees() {
+  const lieu = document.getElementById("location");
+
+  if (!lieu.dataset.latitude) {
+    return { latitude: null, longitude: null, precisionMetres: null, horodatage: null };
+  }
+
+  return {
+    latitude: Number(lieu.dataset.latitude),
+    longitude: Number(lieu.dataset.longitude),
+    precisionMetres: Number(lieu.dataset.precision),
+    horodatage: lieu.dataset.horodatage || null
+  };
+}
+
+function effacerCoordonnees() {
+  const lieu = document.getElementById("location");
+  delete lieu.dataset.latitude;
+  delete lieu.dataset.longitude;
+  delete lieu.dataset.precision;
+  delete lieu.dataset.horodatage;
+}
+
+function restaurerCoordonnees(vol) {
+  effacerCoordonnees();
+  if (vol.latitude == null) return;
+
+  const lieu = document.getElementById("location");
+  lieu.dataset.latitude = vol.latitude;
+  lieu.dataset.longitude = vol.longitude;
+  lieu.dataset.precision = vol.precisionMetres;
+  lieu.dataset.horodatage = vol.horodatage || "";
+}
+
 async function api(path, options = {}) {
   const response = await fetch(path, {
     ...options,
@@ -38,6 +74,7 @@ async function api(path, options = {}) {
 }
 
 /* ONGLETS */
+
 tabButtons.forEach(button => {
   button.addEventListener("click", () => {
     const targetId = button.dataset.tab;
@@ -57,6 +94,7 @@ tabButtons.forEach(button => {
 });
 
 /* CHECKLIST */
+
 document.querySelectorAll("[data-action]").forEach(button => {
   button.addEventListener("click", () => {
     const checked = button.dataset.action === "select";
@@ -79,6 +117,7 @@ resetChecklistButton.addEventListener("click", () => {
 });
 
 /* MESSAGES ET UTILITAIRES */
+
 function afficherSucces(message) {
   successMessage.textContent = "✓ " + message;
   successMessage.classList.add("show");
@@ -129,6 +168,22 @@ function afficherTemps(minutes) {
   return hours ? `${hours} h ${remainder} min` : `${remainder} min`;
 }
 
+function afficherLieu(vol) {
+  const lieu = securiserTexte(vol.lieu);
+
+  if (vol.latitude == null) return lieu;
+
+  const lat = Number(vol.latitude);
+  const lon = Number(vol.longitude);
+  const lien = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=18/${lat}/${lon}`;
+  const precision = vol.precisionMetres != null
+    ? ` (±${Number(vol.precisionMetres).toFixed(1)} m)`
+    : "";
+
+  return `${lieu}<br><small>${lat.toFixed(6)}, ${lon.toFixed(6)}${precision} — ` +
+    `<a href="${lien}" target="_blank" rel="noopener">carte</a></small>`;
+}
+
 function notifierMiseAJourVols() {
   document.dispatchEvent(
     new CustomEvent("flights-updated", { detail: { flights } })
@@ -136,6 +191,7 @@ function notifierMiseAJourVols() {
 }
 
 /* Statistiques du formulaire */
+
 function actualiserStatsForm() {
   const serial = droneSelect.value;
   const stats = statsDrone(serial, editingIndex);
@@ -152,6 +208,7 @@ function actualiserStatsForm() {
 form.addEventListener("change", actualiserStatsForm);
 
 /* SESSION */
+
 function afficherEtatSession(isAuthenticated, message = "") {
   authenticated = isAuthenticated;
   authStatus.textContent =
@@ -247,6 +304,7 @@ document.getElementById("logoutButton").addEventListener("click", async () => {
 });
 
 /* HISTORIQUE */
+
 async function chargerVols() {
   if (!authenticated) {
     historyBody.innerHTML =
@@ -289,7 +347,7 @@ function afficherVols() {
     const values = [
       `<strong>${drone}</strong>`,
       `<code>${securiserTexte(vol.droneSerial)}</code>`,
-      securiserTexte(vol.lieu),
+      afficherLieu(vol),
       securiserTexte(vol.date),
       securiserTexte(vol.heureDebut),
       securiserTexte(vol.heureFin || "—"),
@@ -339,6 +397,8 @@ function commencerModification(index) {
   if (!vol) return;
 
   editingIndex = index;
+  restaurerCoordonnees(vol);
+
   droneSelect.value = vol.droneSerial || "";
   document.getElementById("location").value = vol.lieu || "";
   document.getElementById("date").value = vol.date || "";
@@ -375,6 +435,7 @@ function annulerModification() {
 cancelEditButton.addEventListener("click", annulerModification);
 
 form.addEventListener("reset", () => {
+  effacerCoordonnees();
   if (editingIndex !== null) setTimeout(annulerModification, 0);
 });
 
@@ -405,9 +466,9 @@ form.addEventListener("submit", async event => {
   const heureDebut = document.getElementById("startTime").value;
   const heureFin = document.getElementById("endTime").value;
 
- if (heureFin && heureFin <= heureDebut) {
-  return alert("L'heure de fin doit être postérieure à l'heure de début.");
-}
+  if (heureFin && heureFin <= heureDebut) {
+    return alert("L'heure de fin doit être postérieure à l'heure de début.");
+  }
 
   const vol = {
     droneBrand: selectedDrone.dataset.brand,
@@ -422,7 +483,8 @@ form.addEventListener("submit", async event => {
     weather: document.getElementById("flightWeather").value,
     preflightChecklist: document.getElementById("flightPreChecklist").value,
     postflightChecklist: document.getElementById("flightPostChecklist").value,
-    flightDurationMinutes: Number(durationSelect.value) || 0
+    flightDurationMinutes: Number(durationSelect.value) || 0,
+    ...lireCoordonnees()
   };
 
   const isEditing = editingIndex !== null;
@@ -526,6 +588,7 @@ exportButton.addEventListener("click", () => {
 });
 
 /* INITIALISATION */
+
 afficherEtatSession(false, "Vérification de la session…");
 verifierSession();
 
