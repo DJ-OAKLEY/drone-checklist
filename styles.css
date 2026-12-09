@@ -565,3 +565,15 @@ code {
   padding: 4px 2px;
   font-size: 10px;
 }
+
+/* Historique des vols : boutons d'action sur une seule ligne */
+#flightsTab #flightHistory td:last-child {
+  min-width: 100px;
+}
+
+#flightsTab #flightHistory td:last-child button {
+  width: 100%;
+  white-space: nowrap;
+  font-size: 9px;
+  padding: 4px 2px;
+}
