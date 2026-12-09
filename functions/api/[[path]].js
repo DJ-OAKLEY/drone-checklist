@@ -168,12 +168,18 @@ async function readJsonBody(request) {
   try { return JSON.parse(body); } catch { throw new Error("Corps JSON invalide."); }
 }
 
+function texteLimite(value, max) {
+  return typeof value === "string" ? value.trim().slice(0, max) : "";
+}
+
 function normaliserDrones(drones) {
   return drones.map(d => ({
-    brand: d.brand.trim().slice(0, 100),
-    model: d.model.trim().slice(0, 100),
-    serial: d.serial.trim().slice(0, 100),
-    notes: typeof d.notes === "string" ? d.notes.trim().slice(0, 500) : ""
+    brand: texteLimite(d.brand, 100),
+    model: texteLimite(d.model, 100),
+    serial: texteLimite(d.serial, 100),
+    notes: texteLimite(d.notes, 500),
+    classe: texteLimite(d.classe, 20),
+    sousCategorie: texteLimite(d.sousCategorie, 20)
   }));
 }
 
