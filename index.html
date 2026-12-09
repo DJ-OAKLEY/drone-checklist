@@ -135,18 +135,18 @@
         <p id="authStatus" role="status">Vérification de la session…</p>
         <div id="loginPanel" class="form-grid">
           <div class="form-group full">
-  <label for="appPassword">Mot de passe de l'application</label>
-  <div class="password-field">
-    <input id="appPassword" type="password" autocomplete="current-password">
-    <button
-      type="button"
-      id="togglePassword"
-      class="secondary"
-      aria-controls="appPassword"
-      aria-pressed="false"
-    >Afficher</button>
-  </div>
-</div>
+            <label for="appPassword">Mot de passe de l'application</label>
+            <div class="password-field">
+              <input id="appPassword" type="password" autocomplete="current-password">
+              <button
+                type="button"
+                id="togglePassword"
+                class="secondary"
+                aria-controls="appPassword"
+                aria-pressed="false"
+              >Afficher</button>
+            </div>
+          </div>
 
           <div class="actions">
             <button type="button" id="loginButton">Se connecter</button>
@@ -322,8 +322,23 @@
               <input type="text" id="droneRegistryModel" placeholder="Ex. Air 3S" required>
             </div>
             <div class="form-group full">
-             <label for="droneRegistrySerial">N° de série *</label>
-             <input type="text" id="droneRegistrySerial" maxlength="30" required>
+              <label for="droneRegistrySerial">N° de série *</label>
+              <input type="text" id="droneRegistrySerial" maxlength="30" required>
+            </div>
+            <div class="form-group">
+              <label for="droneRegistryClass">Classe *</label>
+              <select id="droneRegistryClass" required>
+                <option value="">-- Choisir --</option>
+                <option value="C0">C0</option>
+                <option value="C1">C1</option>
+                <option value="C2">C2</option>
+                <option value="C3">C3</option>
+                <option value="C4">C4</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="droneRegistrySubcategory">Sous-catégorie</label>
+              <input type="text" id="droneRegistrySubcategory" readonly>
             </div>
             <div class="form-group full">
               <label for="droneRegistryNotes">Notes</label>
@@ -350,6 +365,8 @@
                 <th>Nombre de vols</th>
                 <th>Temps total de vol</th>
                 <th>Notes</th>
+                <th>Classe</th>
+                <th>Sous-catégorie</th>
                 <th>Action</th>
               </tr>
             </thead>
