@@ -180,8 +180,8 @@ function afficherLieu(vol) {
     ? ` (±${Number(vol.precisionMetres).toFixed(1)} m)`
     : "";
 
-  return `${lieu}<br><small>${lat.toFixed(6)}, ${lon.toFixed(6)}${precision} — ` +
-    `<a href="${lien}" target="_blank" rel="noopener">carte</a></small>`;
+  return `${lieu} · ${lat.toFixed(6)}, ${lon.toFixed(6)}${precision} · ` +
+    `<a href="${lien}" target="_blank" rel="noopener">carte</a>`;
 }
 
 function notifierMiseAJourVols() {
