@@ -22,6 +22,14 @@ let flights = [];
 let authenticated = false;
 let editingIndex = null;
 
+// Libellés des colonnes du carnet (même ordre que le <thead> et que les cellules).
+// Utilisés par le CSS pour l'affichage en cartes sur téléphone.
+const LIBELLES_CARNET = [
+  "Drone", "N° de série", "Lieu", "Date", "Début", "Fin", "Désignation",
+  "Commentaires", "Météo", "Checklist pré-vol", "Checklist post-vol",
+  "Durée", "Vols avec ce drone", "Durée moyenne", "Temps total"
+];
+
 /* COORDONNÉES DU LIEU (renseignées par geoloc.js) */
 
 function lireCoordonnees() {
@@ -366,12 +374,14 @@ function afficherVols() {
       securiserTexte(afficherTemps(stats.total))
     ];
 
-    values.forEach(value => {
+    values.forEach((value, i) => {
       const cell = document.createElement("td");
       cell.innerHTML = value;
+      cell.dataset.label = LIBELLES_CARNET[i];
       row.appendChild(cell);
     });
 
+    // La cellule des boutons n'a pas de libellé : elle est traitée à part dans le CSS
     const actionCell = document.createElement("td");
 
     const editButton = document.createElement("button");
