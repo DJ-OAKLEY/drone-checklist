@@ -577,3 +577,24 @@ code {
   font-size: 9px;
   padding: 4px 2px;
 }
+
+/* Checklist : laisser les boutons tenir dans l'en-tête */
+.checklist-phase .card-header {
+  gap: 0.5rem;
+}
+
+.checklist-phase .card-header h2 {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.checklist-phase .card-actions {
+  flex: 0 0 auto;
+  gap: 0.25rem;
+}
+
+.checklist-phase .btn-small {
+  min-width: 0;
+  padding: 0.35rem 0.45rem;
+  white-space: normal;
+}
