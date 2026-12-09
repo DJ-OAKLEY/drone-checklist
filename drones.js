@@ -9,6 +9,10 @@
   const submitButton = form.querySelector('button[type="submit"]');
   const defaultSubmitText = submitButton.textContent;
   const resetButton = form.querySelector('button[type="reset"]');
+  const classeSelect = document.getElementById("droneRegistryClass");
+  const sousCategorieInput = document.getElementById("droneRegistrySubcategory");
+
+  const SOUS_CATEGORIES = { C0: "A1", C1: "A1", C2: "A2", C3: "A3", C4: "A3" };
 
   let drones = [];
   let flights = [];
@@ -21,6 +25,12 @@
   cancelButton.textContent = "Annuler la modification";
   cancelButton.hidden = true;
   form.querySelector(".actions").insertBefore(cancelButton, resetButton);
+
+  function majSousCategorie() {
+    sousCategorieInput.value = SOUS_CATEGORIES[classeSelect.value] || "";
+  }
+
+  classeSelect.addEventListener("change", majSousCategorie);
 
   function dureeVol(vol) {
     const savedDuration = Number(vol.flightDurationMinutes);
@@ -97,7 +107,9 @@
         drone.serial,
         String(stats.count),
         afficherTemps(stats.total),
-        drone.notes || "—"
+        drone.notes || "—",
+        drone.classe || "—",
+        drone.sousCategorie || "—"
       ].forEach(value => {
         const cell = document.createElement("td");
         cell.textContent = value;
@@ -147,6 +159,8 @@
     document.getElementById("droneRegistryModel").value = drone.model || "";
     document.getElementById("droneRegistrySerial").value = drone.serial || "";
     document.getElementById("droneRegistryNotes").value = drone.notes || "";
+    classeSelect.value = drone.classe || "";
+    majSousCategorie();
 
     submitButton.textContent = "Enregistrer les modifications";
     cancelButton.hidden = false;
@@ -190,11 +204,14 @@
   form.addEventListener("submit", async event => {
     event.preventDefault();
 
+    const classe = classeSelect.value;
     const drone = {
       brand: document.getElementById("droneRegistryBrand").value.trim(),
       model: document.getElementById("droneRegistryModel").value.trim(),
       serial: document.getElementById("droneRegistrySerial").value.trim(),
-      notes: document.getElementById("droneRegistryNotes").value.trim()
+      notes: document.getElementById("droneRegistryNotes").value.trim(),
+      classe: classe,
+      sousCategorie: SOUS_CATEGORIES[classe] || ""
     };
 
     const index = editingIndex;
@@ -232,6 +249,8 @@
 
   form.addEventListener("reset", () => {
     sortirDuModeModification();
+    // Le formulaire n'est vidé qu'après l'événement reset : on met à jour la sous-catégorie ensuite
+    setTimeout(majSousCategorie, 0);
   });
 
   cancelButton.addEventListener("click", () => {
