@@ -1,9 +1,12 @@
 .git
 .gitignore
+.assetsignore
 wrangler.jsonc
 wrangler.toml
 functions/
 server/
+OLD/
+tree_drones.txt
 node_modules
 .wrangler
 .dev.vars
