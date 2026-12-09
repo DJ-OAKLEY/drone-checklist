@@ -511,6 +511,15 @@ code {
   font-size: 10px;
 }
 
+  #flightsTab #flightHistory td:last-child button {
+  transform: scale(0.8);
+  transform-origin: left center;
+}
+
+#flightsTab #flightHistory td:last-child button {
+  margin: 1px 0;
+}
+  
 }
 .password-field {
   display: flex;
