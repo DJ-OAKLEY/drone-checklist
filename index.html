@@ -135,9 +135,19 @@
         <p id="authStatus" role="status">Vérification de la session…</p>
         <div id="loginPanel" class="form-grid">
           <div class="form-group full">
-            <label for="appPassword">Mot de passe de l'application</label>
-            <input id="appPassword" type="password" autocomplete="current-password">
-          </div>
+  <label for="appPassword">Mot de passe de l'application</label>
+  <div class="password-field">
+    <input id="appPassword" type="password" autocomplete="current-password">
+    <button
+      type="button"
+      id="togglePassword"
+      class="secondary"
+      aria-controls="appPassword"
+      aria-pressed="false"
+    >Afficher</button>
+  </div>
+</div>
+
           <div class="actions">
             <button type="button" id="loginButton">Se connecter</button>
           </div>
