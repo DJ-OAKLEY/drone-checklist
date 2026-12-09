@@ -535,3 +535,33 @@ code {
 .password-field button {
   flex: 0 0 auto;
 }
+
+/* Historique des vols : tableau compact à l'écran */
+#flightsTab .table-wrapper {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+#flightsTab #flightHistory {
+  width: 100%;
+  table-layout: fixed;
+  font-size: 10px;
+}
+
+#flightsTab #flightHistory th,
+#flightsTab #flightHistory td {
+  padding: 4px 2px;
+  font-size: 10px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Boutons Modifier et Supprimer réduits de 20 % */
+#flightsTab #flightHistory td:last-child button {
+  display: block;
+  width: 80%;
+  margin: 1px 0;
+  padding: 4px 2px;
+  font-size: 10px;
+}
