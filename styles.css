@@ -598,3 +598,46 @@ code {
   padding: 0.35rem 0.45rem;
   white-space: normal;
 }
+
+/* Checklist : séparer le titre des boutons */
+.checklist-phase .card-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.checklist-phase .card-header h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.checklist-phase .card-actions {
+  display: flex;
+  width: auto;
+  gap: 0.35rem;
+}
+
+.checklist-phase .card-actions .btn-small {
+  flex: 0 0 64px;
+  min-width: 0;
+  padding: 0.35rem 0.25rem;
+  font-size: 0.7rem;
+  line-height: 1.25;
+  white-space: normal;
+}
+
+/* Sur les écrans étroits, placer les boutons sous le titre */
+@media (max-width: 600px) {
+  .checklist-phase .card-header {
+    grid-template-columns: 1fr;
+  }
+
+  .checklist-phase .card-actions {
+    width: 100%;
+  }
+
+  .checklist-phase .card-actions .btn-small {
+    flex: 1 1 0;
+  }
+}
