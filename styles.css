@@ -641,3 +641,9 @@ code {
     flex: 1 1 0;
   }
 }
+
+#droneRegistrySerial {
+  width: 100%;
+  min-width: 32ch;
+  box-sizing: border-box;
+}
